@@ -6,7 +6,7 @@ context("Library: Response to Eye Color")
 test_that("Anova (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Response to Eye Color.jasp")
+  jaspFile <- testExamplePath("Response to Eye Color.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,

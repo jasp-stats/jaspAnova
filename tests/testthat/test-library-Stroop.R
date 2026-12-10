@@ -6,7 +6,7 @@ context("Library: Stroop")
 test_that("AnovaRepeatedMeasures (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stroop.jasp")
+  jaspFile <- testExamplePath("Stroop.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaRepeatedMeasures(
           data = NULL,
@@ -44,7 +44,7 @@ test_that("AnovaRepeatedMeasures (analysis 1) results match", {
 test_that("AnovaRepeatedMeasuresBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stroop.jasp")
+  jaspFile <- testExamplePath("Stroop.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaRepeatedMeasuresBayesian(
           data = NULL,
@@ -82,7 +82,7 @@ test_that("AnovaRepeatedMeasuresBayesian (analysis 2) results match", {
 test_that("AnovaRepeatedMeasuresBayesian (analysis 3) results match", {
 
   # Run the R syntax of analysis 3 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stroop.jasp")
+  jaspFile <- testExamplePath("Stroop.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaRepeatedMeasuresBayesian(
           data = NULL,

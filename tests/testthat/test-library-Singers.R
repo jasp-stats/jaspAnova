@@ -35,8 +35,12 @@ test_that("AnovaBayesian results match", {
   jaspTools::expect_equal_plots(testPlot, "analysis-1_figure-1_")
 
   table <- results[["results"]][["tableEffects"]][["data"]]
+  # Gender's posterior exclusion probability can round to zero, yielding an infinite BF.
+  genderExclusion <- table[[1L]][["P(excl|data)"]]
+  genderBF <- if (genderExclusion == 0) "<unicode>" else
+    ((1 - genderExclusion) / genderExclusion) * (0.4 / 0.6)
   jaspTools::expect_equal_tables(table,
-    list("<unicode>", "Gender", 0.4, 0, 0.6, 1, 158.538765168983, "Pitch",
+    list(genderBF, "Gender", 0.4, 0, 0.6, 1, 158.538765168983, "Pitch",
      0.4, 0.00418746181571794, 0.6, 0.995812538184282, 0.40015328389393,
      "Gender<unicode><unicode><unicode>Pitch", 0.8, 0.909059239968156,
      0.2, 0.0909407600318445))

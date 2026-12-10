@@ -6,7 +6,7 @@ context("Library: Facebook Friends")
 test_that("Anova (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Facebook Friends.jasp")
+  jaspFile <- testExamplePath("Facebook Friends.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,

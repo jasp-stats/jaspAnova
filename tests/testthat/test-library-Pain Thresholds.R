@@ -6,7 +6,7 @@ context("Library: Pain Thresholds")
 test_that("Anova (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Pain Thresholds.jasp")
+  jaspFile <- testExamplePath("Pain Thresholds.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,
@@ -32,7 +32,7 @@ test_that("Anova (analysis 1) results match", {
 test_that("AnovaBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Pain Thresholds.jasp")
+  jaspFile <- testExamplePath("Pain Thresholds.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaBayesian(
           data = NULL,

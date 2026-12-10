@@ -1,3 +1,11 @@
+testExamplePath <- function(filename) {
+  path <- testthat::test_path("..", "..", "inst", "examples", filename)
+  if (file.exists(path))
+    return(path)
+
+  system.file("examples", filename, package = "jaspAnova", mustWork = TRUE)
+}
+
 initClassicalAnovaOptions <- function(analysis = c("Anova", "Ancova", "AnovaRepeatedMeasures")) {
   analysis <- match.arg(analysis)
   options <- c(

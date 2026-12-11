@@ -55,7 +55,9 @@ test_that("AnovaRepeatedMeasuresBayesian (analysis 2) results match", {
 
   snapshotTableNode <- results[["results"]][["tableModelComparison"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-table-model-comparison")
+  # Windows and Linux integration error differs by up to 3.1e-8 relative.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-table-model-comparison",
+                                  columns = list("error %" = list(rtol = 4e-8)))
 
 })
 

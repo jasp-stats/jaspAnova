@@ -1,0 +1,109 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 3,
+      "F value": 2.679050567595459,
+      "Mean Sq": 1.8879999999999988,
+      "Pr(>F)": 0.09852270920699563,
+      "Sum Sq": 5.663999999999996,
+      "cases": "group",
+      "correction": "None"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 11,
+      "F value": "",
+      "Mean Sq": 0.7047272727272724,
+      "Pr(>F)": "",
+      "Sum Sq": 7.751999999999997,
+      "cases": "Residuals",
+      "correction": ""
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 3,
+      "F value": "NaN",
+      "Mean Sq": 1.8879999999999988,
+      "Pr(>F)": "NaN",
+      "Sum Sq": 5.663999999999996,
+      "cases": "group",
+      "correction": "Welch"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": "NaN",
+      "F value": "",
+      "Mean Sq": "NaN",
+      "Pr(>F)": "",
+      "Sum Sq": 7.751999999999997,
+      "cases": "Residuals",
+      "correction": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Welch correction could not be computed because 'value' has zero variance after grouping on the following level(s) of 'group': B"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "correction",
+        "title": "Homogeneity Correction",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - value"
+}

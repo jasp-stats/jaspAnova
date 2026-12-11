@@ -95,23 +95,9 @@ test_that("Post-hoc Comparisons table results match", {
   options <- addCommonQMLoptions(options)
 
   results <- jaspTools::runAnalysis("AnovaBayesian", "test.csv", options)
-  table <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_facFive"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1, 2, 0.312140273346732, 0.0997312866050945, 0.319507910772894,
-         0.00472785571557159, 1, 3, 0.81481028392952, 0.26033833149459,
-         0.319507910772894, 0.0057924107781587, 1, 4, 0.30930072689011,
-         0.0988240290491965, 0.319507910772894, 0.0047188266297084, 1,
-         5, 0.435141737400649, 0.139031227406969, 0.319507910772894,
-         0.00505249263395969, 2, 3, 0.940407207874983, 0.300467542263907,
-         0.319507910772894, 0.00601473954955974, 2, 4, 0.309677154158431,
-         0.0989443005392557, 0.319507910772894, 0.00472001987206125,
-         2, 5, 0.474501390789671, 0.151606948030041, 0.319507910772894,
-         0.00513972486890359, 3, 4, 0.743172685138961, 0.237449551972231,
-         0.319507910772894, 0.00566275410175843, 3, 5, 0.327698986500113,
-         0.104702418539046, 0.319507910772894, 0.00477566690656642, 4,
-         5, 0.431922758615608, 0.138002738220538, 0.319507910772894,
-         0.00504509537671419)
-  )
+  snapshotTableNode <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_facFive"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons")
 })
 
 test_that("Analysis handles errors", {
@@ -177,17 +163,9 @@ test_that("Model Comparison table results match", {
 
   set.seed(1)
   results <- jaspTools::runAnalysis("AnovaBayesian", "debug.csv", options)
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(1, 3.98360985147217, "facGender", 0.2, 0.49897351268206, "", 0.523794362759306,
-         1.41535438550996, "Null model", 0.2, 0.261359513109072, 0.00991710756335802,
-         0.249082073395591, 0.567697973841935, "facGender + contBinom",
-         0.2, 0.124285357108329, 9.34129103306445, 0.144306160515246,
-         0.310367827736588, "contBinom", 0.2, 0.0720049518139535, 0.0243234781232945,
-         0.0869317993522923, 0.181374063176413, "facGender + contBinom + facGender<unicode><unicode><unicode>contBinom",
-         0.2, 0.0433766652865853, 12.6774365252886)
-  )
+  snapshotTableNode <- results[["results"]][["tableModelComparison"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "model-comparison")
 })
 
 test_that("Model prior changes posterior model probabilities", {
@@ -267,42 +245,19 @@ test_that("Changing the number of models shown affects the main table", {
   options$numModelsShown <- 5
 
   results <- jaspTools::runAnalysis("AnovaBayesian", "test.csv", options)
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
+  snapshotTableNode <- results[["results"]][["tableModelComparison"]]
+  table <- snapshotTableNode[["data"]]
 
-  jaspTools::expect_equal_tables(table,
-                                 list(1, 13.6661765127333, "facGender", 0.0526315789473684, 0.431570148901241,
-                                      "", 0.523794362759306, 5.25743689979335, "Null model", 0.0526315789473684,
-                                      0.226054011129664, 0.00991710756335802, 0.196172646097278, 1.66487251183623,
-                                      "facGender + facExperim", 0.0526315789473684, 0.0846622580865527,
-                                      4.83840274423195, 0.151971369302919, 1.26341632705466, "facGender + facFive",
-                                      0.0526315789473684, 0.0655863064787861, 16.1935523992912, 0.11640980592936,
-                                      0.952136325266813, "facExperim", 0.0526315789473684, 0.0502389972784985,
-                                      0.0269112302981547), label = "Table with 5 rows")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-5-rows")
 
   options$modelsShown <- "limited"
   options$numModelsShown <- 10
 
   results <- jaspTools::runAnalysis("AnovaBayesian", "test.csv", options)
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
+  snapshotTableNode <- results[["results"]][["tableModelComparison"]]
+  table <- snapshotTableNode[["data"]]
 
-  jaspTools::expect_equal_tables(table,
-                                 list(1, 13.576199302588, "facGender", 0.0526315789473684, 0.429950393094818,
-                                      "", 0.523794362759306, 5.23196943353669, "Null model", 0.0526315789473684,
-                                      0.225205592169213, 0.00991710756335802, 0.179507679339473, 1.50541627186094,
-                                      "facGender + facExperim", 0.0526315789473684, 0.0771793972955449,
-                                      5.30569163685654, 0.130968411022334, 1.07405871663334, "facGender + facFive",
-                                      0.0526315789473684, 0.0563099198020563, 4.48075282321566, 0.11640980592936,
-                                      0.948374516300686, "facExperim", 0.0526315789473684, 0.0500504418194199,
-                                      0.0269112302981547, 0.0791076920342146, 0.633779241651161, "facFive",
-                                      0.0526315789473684, 0.0340123832869344, 0.00994061593328108,
-                                      0.075001737379914, 0.599787851159487, "facGender + facExperim + facGender<unicode><unicode><unicode>facExperim",
-                                      0.0526315789473684, 0.0322470264692883, 16.5812748893767, 0.0682047005422858,
-                                      0.543789923102464, "facGender + facFive + facGender<unicode><unicode><unicode>facFive",
-                                      0.0526315789473684, 0.0293246378090701, 10.5782850221197, 0.0376738195313978,
-                                      0.296362160088652, "facGender + facFive + facExperim", 0.0526315789473684,
-                                      0.0161978735169077, 25.4648244834012, 0.0291007338673954, 0.228067243532046,
-                                      "facGender + facFive + facExperim + facFive<unicode><unicode><unicode>facExperim",
-                                      0.0526315789473684, 0.0125118719656343, 13.5371705199621), label = "Table with 10 rows")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-10-rows")
 
 })
 

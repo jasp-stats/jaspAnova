@@ -1,0 +1,98 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Level": "",
+      "Lower": -0.08536729313257502,
+      "Mean": 0.0695619231257588,
+      "SD": 0.0768133377588807,
+      "Upper": 0.22155903520385956,
+      "Variable": "Intercept"
+    },
+    {
+      "Level": "",
+      "Lower": 0.47473561291573463,
+      "Mean": 0.6323265175435708,
+      "SD": 0.07741797676945887,
+      "Upper": 0.7848560205397523,
+      "Variable": "contcor1"
+    },
+    {
+      "Level": "f",
+      "Lower": -0.05354638906007303,
+      "Mean": 0.09372156065519643,
+      "SD": 0.07305870519716812,
+      "Upper": 0.23903291988905528,
+      "Variable": "facGender"
+    },
+    {
+      "Level": "m",
+      "Lower": -0.24070382901523243,
+      "Mean": -0.09372156065519643,
+      "SD": 0.07305870519716812,
+      "Upper": 0.05145840434827681,
+      "Variable": ""
+    },
+    {
+      "Level": "f",
+      "Lower": -0.13303620879736405,
+      "Mean": 0.017153775032480594,
+      "SD": 0.07470524508128067,
+      "Upper": 0.16617451054164073,
+      "Variable": "contcor1 ✻ facGender"
+    },
+    {
+      "Level": "m",
+      "Lower": -0.16750433596092515,
+      "Mean": -0.017153775032480594,
+      "SD": 0.07470524508128067,
+      "Upper": 0.1317063833780796,
+      "Variable": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "tablePosteriorEstimates",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "Level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Lower",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Upper",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Averaged Posterior Summary"
+}

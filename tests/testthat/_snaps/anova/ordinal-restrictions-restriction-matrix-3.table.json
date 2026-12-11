@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef1": -0.6596306047321837,
+      "coef2": 0,
+      "coef3": 0,
+      "coef4": 0.6596306077726595,
+      "rhs": 0.2
+    },
+    {
+      "coef1": 0,
+      "coef2": 0.659630606913887,
+      "coef3": 0,
+      "coef4": -0.6596306077726595,
+      "rhs": 0.2
+    },
+    {
+      "coef1": 0,
+      "coef2": -0.659630606913887,
+      "coef3": 0.6596306062234449,
+      "coef4": 0,
+      "rhs": 0.2
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_restrictionMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef1",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "GroupActive",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef2",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "GroupControl",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef3",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "GroupNo",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef4",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "GroupPassive",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhs",
+        "title": "Right-hand side (rhs)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Restriction Matrix"
+}

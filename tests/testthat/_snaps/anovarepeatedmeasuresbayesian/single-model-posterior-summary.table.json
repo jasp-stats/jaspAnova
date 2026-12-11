@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Level": "",
+      "Lower": 4.651886375630553,
+      "Mean": 6.167055952226542,
+      "SD": 0.7401325822043382,
+      "Upper": 7.6558851483433195,
+      "Variable": "Intercept"
+    },
+    {
+      "Level": "Level 1",
+      "Lower": 0.7320426151498143,
+      "Mean": 1.731505667052306,
+      "SD": 0.45447923828503206,
+      "Upper": 2.543485926757301,
+      "Variable": "RM.Factor.1"
+    },
+    {
+      "Level": "Level 2",
+      "Lower": -2.543485926757301,
+      "Mean": -1.731505667052306,
+      "SD": 0.45447923828503206,
+      "Upper": -0.7320426151498143,
+      "Variable": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "containerSingleModel_SMItablePosteriorEstimates",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "Level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Lower",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Upper",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Single Model Posterior Summary"
+}

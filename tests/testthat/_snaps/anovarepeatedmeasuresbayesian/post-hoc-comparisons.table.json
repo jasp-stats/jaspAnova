@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(I)": "Level 1",
+      "(J)": "Level 2",
+      "BF": 1.4288711494116187e+17,
+      "Posterior Odds": 8.393204162913982e+16,
+      "Prior Odds": 0.5874010519681995,
+      "error %": 2.1499887120759684e-23
+    },
+    {
+      "(I)": "Level 1",
+      "(J)": "Level 3",
+      "BF": 0.521697047098302,
+      "Posterior Odds": 0.3064453942742459,
+      "Prior Odds": 0.5874010519681995,
+      "error %": 0.03953339997322494
+    },
+    {
+      "(I)": "Level 2",
+      "(J)": "Level 3",
+      "BF": 82922847973274.52,
+      "Posterior Odds": 48708968131700.52,
+      "Prior Odds": 0.5874010519681995,
+      "error %": 1.1169497788220807e-19
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The posterior odds have been corrected for multiple testing by fixing to 0.5 the prior probability that the null hypothesis holds across all comparisons (Westfall, Johnson, & Utts, 1997). Individual comparisons are based on the default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the Bayes factor denotes that it is uncorrected."
+    }
+  ],
+  "name": "collectionPosthoc_postHoc_RM_FACTOR_1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "(I)",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "(J)",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Prior Odds",
+        "title": "Prior Odds",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Posterior Odds",
+        "title": "Posterior Odds",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF<sub>10, U<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - RM_FACTOR_1"
+}

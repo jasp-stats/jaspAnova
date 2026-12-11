@@ -1,0 +1,132 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 5.664395429496793,
+      "Models": "RM_Factor_1 ✻ contcor1",
+      "P(M)": 0.125,
+      "P(M|data)": 0.4472693119091799,
+      "error %": ""
+    },
+    {
+      "BF10": 0.37874305153235,
+      "BFM": 1.4276441295399434,
+      "Models": "Null model (incl. RM_Factor_1, facGender, contcor1, subject)",
+      "P(M)": 0.125,
+      "P(M|data)": 0.16940014404925724,
+      "error %": 14.78653143678123
+    },
+    {
+      "BF10": 0.3526622868917424,
+      "BFM": 1.3109237031983403,
+      "Models": "facGender ✻ contcor1 + RM_Factor_1 ✻ contcor1",
+      "P(M)": 0.125,
+      "P(M|data)": 0.15773501839438742,
+      "error %": 21.48382093701813
+    },
+    {
+      "BF10": 0.2301325948043735,
+      "BFM": 0.8031923184644079,
+      "Models": "RM_Factor_1 ✻ facGender + RM_Factor_1 ✻ contcor1",
+      "P(M)": 0.125,
+      "P(M|data)": 0.10293124732602624,
+      "error %": 21.696310657873717
+    },
+    {
+      "BF10": 0.10998177240795445,
+      "BFM": 0.36215525146380756,
+      "Models": "facGender ✻ contcor1",
+      "P(M)": 0.125,
+      "P(M|data)": 0.04919147166745781,
+      "error %": 22.71305814916734
+    },
+    {
+      "BF10": 0.07128601241835353,
+      "BFM": 0.23053883068009934,
+      "Models": "RM_Factor_1 ✻ facGender",
+      "P(M)": 0.125,
+      "P(M|data)": 0.031884045723106234,
+      "error %": 22.002990434604648
+    },
+    {
+      "BF10": 0.06875575822340775,
+      "BFM": 0.22209636785868642,
+      "Models": "facGender ✻ contcor1 + RM_Factor_1 ✻ facGender + RM_Factor_1 ✻ contcor1",
+      "P(M)": 0.125,
+      "P(M|data)": 0.030752340670377524,
+      "error %": 20.78822379525067
+    },
+    {
+      "BF10": 0.024227953878507978,
+      "BFM": 0.07668594292706116,
+      "Models": "facGender ✻ contcor1 + RM_Factor_1 ✻ facGender",
+      "P(M)": 0.125,
+      "P(M|data)": 0.010836420260207605,
+      "error %": 24.574100082637607
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All models include RM_Factor_1, facGender, contcor1, subject."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<b><em>Warning.<\/em><\/b>",
+      "text": "Random slopes for repeated measures factors are excluded."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

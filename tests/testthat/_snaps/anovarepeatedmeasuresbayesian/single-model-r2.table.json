@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Lower": 0.3087114562098886,
+      "Mean": 0.6381612993673236,
+      "Upper": 0.8158255118043365,
+      "rsq": "R²"
+    }
+  ],
+  "footnotes": [],
+  "name": "containerSingleModel_tableSMICRI",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "rsq",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Lower",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Upper",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Single Model R²"
+}

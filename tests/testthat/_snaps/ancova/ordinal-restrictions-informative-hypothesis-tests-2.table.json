@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Silvapulle, M. J. & Sen, P. K. (2005). Constrained statistical inference: Order, inequality, and shape constraints. Hoboken, NJ: Wiley.",
+    "Vanbrabant, L. & Rosseel, Y. (2020). Restricted statistical estimation and inference for linear models. http://restriktor.org"
+  ],
+  "data": [
+    {
+      "pvalue": 0.1412700776310254,
+      "stat": 4.864636619178558,
+      "test": "F",
+      "typeName": "Type global"
+    },
+    {
+      "pvalue": 0.14300973863341815,
+      "stat": 4.836086381109453,
+      "test": "LRT",
+      "typeName": "Type global"
+    },
+    {
+      "pvalue": 0.15021493263936503,
+      "stat": 4.721383117921805,
+      "test": "Score",
+      "typeName": "Type global"
+    },
+    {
+      "pvalue": 1,
+      "stat": 0,
+      "test": "F",
+      "typeName": "Type A"
+    },
+    {
+      "pvalue": 1,
+      "stat": -0.0,
+      "test": "LRT",
+      "typeName": "Type A"
+    },
+    {
+      "pvalue": 0.4955978026880241,
+      "stat": 0.00012239829554450842,
+      "test": "Score",
+      "typeName": "Type A"
+    },
+    {
+      "pvalue": 0.14026291834457605,
+      "stat": 1.177644076968464,
+      "test": "F",
+      "typeName": "Type B"
+    },
+    {
+      "pvalue": 0.13734744589723036,
+      "stat": 1.206755388188867,
+      "test": "LRT",
+      "typeName": "Type B"
+    },
+    {
+      "pvalue": 0.14170605744030418,
+      "stat": 1.1635181974461188,
+      "test": "Score",
+      "typeName": "Type B"
+    },
+    {
+      "pvalue": 0.859737081655424,
+      "stat": -1.0851931058426716,
+      "test": "t",
+      "typeName": "Type C"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ordinalRestrictions_Model 2_ihtTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "typeName",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "test",
+        "title": "Test",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stat",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Informative Hypothesis Tests"
+}

@@ -1,0 +1,109 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "Model 1": [
+          0
+        ],
+        "Model 2": [
+          0
+        ],
+        "Model 3": [
+          0
+        ]
+      },
+      "Model 1": 0,
+      "Model 2": 0,
+      "Model 3": 0,
+      "coef": ".Intercept.",
+      "unconstrained": -0.15193609548094503
+    },
+    {
+      ".footnotes": {
+        "Model 1": [
+          0
+        ],
+        "Model 2": [
+          0
+        ],
+        "Model 3": [
+          0
+        ]
+      },
+      "Model 1": -0.26215399457515415,
+      "Model 2": -0.26215399457515415,
+      "Model 3": 0,
+      "coef": "contBinom1",
+      "unconstrained": -0.10759182635440431
+    },
+    {
+      ".footnotes": {
+        "Model 1": [
+          0
+        ],
+        "Model 2": [
+          0
+        ],
+        "Model 3": [
+          0
+        ]
+      },
+      "Model 1": 0.14193495665965755,
+      "Model 2": 0.14193495665965755,
+      "Model 3": 0.15822755620334772,
+      "coef": "contcor1",
+      "unconstrained": 0.15939650903299302
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "Model 1"
+      ],
+      "myOrder": 11,
+      "rows": [
+        ".Intercept."
+      ],
+      "symbol": "†",
+      "text": "Coefficients differ from unconstrained model."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_modelComparison_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 1",
+        "title": "Model 1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 2",
+        "title": "Model 2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 3",
+        "title": "Model 3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unconstrained",
+        "title": "Unconstrained",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients Comparison"
+}

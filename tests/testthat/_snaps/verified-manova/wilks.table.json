@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "appF": 745.2296712374083,
+      "cases": "(Intercept)",
+      "df": 1,
+      "dfDen": 26,
+      "dfNum": 2,
+      "p": 1.1062505522128824e-23,
+      "testStat": 0.01714520084499514
+    },
+    {
+      "appF": 2.5545458175082807,
+      "cases": "Group",
+      "df": 2,
+      "dfDen": 52,
+      "dfNum": 4,
+      "p": 0.04966478553902265,
+      "testStat": 0.6985090472673555
+    },
+    {
+      "appF": "",
+      "cases": "Residuals",
+      "df": 27,
+      "dfDen": "",
+      "dfNum": "",
+      "p": "",
+      "testStat": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "manovaContainer_Wilks",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "appF",
+        "title": "Approx. F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "Wilks' Λ",
+        "type": "number"
+      },
+      {
+        "name": "dfNum",
+        "title": "Num df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dfDen",
+        "title": "Den df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MANOVA: Wilks Test"
+}

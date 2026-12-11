@@ -1,0 +1,108 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 4,
+      "epsiSqr": 0.03430303030302988,
+      "etaSqr": 0,
+      "factor": "facFive",
+      "lowerEpsiCI": 0.009648309681599757,
+      "lowerEtaCI": 0,
+      "p": 0.4938668946078712,
+      "statistic": 3.395999999999958,
+      "upperEpsiCI": 0.19092692174967785,
+      "upperEtaCI": 0.1568606868759801
+    },
+    {
+      "df": 1,
+      "epsiSqr": 0.010373357335733678,
+      "etaSqr": 0.00027512628813912334,
+      "factor": "facExperim",
+      "lowerEpsiCI": 3.890253764667658e-05,
+      "lowerEtaCI": 0,
+      "p": 0.31087318745731246,
+      "statistic": 1.026962376237634,
+      "upperEpsiCI": 0.08470028705732065,
+      "upperEtaCI": 0.07536049406810963
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Tests are conducted separately for each factor, without accounting for the other factors or covariates."
+    }
+  ],
+  "name": "anovaContainer_kruskalContainer_kruskalTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "factor",
+        "title": "Factor",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "epsiSqr",
+        "title": "Rank ε²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerEpsiCI",
+        "overTitle": "95% CI for Rank ε²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperEpsiCI",
+        "overTitle": "95% CI for Rank ε²",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "etaSqr",
+        "title": "Rank η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerEtaCI",
+        "overTitle": "95% CI for Rank η²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperEtaCI",
+        "overTitle": "95% CI for Rank η²",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Kruskal-Wallis Test"
+}

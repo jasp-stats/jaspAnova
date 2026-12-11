@@ -1,0 +1,47 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef1": 1,
+      "coef2": 0,
+      "coef3": 0,
+      "rhs": -0.0
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_restrictionMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef1",
+        "overTitle": "Left-hand side (lhs)",
+        "title": ".Intercept.",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef2",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "contBinom1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coef3",
+        "overTitle": "Left-hand side (lhs)",
+        "title": "contcor1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhs",
+        "title": "Right-hand side (rhs)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Restriction Matrix"
+}

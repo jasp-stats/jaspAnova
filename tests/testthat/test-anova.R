@@ -74,8 +74,8 @@ test_that("Homogeneity of Variances table results match", {
   options$homogeneityTests <- TRUE
   options$vovkSellke <- TRUE
   results <- jaspTools::runAnalysis("Anova", "test.csv", options)
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_leveneTable"]][["data"]]
-  jaspTools::expect_equal_tables(table, list(3.1459013381035, 1, 98, 0.0792241296904395, 1.83142365040653))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_leveneTable"]]
+  jaspTools::expect_snapshot_table(table, "homogeneity-of-variances")
 })
 
 # Contrasts verified with SPSS
@@ -186,13 +186,8 @@ test_that("Post Hoc table results match", {
   options$postHocCi <- TRUE
   options$postHocTerms <- "contBinom"
   results <- jaspTools::runAnalysis("Anova", "test.csv", options)
-  table <- results$results$anovaContainer$collection$anovaContainer_postHocContainer$collection$anovaContainer_postHocContainer_postHocStandardContainer$collection$anovaContainer_postHocContainer_postHocStandardContainer_contBinom$data
-  jaspTools::expect_equal_tables(table,
-                                 list("TRUE", 0.214904085649005, 0.448976320466698, 0.15401876311258,
-                                      -0.24864690950018, 0.55668443572534, 0, 1, 0.163364220743842, 98,
-                                      0.448976320466698, -0.263105943067512, 0.448976320466698, 0.448976320466698,
-                                      0.760172707980336, 0.448976320466698, 0.589834384555196)
-    )
+  table <- results$results$anovaContainer$collection$anovaContainer_postHocContainer$collection$anovaContainer_postHocContainer_postHocStandardContainer$collection$anovaContainer_postHocContainer_postHocStandardContainer_contBinom
+  jaspTools::expect_snapshot_table(table, "post-hoc")
 })
 
 test_that("Marginal Means table results match", {
@@ -236,12 +231,9 @@ test_that("Descriptives table results match", {
   options$modelTerms <- list(list(components="contBinom"))
   options$descriptives <- TRUE
   results <- jaspTools::runAnalysis("Anova", "test.csv", options)
-  table <- results[["results"]]$anovaContainer$collection$anovaContainer_descriptivesContainer$collection$anovaContainer_descriptivesContainer_tableDescriptives$data
+  table <- results[["results"]]$anovaContainer$collection$anovaContainer_descriptivesContainer$collection$anovaContainer_descriptivesContainer_tableDescriptives
   # removed new group booleans
-  jaspTools::expect_equal_tables(table,
-        list(-0.120135614827586, 58, 1.10575982846952, 0.145193378675912, -9.20426328242848,
-             0, -0.283499835571429, 42, 0.994612407217046, 0.15347202634745,
-             -3.50833504087324, 1))
+  jaspTools::expect_snapshot_table(table, "descriptives")
 })
 
 test_that("Descriptives table respects factor order", {
@@ -457,20 +449,9 @@ test_that("Simple Main Effects table results match", {
   options$simpleEffectSizePartialOmegaSquared <- TRUE
   options$simpleEffectSizeCi <- TRUE
   results <- jaspTools::runAnalysis("Anova", "debug.csv", options)
-  table <- results$results$anovaContainer$collection$anovaContainer_simpleEffectsContainer$collection$anovaContainer_simpleEffectsContainer_simpleEffectsTable$data
-  jaspTools::expect_equal_tables(table, list("TRUE", 1, 0.310783783968887, 0.350864897951647, 0.578524772558187,
-                                  0.350864897951647, "1", 0.00329531546128148, 0.062272849961447,
-                                  0, 0, 0, 0, "FALSE", 1, 2.41158110578085, 2.72259751707838,
-                                  0.123801175704108, 2.72259751707838, "2", 0.0250133965040456,
-                                  0.11653817789556, 0, 0.0144908961517419, 0.0949071228065795,
-                                  0, "FALSE", 1, 0.266574813122249, 0.300954391532798, 0.606851206017454,
-                                  0.300954391532798, "3", 0.00282788266838715, 0.0600653849456104,
-                                  0, 0, 0, 0, "FALSE", 1, 3.08164652754846, 3.47907983036715,
-                                  0.0824380354608798, 3.47907983036715, "4", 0.0317428333549534,
-                                  0.128733874550715, 0, 0.0212236091179789, 0.109192820956558,
-                                  0, "FALSE", 1, 0.277785876689329, 0.313611321775937, 0.59939778494533,
-                                  0.313611321775937, "5", 0.00294646160923485, 0.0606461292037051,
-                                  0, 0, 0, 0))
+  snapshotTableNode <- results$results$anovaContainer$collection$anovaContainer_simpleEffectsContainer$collection$anovaContainer_simpleEffectsContainer_simpleEffectsTable
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "simple-main-effects")
 })
 
 test_that("Nonparametric table results match", {
@@ -487,15 +468,10 @@ test_that("Nonparametric table results match", {
   options$kruskalEpsilon <- TRUE
   options$kruskalEta <- TRUE
   results <- jaspTools::runAnalysis("Anova", "test.csv", options)
-  table <- results[["results"]]$anovaContainer$collection$anovaContainer_kruskalContainer$collection$anovaContainer_kruskalContainer_kruskalTable$data
+  snapshotTableNode <- results[["results"]]$anovaContainer$collection$anovaContainer_kruskalContainer$collection$anovaContainer_kruskalContainer_kruskalTable
+  table <- snapshotTableNode$data
   # the bootstrapped CIs come from a fixed seed inside the analysis, so they do not depend on set.seed() here
-  jaspTools::expect_equal_tables(table,
-                                 list(4, 0.034303030303031, 0, "facFive", 0.00964830968159976, 0, 0.493866894607854,
-                                      3.39600000000007, 0.190926921749678, 0.15686068687598, 1, 0.0103733573357337,
-                                      0.000275126288139123, "facExperim", 3.89025376466766e-05, 0,
-                                      0.310873187457312, 1.02696237623763, 0.0847002870573206, 0.0753604940681096
-                                     )
-  )
+  jaspTools::expect_snapshot_table(snapshotTableNode, "nonparametric")
 })
 
 # Error handling ----
@@ -575,15 +551,9 @@ set.seed(1)
 results <- jaspTools::runAnalysis("Anova", dataset, options)
 
 test_that("Post Hoc Comparisons - Species table results match and contrast names do not contain commas", {
-   table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_postHocContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer_Species1"]][["data"]]
-   jaspTools::expect_equal_tables(table,
-                                  list("TRUE", 0.286589136802729, "First species", "Second species",
-                                       12, -1.6, -5.58290526239083, 0.000324812090923943, "FALSE",
-                                       0.286589136802729, "First species", "Third species", 12, -1.54,
-                                       -5.37354631505117, 0.000453440993215093, "FALSE", 0.286589136802729,
-                                       "Second species", "Third species", 12, 0.0600000000000003, 0.209358947339657,
-                                       0.97617415831112)
-                                  )
+   snapshotTableNode <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_postHocContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer_Species1"]]
+   table <- snapshotTableNode[["data"]]
+   jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons-species-table-results-contrast-names-do-not-contain-commas")
 
    # following https://github.com/jasp-stats/jasp-issues/issues/1295, assert that these names do not contain commas.
    contrast_A <- vapply(table, `[[`, "contrast_A", FUN.VALUE = character(1L))
@@ -609,13 +579,9 @@ test_that("ANOVA - factor level with zero variance works and Welch homogeneity c
 
   set.seed(1)
   results <- jaspTools::runAnalysis("Anova", dataset, options)
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_anovaTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("TRUE", 3, 2.67905056759546, 1.888, 0.0985227092069956, 5.664,
-                                      "group", "None", "TRUE", 11, "", 0.704727272727272, "", 7.752,
-                                      "Residuals", "", "TRUE", 3, "NaN", 1.888, "NaN", 5.664, "group",
-                                      "Welch", "TRUE", "NaN", "", "NaN", "", 7.752, "Residuals",
-                                      ""))
+  snapshotTableNode <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_anovaTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "anova-factor-level-with-zero-welch-homogeneity-correction-shows-a-footnote")
 
   footnote <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_anovaTable"]][["footnotes"]][[1L]][["text"]]
   testthat::expect_identical(
@@ -661,40 +627,25 @@ results <- jaspTools::runAnalysis("Anova", dataset, options)
 
 ### see https://restriktor.org/tutorial/restriktor.html for comparison ----
 test_that("Ordinal restrictions: Likelihood, penalty and GORIC match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(64.7533269649054, 1, -29.5348420070337, "Model 1", 2.84182147541904
-                                 ))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-likelihood-penalty-and-goric")
 })
 
 
 test_that("Ordinal restrictions: Coefficients table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("GroupActive", 10.125, 1.59384623700347e-10, 0.618538022852505,
-                                      16.3692442920593, "GroupNo", 12.35, 3.77071859965597e-11, 0.677574455581925,
-                                      18.2267792096639, "GroupPassive", 11.375, 3.34358875477653e-11,
-                                      0.618538022852504, 18.3901386491037))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-coefficients")
 })
 
 ### see https://restriktor.org/tutorial/contest.html for comparison ----
 test_that("Ordinal restrictions: Informative Hypothesis Tests table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_ihtTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.028341275692807, 5.97803555494542, "F", "Type global", 0.0276478338044095,
-                                      6.04479400936707, "LRT", "Type global", 0.044864172884687, 4.78768638768638,
-                                      "Score", "Type global", 0.028341275692807, 5.97803555494542,
-                                      "F", "Type A", 0.0276478338044095, 6.04479400936707, "LRT",
-                                      "Type A", 0.044864172884687, 4.78768638768638, "Score", "Type A",
-                                      1, 0, "F", "Type B", 1, -7.105427357601e-15, "LRT", "Type B",
-                                      1, 0, "Score", "Type B", 0.152944344084674, 1.0627396241062,
-                                      "t", "Type C"))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_ihtTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-informative-hypothesis-tests")
 })
 
 test_that("Ordinal restrictions: Restriction Matrix table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(-1, 0, 1, 0, 0, 1, -1, 0))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-restriction-matrix")
 })
 
 ## Ordered means and with effect sizes ----
@@ -732,63 +683,34 @@ results <- jaspTools::runAnalysis("Anova", "ZelazoKolb1972.csv", options)
 
 ### see https://restriktor.org/tutorial/example1.html for comparison ----
 test_that("Ordinal restrictions: Informative Hypothesis Tests table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_ihtTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.0308581450634342, 6.42666580972066, "F", "Type global", 0.0278151519017313,
-                                      6.70126802148546, "LRT", "Type global", 0.0431126887497895,
-                                      5.56056578050442, "Score", "Type global", 0.0308581450634342,
-                                      6.42666580972066, "F", "Type A", 0.0278151519017313, 6.70126802148546,
-                                      "LRT", "Type A", 0.0431126887497895, 5.56056578050442, "Score",
-                                      "Type A", 1, 0, "F", "Type B", 1, 0, "LRT", "Type B", 1, 0,
-                                      "Score", "Type B", 0.35381027878063, 0.380738874434879, "t",
-                                      "Type C"))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_ihtTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-informative-hypothesis-tests-2")
 })
 
 test_that("Ordinal restrictions: Coefficients table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("GroupActive", 10.125, 1.19077449127484e-12, 0.619065391589877,
-                                      16.3552996784348, "GroupControl", 11.7083333333333, 8.7743489822692e-14,
-                                      0.619065391589877, 18.91291855819, "GroupNo", 12.35, 1.73632870169313e-13,
-                                      0.678152159089088, 18.2112522012594, "GroupPassive", 11.375,
-                                      1.4783390885313e-13, 0.619065391589877, 18.3744724782415))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-coefficients-2")
 })
 
 test_that("Ordinal restrictions: Restriction Matrix table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(-1, 0, 0, 1, 0, 0, 1, 0, -1, 0, 0, -1, 1, 0, 0))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-restriction-matrix-2")
 })
 
 ### see https://restriktor.org/tutorial/example3.html for comparison
 test_that("Ordinal restrictions: Informative Hypothesis Tests table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_ihtTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.168856977319199, 2.38400146304897, "F", "Type global", 0.144342629920537,
-                                      2.71869356602637, "LRT", "Type global", 0.163454084273826, 2.45267623450673,
-                                      "Score", "Type global", 0.168856977319199, 2.38400146304897,
-                                      "F", "Type A", 0.144342629920537, 2.71869356602637, "LRT", "Type A",
-                                      0.163454084273826, 2.45267623450673, "Score", "Type A", 1, 0,
-                                      "F", "Type B", 1, 0, "LRT", "Type B", 1, 0, "Score", "Type B",
-                                      0.48645111069787, 0.0344187942489155, "t", "Type C"))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_ihtTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-informative-hypothesis-tests-3")
 })
 
 test_that("Ordinal restrictions: Coefficients table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("GroupActive", 10.125, 1.19077449127485e-12, 0.619065391589877,
-                                      16.3552996784348, "GroupControl", 11.7083333333333, 8.77434898226892e-14,
-                                      0.619065391589876, 18.91291855819, "GroupNo", 12.35, 1.73632870169313e-13,
-                                      0.678152159089088, 18.2112522012594, "GroupPassive", 11.375,
-                                      1.47833908853122e-13, 0.619065391589875, 18.3744724782416))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_coefficientsTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-coefficients-3")
 })
 
 test_that("Ordinal restrictions: Restriction Matrix table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_restrictionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(-0.659630606860158, 0, 0, 0.659630606860158, 0.2, 0, 0.659630606860158,
-                                      0, -0.659630606860158, 0.2, 0, -0.659630606860158, 0.659630606860158,
-                                      0, 0.2))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_restrictionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-restriction-matrix-3")
 })
 
 ### see https://restriktor.org/tutorial/example6.html for comparison ----
@@ -825,13 +747,8 @@ set.seed(1)
 results <- jaspTools::runAnalysis("Anova", "AngerManagement.csv", options)
 
 test_that("Ordinal restrictions: Model Comparison Table results match", {
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(190.802338005453, 6.15799536281089e-06, -93.4011690027263, "Model 1",
-                                      2, 174.107875497759, 0.025977408886342, -84.1621111968489, "Model 2",
-                                      2.89182655203061, 167.133864718034, 0.849147292951048, -80.4838987099312,
-                                      "Model 3", 3.08303364908579, 170.967797419862, 0.124869140167247,
-                                      -80.4838987099312, "Unconstrained", 5))
+  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["anovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-model-comparison")
 })
 
 # Kruskal-Wallis follow-ups ----

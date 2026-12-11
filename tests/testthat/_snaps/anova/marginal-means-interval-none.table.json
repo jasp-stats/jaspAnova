@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.13927376541196368,
+      "contBinom": "0",
+      "df": 98,
+      "lower.CL": -0.3965198695544772,
+      "lsmean": -0.12013561482758628,
+      "p.value": 0.39047104186281145,
+      "t.ratio": -0.8625861049439723,
+      "upper.CL": 0.15624863989930465
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.1636660755825968,
+      "contBinom": "1",
+      "df": 98,
+      "lower.CL": -0.6082898359722171,
+      "lsmean": -0.28349983557142855,
+      "p.value": 0.08638694187512563,
+      "t.ratio": -1.7321844772184058,
+      "upper.CL": 0.04129016482936004
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_marginalMeansContainer_contBinom",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contBinom",
+        "title": "contBinom",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - contBinom"
+}

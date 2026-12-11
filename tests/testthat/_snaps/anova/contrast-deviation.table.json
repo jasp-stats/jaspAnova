@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "2 - 1, 2, 3, 4, 5",
+      "SE": 0.21151793718248812,
+      "df": 95,
+      "estimate": -0.1951391346099997,
+      "lower.CL": -0.6150553316609471,
+      "p.value": 0.35857088018682026,
+      "t.ratio": -0.9225654202633532,
+      "upper.CL": 0.2247770624409477
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "3 - 1, 2, 3, 4, 5",
+      "SE": 0.2115179371824883,
+      "df": 95,
+      "estimate": 0.3314985586399997,
+      "lower.CL": -0.08841763841094802,
+      "p.value": 0.12038454371847031,
+      "t.ratio": 1.5672361552675198,
+      "upper.CL": 0.7514147556909474
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "4 - 1, 2, 3, 4, 5",
+      "SE": 0.2115179371824882,
+      "df": 95,
+      "estimate": -0.1691144274600004,
+      "lower.CL": -0.589030624510948,
+      "p.value": 0.42597915940238495,
+      "t.ratio": -0.7995275942677904,
+      "upper.CL": 0.25080176959094713
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "5 - 1, 2, 3, 4, 5",
+      "SE": 0.21151793718248826,
+      "df": 95,
+      "estimate": 0.18254372643999986,
+      "lower.CL": -0.23737247061094782,
+      "p.value": 0.39030124710176584,
+      "t.ratio": 0.8630177131621195,
+      "upper.CL": 0.6024599234909476
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_deviationContrast_facFive_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Deviation Contrast - facFive"
+}

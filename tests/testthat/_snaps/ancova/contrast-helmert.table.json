@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "1 - 2, 3, 4, 5",
+      "SE": 0.27270115170515646,
+      "df": 94,
+      "estimate": -0.17074578332284218,
+      "lower.CL": -0.7122003126574513,
+      "p.value": 0.5327485630229642,
+      "t.ratio": -0.6261278408807452,
+      "upper.CL": 0.37070874601176695
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "2 - 3, 4, 5",
+      "SE": 0.2746458983791515,
+      "df": 94,
+      "estimate": -0.3131592075256016,
+      "lower.CL": -0.8584750769699201,
+      "p.value": 0.25708787175345565,
+      "t.ratio": -1.1402289616329246,
+      "upper.CL": 0.2321566619187168
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "3 - 4, 5",
+      "SE": 0.2914216432354825,
+      "df": 94,
+      "estimate": 0.32087410796350413,
+      "lower.CL": -0.2577503961478326,
+      "p.value": 0.2736799687815067,
+      "t.ratio": 1.101064781603138,
+      "upper.CL": 0.8994986120748408
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "4 - 5",
+      "SE": 0.3405033202541986,
+      "df": 94,
+      "estimate": -0.33697420416697094,
+      "lower.CL": -1.0130515285650938,
+      "p.value": 0.32489286870960443,
+      "t.ratio": -0.9896355897951508,
+      "upper.CL": 0.339103120231152
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_HelmertContrast_facFive_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Helmert Contrast - facFive"
+}

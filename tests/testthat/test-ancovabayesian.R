@@ -70,7 +70,9 @@ test_that("Post-hoc Comparisons table results match", {
   results <- jaspTools::runAnalysis("AncovaBayesian", "test.csv", options)
   snapshotTableNode <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_facFive"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons")
+  # Windows and Linux integration error differs by up to 1.6e-8 relative.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons",
+                                  columns = list("error %" = list(rtol = 2e-8)))
 })
 
 test_that("Analysis handles errors", {

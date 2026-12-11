@@ -97,7 +97,9 @@ test_that("Post-hoc Comparisons table results match", {
   results <- jaspTools::runAnalysis("AnovaBayesian", "test.csv", options)
   snapshotTableNode <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_facFive"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons")
+  # Windows and Linux integration error differs by up to 1.6e-8 relative.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons",
+                                  columns = list("error %" = list(rtol = 2e-8)))
 })
 
 test_that("Analysis handles errors", {
@@ -248,7 +250,9 @@ test_that("Changing the number of models shown affects the main table", {
   snapshotTableNode <- results[["results"]][["tableModelComparison"]]
   table <- snapshotTableNode[["data"]]
 
-  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-5-rows")
+  # Windows and Linux integration error differs by up to 4.8e-8 relative.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-5-rows",
+                                  columns = list("error %" = list(rtol = 6e-8)))
 
   options$modelsShown <- "limited"
   options$numModelsShown <- 10
@@ -257,7 +261,8 @@ test_that("Changing the number of models shown affects the main table", {
   snapshotTableNode <- results[["results"]][["tableModelComparison"]]
   table <- snapshotTableNode[["data"]]
 
-  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-10-rows")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "table-with-10-rows",
+                                  columns = list("error %" = list(rtol = 6e-8)))
 
 })
 

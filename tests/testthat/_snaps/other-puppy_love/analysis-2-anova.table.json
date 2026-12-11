@@ -1,0 +1,124 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 7.4835689884229994,
+      "Mean Sq": 18.27877998468459,
+      "Pr(>F)": 0.002979564484649288,
+      "Sum Sq": 36.55755996936918,
+      "cases": "Dose",
+      "omega": 0.23421320699891202,
+      "omegaHigh": 0.47415480752683203,
+      "omegaLow": 0
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 7.034624865216672,
+      "Mean Sq": 17.18222420144795,
+      "Pr(>F)": 0.013947462126415733,
+      "Sum Sq": 17.18222420144795,
+      "cases": "Puppy love",
+      "omega": 0.10899774840381184,
+      "omegaHigh": 0.36511163112803174,
+      "omegaLow": 0
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 4.181455845513663,
+      "Mean Sq": 10.213296828566271,
+      "Pr(>F)": 0.02766711291218427,
+      "Sum Sq": 20.426593657132543,
+      "cases": "Dose ✻ Puppy love",
+      "omega": 0.11492728431419537,
+      "omegaHigh": 0.34728816176616495,
+      "omegaLow": 0
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 24,
+      "F value": "",
+      "Mean Sq": 2.442521745033909,
+      "Pr(>F)": "",
+      "Sum Sq": 58.62052188081381,
+      "cases": "Residuals",
+      "omega": "",
+      "omegaHigh": "",
+      "omegaLow": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omegaLow",
+        "overTitle": "95% CI for ω²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omegaHigh",
+        "overTitle": "95% CI for ω²",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANCOVA - Happiness"
+}

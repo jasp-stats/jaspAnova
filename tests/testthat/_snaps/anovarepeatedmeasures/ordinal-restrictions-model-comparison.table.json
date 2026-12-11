@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Kuiper, R. M., Hoijtink, H., Silvapulle, M. J. (2011). An Akaike-type information criterion for model selection under equality constarints. Biometrika, 98(2), 495-501.",
+    "Vanbrabant, L., Van Loey, N., & Kuiper, R. M. (2020). Evaluating a theory-based hypothesis against its complement using an AIC-type information criterion with an application to facial burn injury. Psychological Methods, 25(2), 129-142."
+  ],
+  "data": [
+    {
+      "gorica": 11.33666602651919,
+      "gorica.weights": 0.4002616310910898,
+      "loglik": 9.323822903425656,
+      "modelNames": "Model 1",
+      "penalty": 14.99215591668525,
+      "ratio": 0.6673937367376982
+    },
+    {
+      "gorica": 10.527915831960541,
+      "gorica.weights": 0.5997383689089103,
+      "loglik": 10.24388616733448,
+      "modelNames": "Complement",
+      "penalty": 15.507844083314751,
+      "ratio": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Weights ratios indicate the relative weight for each model against the \"complement\" model. GORICA = Generalized Order-Restricted Information Criterion Approximation."
+    }
+  ],
+  "name": "rmAnovaContainer_ordinalRestrictions_modelComparison_comparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "modelNames",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "loglik",
+        "title": "Log-likelihood",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "penalty",
+        "title": "Penalty",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "gorica",
+        "title": "GORICA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "gorica.weights",
+        "title": "Weight",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ratio",
+        "title": "Weights ratio",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison Table"
+}

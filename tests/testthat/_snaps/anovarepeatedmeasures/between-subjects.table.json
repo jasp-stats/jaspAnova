@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F value": 0.004735457468576435,
+      "Mean Sq": 0.19999999999999973,
+      "Pr(>F)": 0.9458958475568549,
+      "Sum Sq": 0.19999999999999973,
+      "case": "gender",
+      "num Df": 1
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 42.234567901234556,
+      "Pr(>F)": "",
+      "Sum Sq": 760.2222222222221,
+      "case": "Residuals",
+      "num Df": 18
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "rmAnovaContainer_betweenTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "num Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Between Subjects Effects"
+}

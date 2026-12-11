@@ -1,0 +1,159 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 3.7938060309698396,
+      "Mean Sq": 27.708333333333286,
+      "Sum Sq": 83.12499999999986,
+      "case": "Animal",
+      "correction": "None",
+      "num Df": 3,
+      "p": 0.025570296863039542
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 3.7938060309698396,
+      "Mean Sq": 52.00068422793575,
+      "Sum Sq": 83.12499999999986,
+      "case": "Animal",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 1.5985366583954204,
+      "p": 0.06258412068696342
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 3.7938060309698396,
+      "Mean Sq": 41.61887604942145,
+      "Sum Sq": 83.12499999999986,
+      "case": "Animal",
+      "correction": "Huynh-Feldt",
+      "num Df": 1.9972908422921092,
+      "p": 0.048330613551943236
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 7.303571428571427,
+      "Sum Sq": 153.37499999999997,
+      "case": "Residuals",
+      "correction": "None",
+      "num Df": 21,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 13.706732448480617,
+      "Sum Sq": 153.37499999999997,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 11.189756608767942,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 10.970217167054823,
+      "Sum Sq": 153.37499999999997,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "num Df": 13.981035896044764,
+      "p": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    },
+    {
+      "cols": [
+        "F value",
+        "Mean Sq",
+        "Pr(F)",
+        "Sum Sq",
+        "num Df",
+        "p"
+      ],
+      "myOrder": 50,
+      "rows": [
+        "AnimalNone"
+      ],
+      "symbol": 0,
+      "text": "Mauchly's test of sphericity indicates that the assumption of sphericity is violated (p < .05)."
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "correction",
+        "title": "Sphericity Correction",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "num Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

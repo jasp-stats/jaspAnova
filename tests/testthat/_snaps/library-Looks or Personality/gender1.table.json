@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.9687858139758074,
+      "bonferroni": 0.9458958475568545,
+      "cohenD": 0.01210997350812093,
+      "contrast_A": "Male",
+      "contrast_B": "Female",
+      "df": 18,
+      "estimate": 0.06666666666666696,
+      "t.ratio": 0.06881466027363997
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Charisma, Looks"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_gender1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - gender"
+}

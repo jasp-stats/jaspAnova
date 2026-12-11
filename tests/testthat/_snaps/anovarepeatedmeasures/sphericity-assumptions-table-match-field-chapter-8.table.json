@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "GG eps": 0.577114320365429,
+      "HF eps": 0.5907442270256863,
+      "LB": 0.5,
+      "Test statistic": 0.2672410565608567,
+      "approxChi": 23.752875497934774,
+      "case": "Drink",
+      "dfSphericity": 2,
+      "p-value": 6.952301869580649e-06
+    },
+    {
+      ".isNewGroup": false,
+      "GG eps": 0.747440723179836,
+      "HF eps": 0.7968420448484168,
+      "LB": 0.5,
+      "Test statistic": 0.6621012623640556,
+      "approxChi": 7.422061868042712,
+      "case": "Imagery",
+      "dfSphericity": 2,
+      "p-value": 0.024452301563345845
+    },
+    {
+      ".isNewGroup": false,
+      "GG eps": 0.7983979399087847,
+      "HF eps": 0.97858783367844,
+      "LB": 0.25,
+      "Test statistic": 0.5950439937962511,
+      "approxChi": 9.041338903037524,
+      "case": "Drink ✻ Imagery",
+      "dfSphericity": 9,
+      "p-value": 0.43565866578659324
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_assumptionsContainer_sphericityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Test statistic",
+        "title": "Mauchly's W",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "approxChi",
+        "title": "Approx. Χ²",
+        "type": "number"
+      },
+      {
+        "name": "dfSphericity",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p-value",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "GG eps",
+        "title": "Greenhouse-Geisser ε",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "HF eps",
+        "title": "Huynh-Feldt ε",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LB",
+        "title": "Lower Bound ε",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test of Sphericity"
+}

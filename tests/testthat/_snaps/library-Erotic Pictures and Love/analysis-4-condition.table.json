@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Condition": "Abstract Art",
+      "SE": 1.528824613813807,
+      "lower.CL": 89.19272676993675,
+      "lsmean": 92.2058189655172,
+      "upper.CL": 95.21891116109764
+    },
+    {
+      ".isNewGroup": false,
+      "Condition": "Nudes",
+      "SE": 1.7087356010902588,
+      "lower.CL": 89.630093497177,
+      "lsmean": 92.99776422764221,
+      "upper.CL": 96.36543495810741
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_marginalMeansContainer_Condition",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Condition",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Condition"
+}

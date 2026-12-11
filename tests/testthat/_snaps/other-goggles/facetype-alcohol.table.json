@@ -1,0 +1,149 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Alcohol": "Placebo",
+      "Facetype": "Unattractive",
+      "SE": 0.41367977033081066,
+      "df": 42,
+      "lower.CL": 2.357916934061223,
+      "lsmean": 3.5000000000000044,
+      "p.value": 7.712623872890845e-10,
+      "t.ratio": 8.46065060711364,
+      "upper.CL": 4.642083065938786
+    },
+    {
+      ".isNewGroup": false,
+      "Alcohol": "Placebo",
+      "Facetype": "Attractive",
+      "SE": 0.41367977033081066,
+      "df": 42,
+      "lower.CL": 5.232916934061226,
+      "lsmean": 6.375000000000008,
+      "p.value": 0,
+      "t.ratio": 15.410470748671273,
+      "upper.CL": 7.51708306593879
+    },
+    {
+      ".isNewGroup": true,
+      "Alcohol": "Low dose",
+      "Facetype": "Unattractive",
+      "SE": 0.41367977033081077,
+      "df": 42,
+      "lower.CL": 3.7329169340612225,
+      "lsmean": 4.875000000000004,
+      "p.value": 3.9968028886505635e-14,
+      "t.ratio": 11.784477631336848,
+      "upper.CL": 6.017083065938786
+    },
+    {
+      ".isNewGroup": false,
+      "Alcohol": "Low dose",
+      "Facetype": "Attractive",
+      "SE": 0.41367977033081077,
+      "df": 42,
+      "lower.CL": 5.357916934061222,
+      "lsmean": 6.5000000000000036,
+      "p.value": 0,
+      "t.ratio": 15.712636841782459,
+      "upper.CL": 7.6420830659387855
+    },
+    {
+      ".isNewGroup": true,
+      "Alcohol": "High dose",
+      "Facetype": "Unattractive",
+      "SE": 0.41367977033081077,
+      "df": 42,
+      "lower.CL": 5.482916934061223,
+      "lsmean": 6.625000000000005,
+      "p.value": 0,
+      "t.ratio": 16.014802934893666,
+      "upper.CL": 7.767083065938787
+    },
+    {
+      ".isNewGroup": false,
+      "Alcohol": "High dose",
+      "Facetype": "Attractive",
+      "SE": 0.41367977033081077,
+      "df": 42,
+      "lower.CL": 4.982916934061221,
+      "lsmean": 6.125000000000003,
+      "p.value": 0,
+      "t.ratio": 14.806138562448854,
+      "upper.CL": 7.267083065938785
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Sidak CI adjustment"
+    }
+  ],
+  "name": "anovaContainer_marginalMeansContainer_Facetype ✻ Alcohol",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Facetype",
+        "title": "Facetype",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Alcohol",
+        "title": "Alcohol",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Facetype ✻ Alcohol"
+}

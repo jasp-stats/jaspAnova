@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Group.": "Down",
+      "Mean": 3.107317073170732,
+      "N": 41,
+      "SD": 1.5253508193039462,
+      "SE": 0.23821977565056468,
+      "coefOfVariation": 0.4908899810946766
+    },
+    {
+      "Group.": "Blue",
+      "Mean": 3.1940298507462686,
+      "N": 67,
+      "SD": 1.7547235469919924,
+      "SE": 0.21437360073493675,
+      "coefOfVariation": 0.5493760637778669
+    },
+    {
+      "Group.": "Brown",
+      "Mean": 3.7243243243243245,
+      "N": 37,
+      "SD": 1.715356361648345,
+      "SE": 0.28200284872279013,
+      "coefOfVariation": 0.46058189681414197
+    },
+    {
+      "Group.": "Green",
+      "Mean": 3.85974025974026,
+      "N": 77,
+      "SD": 1.6659326248665245,
+      "SE": 0.1898506422727069,
+      "coefOfVariation": 0.4316178065771278
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Group.",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - Score"
+}

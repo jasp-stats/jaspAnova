@@ -1,0 +1,300 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 5.105981056870772,
+      "Mean Sq": 1046.172222222222,
+      "Sum Sq": 2092.344444444444,
+      "case": "Drink",
+      "correction": "None",
+      "num Df": 2,
+      "p": 0.01086293072949784
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 5.105981056870772,
+      "Mean Sq": 1812.764274433158,
+      "Sum Sq": 2092.344444444444,
+      "case": "Drink",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 1.154228640730858,
+      "p": 0.029768680486352145
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 5.105981056870772,
+      "Mean Sq": 1770.9393919760355,
+      "Sum Sq": 2092.344444444444,
+      "case": "Drink",
+      "correction": "Huynh-Feldt",
+      "num Df": 1.1814884540513726,
+      "p": 0.028813909529066997
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 204.89152046783624,
+      "Sum Sq": 7785.877777777777,
+      "case": "Residuals",
+      "correction": "None",
+      "num Df": 38,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 355.02761452548754,
+      "Sum Sq": 7785.877777777777,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 21.9303441738863,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 346.8362636388951,
+      "Sum Sq": 7785.877777777777,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "num Df": 22.44828062697608,
+      "p": ""
+    },
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 122.56482490994472,
+      "Mean Sq": 10814.338888888891,
+      "Sum Sq": 21628.677777777782,
+      "case": "Imagery",
+      "correction": "None",
+      "num Df": 2,
+      "p": 2.680196596835711e-17
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 122.56482490994472,
+      "Mean Sq": 14468.49034781175,
+      "Sum Sq": 21628.677777777782,
+      "case": "Imagery",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 1.494881446359672,
+      "p": 1.7572855857148378e-13
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 122.56482490994472,
+      "Mean Sq": 13571.496332056753,
+      "Sum Sq": 21628.677777777782,
+      "case": "Imagery",
+      "correction": "Huynh-Feldt",
+      "num Df": 1.5936840896968336,
+      "p": 3.1428038027178585e-14
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 88.23362573099415,
+      "Sum Sq": 3352.8777777777777,
+      "case": "Residuals",
+      "correction": "None",
+      "num Df": 38,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 118.04765648253947,
+      "Sum Sq": 3352.8777777777777,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 28.402747480833767,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 110.72912919370215,
+      "Sum Sq": 3352.8777777777777,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "num Df": 30.27999770423984,
+      "p": ""
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 17.154922362978883,
+      "Mean Sq": 656.1055555555558,
+      "Sum Sq": 2624.4222222222234,
+      "case": "Drink ✻ Imagery",
+      "correction": "None",
+      "num Df": 4,
+      "p": 4.589040281524791e-10
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 17.154922362978883,
+      "Mean Sq": 821.7776158471984,
+      "Sum Sq": 2624.4222222222234,
+      "case": "Drink ✻ Imagery",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 3.193591759635139,
+      "p": 1.900248501840917e-08
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 17.154922362978883,
+      "Mean Sq": 670.4615906467006,
+      "Sum Sq": 2624.4222222222234,
+      "case": "Drink ✻ Imagery",
+      "correction": "Huynh-Feldt",
+      "num Df": 3.91435133471376,
+      "p": 6.809639520750453e-10
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 38.24590643274854,
+      "Sum Sq": 2906.6888888888893,
+      "case": "Residuals",
+      "correction": "None",
+      "num Df": 76,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 47.90331302347556,
+      "Sum Sq": 2906.6888888888893,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "num Df": 60.678243433067635,
+      "p": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 39.082752836794405,
+      "Sum Sq": 2906.6888888888893,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "num Df": 74.37267535956144,
+      "p": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    },
+    {
+      "cols": [
+        "F value",
+        "Mean Sq",
+        "Pr(F)",
+        "Sum Sq",
+        "num Df",
+        "p"
+      ],
+      "myOrder": 50,
+      "rows": [
+        "DrinkNone",
+        "ImageryNone"
+      ],
+      "symbol": 0,
+      "text": "Mauchly's test of sphericity indicates that the assumption of sphericity is violated (p < .05)."
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "correction",
+        "title": "Sphericity Correction",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "num Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

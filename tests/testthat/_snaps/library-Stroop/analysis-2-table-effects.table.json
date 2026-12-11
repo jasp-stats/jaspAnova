@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BFInclusion": 11.819982965729459,
+      "Effects": "Preceding trial",
+      "P(excl)": 0.3999999999999999,
+      "P(excl|data)": 0.05339035580345153,
+      "P(incl)": 0.6000000000000001,
+      "P(incl|data)": 0.9466096441965485
+    },
+    {
+      "BFInclusion": 0.737457869191896,
+      "Effects": "Congruency",
+      "P(excl)": 0.3999999999999999,
+      "P(excl|data)": 0.47479169378592767,
+      "P(incl)": 0.6000000000000001,
+      "P(incl|data)": 0.5252083062140723
+    },
+    {
+      "BFInclusion": 0.32287097500389,
+      "Effects": "Preceding trial ✻ Congruency",
+      "P(excl)": 0.8,
+      "P(excl|data)": 0.9253109850211064,
+      "P(incl)": 0.2,
+      "P(incl|data)": 0.07468901497889362
+    }
+  ],
+  "footnotes": [],
+  "name": "tableEffects",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Effects",
+        "title": "Effects",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl)",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl)",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl|data)",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl|data)",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFInclusion",
+        "title": "BF<sub>incl<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Analysis of Effects"
+}

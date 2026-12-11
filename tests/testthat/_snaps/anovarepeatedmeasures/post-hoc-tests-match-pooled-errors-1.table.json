@@ -1,0 +1,157 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 2.6133727918014067,
+      "bonferroni": 0.5653207943430452,
+      "cohenD": 0.36222144389678135,
+      "cohenD_LowerCI": -0.3222031832695852,
+      "cohenD_UpperCI": 1.0466460710631478,
+      "contrast_A": "Beer",
+      "contrast_B": "Wine",
+      "df": 38,
+      "estimate": 3.499999999999983,
+      "holm": 0.18844026478101505,
+      "lower.CL": -3.045489446338829,
+      "t.ratio": 1.3392654928451373,
+      "upper.CL": 10.045489446338795
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.6133727918014062,
+      "bonferroni": 0.00873013088303197,
+      "cohenD": 0.8607071452594978,
+      "cohenD_LowerCI": 0.10801944915534412,
+      "cohenD_UpperCI": 1.6133948413636514,
+      "contrast_A": "Beer",
+      "contrast_B": "Water",
+      "df": 38,
+      "estimate": 8.316666666666658,
+      "holm": 0.00873013088303197,
+      "lower.CL": 1.7711772203278464,
+      "t.ratio": 3.182349909189172,
+      "upper.CL": 14.862156113005469
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 2.613372791801406,
+      "bonferroni": 0.2193821299207634,
+      "cohenD": 0.4984857013627164,
+      "cohenD_LowerCI": -0.19959087189170288,
+      "cohenD_UpperCI": 1.1965622746171358,
+      "contrast_A": "Wine",
+      "contrast_B": "Water",
+      "df": 38,
+      "estimate": 4.816666666666674,
+      "holm": 0.14625475328050894,
+      "lower.CL": -1.728822779672135,
+      "t.ratio": 1.8430844163440347,
+      "upper.CL": 11.362156113005483
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 3 estimates (confidence intervals corrected using the Bonferroni method)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Imagery"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Drink1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Drink"
+}

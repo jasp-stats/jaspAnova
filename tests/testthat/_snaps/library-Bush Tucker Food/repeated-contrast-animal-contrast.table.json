@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison": "Stick Insect - Kangaroo Testicle",
+      "SE": 0.8114691262501258,
+      "df": 7,
+      "estimate": 3.8749999999999973,
+      "p.value": 0.0020232828758871895,
+      "t.ratio": 4.775289502271925
+    },
+    {
+      "Comparison": "Kangaroo Testicle - Fish Eye",
+      "SE": 1.201747239885088,
+      "df": 7,
+      "estimate": 0.12499999999999911,
+      "p.value": 0.920074728368497,
+      "t.ratio": 0.10401521705342275
+    },
+    {
+      "Comparison": "Fish Eye - Witchetty Grub",
+      "SE": 1.8218661939262792,
+      "df": 7,
+      "estimate": -1.6249999999999982,
+      "p.value": 0.4020421326866997,
+      "t.ratio": -0.8919425616532148
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_contrastContainer_repeatedContrast_Animal_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Repeated Contrast - Animal"
+}

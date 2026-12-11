@@ -21,11 +21,9 @@ test_that("Anova (analysis 1) results match", {
           restrictedModelComparisonReference = "complement",
           restrictedModels = list(list(name = "Model 1"))))
 
-  table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_anovaTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("TRUE", 3, 6.79140704626409, 453.575438596491, 0.00411422733307741,
-     1360.72631578947, "Hair Color", "TRUE", 15, "", 66.7866666666666,
-     "", 1001.8, "Residuals"))
+  snapshotTableNode <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_anovaTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-anova")
 
 })
 
@@ -45,11 +43,9 @@ test_that("AnovaBayesian (analysis 2) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-1_")
 
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1, 0.0835502922057163, "Null model", 0.5, 0.0771079042723879,
-     "", 11.9688390501115, 11.9688390501115, "Hair Color", 0.5, 0.922892095727612,
-     0.00405715936773665))
+  snapshotTableNode <- results[["results"]][["tableModelComparison"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-table-model-comparison")
 
 })
 

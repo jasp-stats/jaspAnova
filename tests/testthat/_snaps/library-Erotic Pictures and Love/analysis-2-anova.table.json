@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 10.184712104216725,
+      "Mean Sq": 14.23471313078278,
+      "Pr(>F)": 0.001623974219959117,
+      "Sum Sq": 14.23471313078278,
+      "cases": "Gender",
+      "partialEta": 0.04443888080800717
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.12105961617963691,
+      "Mean Sq": 0.16919956994428276,
+      "Pr(>F)": 0.7282222766725415,
+      "Sum Sq": 0.16919956994428276,
+      "cases": "Condition",
+      "partialEta": 0.0005524782345963884
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 22.290869506615966,
+      "Mean Sq": 31.154943764293535,
+      "Pr(>F)": 4.181139292012488e-06,
+      "Sum Sq": 31.154943764293535,
+      "cases": "Gender ✻ Condition",
+      "partialEta": 0.092381736417112
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 219,
+      "F value": "",
+      "Mean Sq": 1.397654934682862,
+      "Pr(>F)": "",
+      "Sum Sq": 306.08643069554677,
+      "cases": "Residuals",
+      "partialEta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - AveragePleasantness"
+}

@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 0.35820895522387963,
+      "Mean Sq": 4.2666666666666515,
+      "Pr(>F)": 0.5520049739072983,
+      "Sum Sq": 4.2666666666666515,
+      "cases": "Norms"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 2,
+      "F value": 209.64179104477645,
+      "Mean Sq": 2497.0666666666684,
+      "Pr(>F)": 3.5184602863431137e-26,
+      "Sum Sq": 4994.133333333337,
+      "cases": "Standing"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 34.00746268656717,
+      "Mean Sq": 405.06666666666644,
+      "Pr(>F)": 2.7636410326681896e-10,
+      "Sum Sq": 810.1333333333329,
+      "cases": "Norms ✻ Standing"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 54,
+      "F value": "",
+      "Mean Sq": 11.9111111111111,
+      "Pr(>F)": "",
+      "Sum Sq": 643.1999999999995,
+      "cases": "Residuals"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - Score"
+}

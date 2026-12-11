@@ -1,0 +1,108 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 1.2207819797061665,
+      "bonferroni": 1.2862287073256457e-08,
+      "cohenD": 2.3251149135583518,
+      "contrast_A": "High",
+      "contrast_B": "Some",
+      "df": 18,
+      "estimate": 12.799999999999994,
+      "t.ratio": 10.485082686984667
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.0303421462172675,
+      "bonferroni": 1.5595854080292363e-15,
+      "cohenD": 5.049858952884533,
+      "contrast_A": "High",
+      "contrast_B": "None",
+      "df": 18,
+      "estimate": 27.8,
+      "t.ratio": 26.981328582998522
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.9935284421857777,
+      "bonferroni": 3.468800049529536e-11,
+      "cohenD": 2.724744039326181,
+      "contrast_A": "Some",
+      "contrast_B": "None",
+      "df": 18,
+      "estimate": 15.000000000000007,
+      "t.ratio": 15.09770567513878
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 3 estimates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: gender, Looks"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Charisma1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Charisma"
+}

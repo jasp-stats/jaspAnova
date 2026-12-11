@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 1.1483530880416595,
+      "contrast_A": "500",
+      "contrast_B": "1000",
+      "df": 54,
+      "estimate": -9.130000000000003,
+      "t.ratio": -7.950516348216402,
+      "tukey": 3.553065619499307e-10
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.1483530880416595,
+      "contrast_A": "500",
+      "contrast_B": "2000",
+      "df": 54,
+      "estimate": -15.495,
+      "t.ratio": -13.493236672027722,
+      "tukey": 4.384270724244743e-13
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.1483530880416595,
+      "contrast_A": "1000",
+      "contrast_B": "2000",
+      "df": 54,
+      "estimate": -6.3649999999999975,
+      "t.ratio": -5.542720323811321,
+      "tukey": 2.7075723050273837e-06
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 3 estimates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: supp"
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_dose1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "tukey",
+        "title": "p<sub>Tukey<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - dose"
+}

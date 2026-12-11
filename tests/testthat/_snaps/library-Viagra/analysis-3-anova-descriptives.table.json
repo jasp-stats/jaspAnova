@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Mean": 3.4444444444444446,
+      "N": 9,
+      "SD": 2.068278940998476,
+      "SE": 0.6894263136661586,
+      "coefOfVariation": 0.6004680796447187,
+      "dose.": "Placebo"
+    },
+    {
+      "Mean": 3.125,
+      "N": 8,
+      "SD": 1.7268882005337975,
+      "SE": 0.6105471784742413,
+      "coefOfVariation": 0.5526042241708152,
+      "dose.": "Low Dose"
+    },
+    {
+      "Mean": 2,
+      "N": 13,
+      "SD": 1.632993161855452,
+      "SE": 0.4529108136578383,
+      "coefOfVariation": 0.816496580927726,
+      "dose.": "High Dose"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "dose.",
+        "title": "dose",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - partnerLibido"
+}

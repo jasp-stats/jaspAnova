@@ -1,0 +1,109 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Mean": 13.23,
+      "N": 10,
+      "SD": 4.459708510654032,
+      "SE": 1.410283659410404,
+      "coefOfVariation": 0.33709059037445444,
+      "dose.": "500",
+      "supp.": "OJ"
+    },
+    {
+      "Mean": 22.7,
+      "N": 10,
+      "SD": 3.910953279643667,
+      "SE": 1.2367520186179424,
+      "coefOfVariation": 0.1722886907332012,
+      "dose.": "1000",
+      "supp.": "OJ"
+    },
+    {
+      "Mean": 26.06,
+      "N": 10,
+      "SD": 2.6550580659061547,
+      "SE": 0.8396030808264897,
+      "coefOfVariation": 0.10188250444766518,
+      "dose.": "2000",
+      "supp.": "OJ"
+    },
+    {
+      "Mean": 7.9799999999999995,
+      "N": 10,
+      "SD": 2.746634304016463,
+      "SE": 0.8685620300243385,
+      "coefOfVariation": 0.3441897624080781,
+      "dose.": "500",
+      "supp.": "VC"
+    },
+    {
+      "Mean": 16.77,
+      "N": 10,
+      "SD": 2.515308684391993,
+      "SE": 0.7954104461080316,
+      "coefOfVariation": 0.14998859179439433,
+      "dose.": "1000",
+      "supp.": "VC"
+    },
+    {
+      "Mean": 26.14,
+      "N": 10,
+      "SD": 4.797730945167957,
+      "SE": 1.5171757387403153,
+      "coefOfVariation": 0.18353982192685375,
+      "dose.": "2000",
+      "supp.": "VC"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "supp.",
+        "title": "supp",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "dose.",
+        "title": "dose",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - len"
+}

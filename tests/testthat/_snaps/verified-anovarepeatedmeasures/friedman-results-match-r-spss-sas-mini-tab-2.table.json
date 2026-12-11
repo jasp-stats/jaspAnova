@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Factor": "RMFactor1",
+      "chiSqr": 11.945454545454545,
+      "df": 3,
+      "kendall": 0.36198347107438017,
+      "p": 0.007572365065421825
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_nonparametricContainer_friedmanTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Factor",
+        "title": "Factor",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chiSqr",
+        "title": "Χ²<sub>F<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall",
+        "title": "Kendall's W",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Friedman Test"
+}

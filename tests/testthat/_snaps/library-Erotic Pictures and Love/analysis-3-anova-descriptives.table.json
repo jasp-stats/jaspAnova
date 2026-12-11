@@ -1,0 +1,91 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Female",
+      "Mean": 21.56896551724138,
+      "N": 58,
+      "SD": 5.089073499814026,
+      "SE": 0.6682280878215237,
+      "coefOfVariation": 0.23594425498738086
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Female",
+      "Mean": 21.48780487804878,
+      "N": 41,
+      "SD": 4.621265796399901,
+      "SE": 0.7217204641109176,
+      "coefOfVariation": 0.21506458303336656
+    },
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Male",
+      "Mean": 21.515625,
+      "N": 64,
+      "SD": 4.189905433262491,
+      "SE": 0.5237381791578114,
+      "coefOfVariation": 0.19473779791488702
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Male",
+      "Mean": 21.233333333333334,
+      "N": 60,
+      "SD": 4.458344553552595,
+      "SE": 0.5755698069187913,
+      "coefOfVariation": 0.20996913125051467
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender.",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Condition.",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - PartnerAttractiveness"
+}

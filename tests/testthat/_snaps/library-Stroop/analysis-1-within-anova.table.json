@@ -1,0 +1,168 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F value": 2.24249966663664,
+      "Mean Sq": 57532.64035087685,
+      "Sum Sq": 57532.64035087685,
+      "case": "Preceding trial",
+      "num Df": 1,
+      "p": 0.15159469356507457
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 25655.584795321647,
+      "Sum Sq": 461800.52631578967,
+      "case": "Residuals",
+      "num Df": 18,
+      "p": ""
+    },
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 22.158389137976656,
+      "Mean Sq": 16863.894736842034,
+      "Sum Sq": 33727.78947368407,
+      "case": "Congruency",
+      "num Df": 2,
+      "p": 5.332513753680352e-07
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 761.0614035087716,
+      "Sum Sq": 27398.21052631578,
+      "case": "Residuals",
+      "num Df": 36,
+      "p": ""
+    },
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 2.2965904987877996,
+      "Mean Sq": 1562.2456140350564,
+      "Sum Sq": 3124.491228070113,
+      "case": "Preceding trial ✻ Congruency",
+      "num Df": 2,
+      "p": 0.11515677135796303
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 680.2456140350882,
+      "Sum Sq": 24488.84210526318,
+      "case": "Residuals",
+      "num Df": 36,
+      "p": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    },
+    {
+      "cols": [
+        "F value",
+        "Mean Sq",
+        "Pr(F)",
+        "Sum Sq",
+        "num Df",
+        "p"
+      ],
+      "myOrder": 145,
+      "rows": [
+        "CongruencyNone",
+        "Preceding trial:CongruencyNone"
+      ],
+      "symbol": 0,
+      "text": "Mauchly's test of sphericity indicates that the assumption of sphericity is violated (p < .05)."
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "num Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

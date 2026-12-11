@@ -1,0 +1,136 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Drink.": "Beer",
+      "Imagery.": "Positive",
+      "Mean": 21.05,
+      "N": 20,
+      "SD": 13.00799349388068,
+      "SE": 2.908675770319219,
+      "coefOfVariation": 0.6179569355762793
+    },
+    {
+      "Drink.": "Beer",
+      "Imagery.": "Neutral",
+      "Mean": 10,
+      "N": 20,
+      "SD": 10.295630140987,
+      "SE": 2.3021728866442674,
+      "coefOfVariation": 1.0295630140987
+    },
+    {
+      "Drink.": "Beer",
+      "Imagery.": "Negative",
+      "Mean": 4.45,
+      "N": 20,
+      "SD": 17.30371119305427,
+      "SE": 3.8692274490693332,
+      "coefOfVariation": 3.8884744254054535
+    },
+    {
+      "Drink.": "Wine",
+      "Imagery.": "Positive",
+      "Mean": 25.35,
+      "N": 20,
+      "SD": 6.737756928017857,
+      "SE": 1.5066082506918086,
+      "coefOfVariation": 0.2657892279296985
+    },
+    {
+      "Drink.": "Wine",
+      "Imagery.": "Neutral",
+      "Mean": 11.65,
+      "N": 20,
+      "SD": 6.24310145596511,
+      "SE": 1.3959999245965895,
+      "coefOfVariation": 0.5358885369927133
+    },
+    {
+      "Drink.": "Wine",
+      "Imagery.": "Negative",
+      "Mean": -12,
+      "N": 20,
+      "SD": 6.18146635643918,
+      "SE": 1.382217897362595,
+      "coefOfVariation": -0.5151221963699316
+    },
+    {
+      "Drink.": "Water",
+      "Imagery.": "Positive",
+      "Mean": 17.4,
+      "N": 20,
+      "SD": 7.074044477041256,
+      "SE": 1.58180443265212,
+      "coefOfVariation": 0.4065542802897274
+    },
+    {
+      "Drink.": "Water",
+      "Imagery.": "Neutral",
+      "Mean": 2.35,
+      "N": 20,
+      "SD": 6.838551708781926,
+      "SE": 1.5291466488483731,
+      "coefOfVariation": 2.91002200373699
+    },
+    {
+      "Drink.": "Water",
+      "Imagery.": "Negative",
+      "Mean": -9.2,
+      "N": 20,
+      "SD": 6.802476329288204,
+      "SE": 1.5210799487621667,
+      "coefOfVariation": -0.7393996010095875
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Drink.",
+        "title": "Drink",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Imagery.",
+        "title": "Imagery",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

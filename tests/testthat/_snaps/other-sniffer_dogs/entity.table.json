@@ -1,0 +1,78 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Entity": "Mannequin",
+      "SE": 0.9716977043151991,
+      "lower.CL": 1.8273000431592465,
+      "lsmean": 4.125,
+      "upper.CL": 6.422699956840754
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Human",
+      "SE": 0.6477984695434659,
+      "lower.CL": 2.7182000287728307,
+      "lsmean": 4.249999999999999,
+      "upper.CL": 5.7817999712271675
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Shapeshifter",
+      "SE": 1.030776406404415,
+      "lower.CL": 3.3126011114464595,
+      "lsmean": 5.749999999999998,
+      "upper.CL": 8.187398888553536
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Alien",
+      "SE": 0.7891564212137268,
+      "lower.CL": 6.258941588097848,
+      "lsmean": 8.124999999999996,
+      "upper.CL": 9.991058411902145
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_marginalMeansContainer_Entity",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Entity",
+        "title": "Entity",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Entity"
+}

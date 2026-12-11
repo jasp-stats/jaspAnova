@@ -1,0 +1,157 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 1.1125546178852426,
+      "bonferroni": 8.646277611861847e-10,
+      "cohenD": 1.3729917587706626,
+      "cohenD_LowerCI": 0.7147998741204065,
+      "cohenD_UpperCI": 2.0311836434209187,
+      "contrast_A": "Positive",
+      "contrast_B": "Neutral",
+      "df": 19,
+      "estimate": 13.266666666666667,
+      "holm": 5.764185074574565e-10,
+      "lower.CL": 10.3460929604728,
+      "t.ratio": 11.924508202468397,
+      "upper.CL": 16.187240372860533
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.9146213343116099,
+      "bonferroni": 5.3618035128332214e-11,
+      "cohenD": 2.778755933893891,
+      "cohenD_LowerCI": 1.9137049465132008,
+      "cohenD_UpperCI": 3.643806921274581,
+      "contrast_A": "Positive",
+      "contrast_B": "Negative",
+      "df": 19,
+      "estimate": 26.85,
+      "holm": 5.3618035128332214e-11,
+      "lower.CL": 21.823916213716096,
+      "t.ratio": 14.023660720177732,
+      "upper.CL": 31.876083786283907
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.9798509897263654,
+      "bonferroni": 4.546559862061583e-06,
+      "cohenD": 1.4057641751232284,
+      "cohenD_LowerCI": 0.8574406468872107,
+      "cohenD_UpperCI": 1.954087703359246,
+      "contrast_A": "Neutral",
+      "contrast_B": "Negative",
+      "df": 19,
+      "estimate": 13.583333333333332,
+      "holm": 1.5155199540205275e-06,
+      "lower.CL": 8.386014792902667,
+      "t.ratio": 6.860785687316135,
+      "upper.CL": 18.780651873763997
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 3 estimates (confidence intervals corrected using the Bonferroni method)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Drink"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Imagery1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Imagery"
+}

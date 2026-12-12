@@ -46,9 +46,9 @@ test_that("Anova results match", {
 
   snapshotTableNode <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_postHocContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer_dose1"]]
   table <- snapshotTableNode[["data"]]
-  # A Tukey p-value of 3.55e-10 differed by 1.41e-14 on macOS.
+  # Both small Tukey tails differ by about 1.4e-14 on macOS. The smaller is 4.38e-13.
   jaspTools::expect_snapshot_table(snapshotTableNode, "dose1",
-                                  columns = list(tukey = list(rtol = 5e-5)))
+                                  columns = list(tukey = list(atol = 1.5e-14)))
 
   snapshotTableNode <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_postHocContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer"]][["collection"]][["anovaContainer_postHocContainer_postHocStandardContainer_supp1"]]
   table <- snapshotTableNode[["data"]]

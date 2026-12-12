@@ -19,9 +19,9 @@ test_that("AnovaBayesian results match", {
 
   snapshotTableNode <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_Pitch"]]
   table <- snapshotTableNode[["data"]]
-  # macOS reported an integration-error difference of 7.1e-7 relative.
+  # macOS integration errors differ by 7.1e-7 relative or 1.1e-11 near zero.
   jaspTools::expect_snapshot_table(snapshotTableNode, "collection-posthoc-post-hoc-pitch",
-                                  columns = list("error %" = list(rtol = 8e-7)))
+                                  columns = list("error %" = list(rtol = 8e-7, atol = 1.2e-11)))
 
   plotName <- results[["results"]][["descriptivesContainer"]][["collection"]][["descriptivesContainer_containerDescriptivesPlots"]][["collection"]][["descriptivesContainer_containerDescriptivesPlots_"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

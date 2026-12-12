@@ -4196,12 +4196,14 @@
         "ggrain",
         "ggh4x",
         "ggpp",
+        "ggsci",
         "ggtext",
         "dplyr",
         "tidyplots",
         "ggpubr",
         "forcats",
-        "patchwork"
+        "patchwork",
+        "withr"
       ],
       "RoxygenNote": "7.3.3",
       "RemoteType": "github",
@@ -4209,8 +4211,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspDescriptives",
-      "RemoteRef": "b9fcdd54780d32b5cf48277d4b4f7bc6efa975a4",
-      "RemoteSha": "b9fcdd54780d32b5cf48277d4b4f7bc6efa975a4"
+      "RemoteRef": "6eec46b453d93359b9e9eed0873dd7285252a4d8",
+      "RemoteSha": "6eec46b453d93359b9e9eed0873dd7285252a4d8"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",

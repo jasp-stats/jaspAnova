@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.17.0\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-12-03 04:51+0000\n"
 "Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
@@ -645,9 +645,6 @@ msgid ""
 "including this parameter."
 msgstr "無法繪製後驗分配圖。檢查包含此參數的模型是否有錯誤。"
 
-msgid "Density"
-msgstr "密度"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "模型平均 Q-Q 圖"
 
@@ -755,6 +752,9 @@ msgstr "後驗 R%s"
 
 msgid "Single Model R%s"
 msgstr "單一模型 R%s"
+
+msgid "Density"
+msgstr "密度"
 
 msgid "Estimate"
 msgstr "估計值"

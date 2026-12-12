@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.6.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-05-17 06:11+0000\n"
 "Last-Translator: Johannes Keyser <joke@fsfe.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -702,9 +702,6 @@ msgstr ""
 "Die a posteriori Verteilung konnte nicht dargestellt werden. Überprüfen Sie, "
 "ob bei Modellen mit diesem Parameter ein Fehler aufgetreten ist."
 
-msgid "Density"
-msgstr "Dichte"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Model-gemitteltes Q-Q-Diagramm"
 
@@ -820,6 +817,9 @@ msgstr "Posterior R%s"
 
 msgid "Single Model R%s"
 msgstr "Einzelmodell R%s"
+
+msgid "Density"
+msgstr "Dichte"
 
 msgid "Estimate"
 msgstr "Schätzung"

@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.19.2\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-01-07 03:08+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -688,9 +688,6 @@ msgstr ""
 "பின்புற விநியோகத்தை சூழ்ச்சி செய்ய முடியவில்லை. இந்த அளவுரு உள்ளிட்ட மாதிரிகளுக்கு "
 "பிழை ஏற்பட்டதா என்று சரிபார்க்கவும்."
 
-msgid "Density"
-msgstr "அடர்த்தி"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "மாதிரி சராசரி Q-Q சூழ்ச்சி"
 
@@ -805,6 +802,9 @@ msgstr "பின்புற ஆர்%s"
 
 msgid "Single Model R%s"
 msgstr "ஒற்றை மாதிரி r%s"
+
+msgid "Density"
+msgstr "அடர்த்தி"
 
 msgid "Estimate"
 msgstr "மதிப்பீடு"

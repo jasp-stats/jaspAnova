@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.15\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2024-07-12 14:30+0000\n"
 "Last-Translator: JASP Stats <b.boutin@uva.nl>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -730,9 +730,6 @@ msgstr ""
 "Impossible de tracer la distribution postérieure. Vérifiez si une erreur "
 "s'est produite pour les modèles incluant ce paramètre."
 
-msgid "Density"
-msgstr "Densité"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Diagramme Q-Q moyenné par le modèle"
 
@@ -860,6 +857,9 @@ msgstr "R%s a posteriori"
 #, fuzzy
 msgid "Single Model R%s"
 msgstr "R%s d'un modèle unique"
+
+msgid "Density"
+msgstr "Densité"
 
 msgid "Estimate"
 msgstr "Estimation"

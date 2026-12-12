@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-10-02 19:20+0000\n"
 "Last-Translator: ecadrian <ecadrian@hotmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -711,9 +711,6 @@ msgstr ""
 "No se puede hacer el gráfico de la distribución posterior. Compruebe si se "
 "produjo un fallo en los modelos que incluyen este parámetro."
 
-msgid "Density"
-msgstr "Densidad"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Gráfico Q-Q del Modelo Promedio"
 
@@ -829,6 +826,9 @@ msgstr "R%s posterior"
 
 msgid "Single Model R%s"
 msgstr "R%s del Modelo Único"
+
+msgid "Density"
+msgstr "Densidad"
 
 msgid "Estimate"
 msgstr "Estimar"

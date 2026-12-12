@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.0.0\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-12-02 02:52+0000\n"
 "Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/jaspanova-"
@@ -422,7 +422,8 @@ msgstr ""
 msgid ""
 "Tests are conducted over all subjects, without accounting for between "
 "subjects factors or covariates."
-msgstr "検定は、参加者間要因や共変量を考慮せず、すべての参加者について実施しました。"
+msgstr ""
+"検定は、参加者間要因や共変量を考慮せず、すべての参加者について実施しました。"
 
 msgid "Conover Test"
 msgstr "コノバー(Conover)検定"
@@ -672,9 +673,6 @@ msgstr ""
 "事後分布をプロットできませんでした。このパラメータを含むモデルでエラーが発生"
 "したかどうかを確認してください。"
 
-msgid "Density"
-msgstr "密度"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "モデル平均Q-Qプロット"
 
@@ -790,6 +788,9 @@ msgstr "事後分布 R%s"
 
 msgid "Single Model R%s"
 msgstr "単一モデル R%s"
+
+msgid "Density"
+msgstr "密度"
 
 msgid "Estimate"
 msgstr "推定値"

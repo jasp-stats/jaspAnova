@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.6\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-09-15 03:58+0000\n"
 "Last-Translator: Sohrab Delshad <sdel4030@gmail.com>\n"
 "Language-Team: Persian <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -675,9 +675,6 @@ msgstr ""
 "نمی‌توان توزیع پسین را رسم کرد. بررسی کنید که آیا خطایی برای مدل‌های شامل این "
 "پارامتر رخ داده است یا خیر."
 
-msgid "Density"
-msgstr "چگالی"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "نمودار Q-Q میانگین‌گیری‌شده مدل"
 
@@ -788,6 +785,9 @@ msgstr "R%s پسین"
 
 msgid "Single Model R%s"
 msgstr "R%s مدل واحد"
+
+msgid "Density"
+msgstr "چگالی"
 
 msgid "Estimate"
 msgstr "برآورد"

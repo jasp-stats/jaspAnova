@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.7\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-11-12 10:22+0000\n"
 "Last-Translator: Fahad Mahfouz Al-Subhi "
 "<fahadalsubhi@users.noreply.hosted.weblate.org>\n"
@@ -666,9 +666,6 @@ msgstr ""
 "تعذر رسم التوزيع البعدي. تحقق مما إذا حدث خطأ في النماذج التي تتضمن هذه "
 "المعلمة."
 
-msgid "Density"
-msgstr "الكثافة"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "رسم Q-Q بمتوسط النماذج"
 
@@ -781,6 +778,9 @@ msgstr "R%s البعدي"
 
 msgid "Single Model R%s"
 msgstr "R%s لنموذج واحد"
+
+msgid "Density"
+msgstr "الكثافة"
 
 msgid "Estimate"
 msgstr "التقدير"

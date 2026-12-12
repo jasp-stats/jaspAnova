@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.95.5\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-06-13 03:51+0000\n"
 "Last-Translator: Zahid Rizky Fakhri <zahidrizkyfakhri@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/jasp/"
@@ -691,9 +691,6 @@ msgstr ""
 "Tidak dapat mendiagram distribusi posterior. Periksa jika terjadi galat "
 "untuk model menyertakan parameter ini."
 
-msgid "Density"
-msgstr "Densitas"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Diagram Q-Q Model Direrata"
 
@@ -807,6 +804,9 @@ msgstr "Posterior R%s"
 
 msgid "Single Model R%s"
 msgstr "Satu Model R%s"
+
+msgid "Density"
+msgstr "Densitas"
 
 msgid "Estimate"
 msgstr "Estimasi"

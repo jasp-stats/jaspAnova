@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.95.0\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-06-04 12:01+0000\n"
 "Last-Translator: Mert Şişmanoğlu <me@mertsismanoglu.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -618,9 +618,6 @@ msgid ""
 "including this parameter."
 msgstr ""
 
-msgid "Density"
-msgstr ""
-
 msgid "Model Averaged Q-Q Plot"
 msgstr ""
 
@@ -722,6 +719,9 @@ msgid "Posterior R%s"
 msgstr ""
 
 msgid "Single Model R%s"
+msgstr ""
+
+msgid "Density"
 msgstr ""
 
 msgid "Estimate"

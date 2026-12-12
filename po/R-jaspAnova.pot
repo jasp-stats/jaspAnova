@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.9\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -539,9 +539,6 @@ msgstr ""
 msgid "Could not plot posterior distribution. Check if an error occurred for models including this parameter."
 msgstr ""
 
-msgid "Density"
-msgstr ""
-
 msgid "Model Averaged Q-Q Plot"
 msgstr ""
 
@@ -630,6 +627,9 @@ msgid "Posterior R%s"
 msgstr ""
 
 msgid "Single Model R%s"
+msgstr ""
+
+msgid "Density"
 msgstr ""
 
 msgid "Estimate"

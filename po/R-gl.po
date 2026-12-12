@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-10-16 09:51+0000\n"
 "Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Galician <https://hosted.weblate.org/projects/jasp/jaspanova-"
@@ -711,9 +711,6 @@ msgstr ""
 "Non se pode facer a gráfica da distribución posterior. Comproba se ocorreu "
 "un fallo nos modelos que inclúen este parámetro."
 
-msgid "Density"
-msgstr "Densidade"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Gráfica Q-Q do Modelo Medio"
 
@@ -827,6 +824,9 @@ msgstr "R%s posterior"
 
 msgid "Single Model R%s"
 msgstr "R%s do Modelo Único"
+
+msgid "Density"
+msgstr "Densidade"
 
 msgid "Estimate"
 msgstr "Estimar"

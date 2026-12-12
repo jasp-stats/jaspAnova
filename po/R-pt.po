@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.6.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-02-08 11:09+0000\n"
 "Last-Translator: Wendel Paulo Silvestre <wpsilvestre@ucs.br>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jasp/"
@@ -709,9 +709,6 @@ msgstr ""
 "Não foi possível traçar a distribuição posterior. Verifique se ocorreu um "
 "erro nos modelos que incluem este parâmetro."
 
-msgid "Density"
-msgstr "Densidade"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Modelo Médio Diagrama Q-Q"
 
@@ -826,6 +823,9 @@ msgstr "R Posterior%s"
 
 msgid "Single Model R%s"
 msgstr "Modelo único R%s"
+
+msgid "Density"
+msgstr "Densidade"
 
 msgid "Estimate"
 msgstr "Estimativa"

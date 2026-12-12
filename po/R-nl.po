@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.6.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2025-05-03 02:57+0000\n"
 "Last-Translator: Koen Derks <koen-derks@hotmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -705,9 +705,6 @@ msgstr ""
 "Kon de posterior verdeling niet plotten. Controleer of er een fout zat in "
 "modellen die deze parameter bevatten."
 
-msgid "Density"
-msgstr "Dichtheid"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr "Model Gemiddeld Q-Q Plot"
 
@@ -824,6 +821,9 @@ msgstr "Posterior R%s"
 
 msgid "Single Model R%s"
 msgstr "Enkel Model R%s"
+
+msgid "Density"
+msgstr "Dichtheid"
 
 msgid "Estimate"
 msgstr "Schatting"

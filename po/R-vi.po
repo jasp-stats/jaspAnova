@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.19.2\n"
-"POT-Creation-Date: 2026-11-28 02:38\n"
+"POT-Creation-Date: 2026-12-12 02:43\n"
 "PO-Revision-Date: 2026-09-24 03:51+0000\n"
 "Last-Translator: quocthinh1709 <hqthinh@outlook.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/jasp/"
@@ -673,9 +673,6 @@ msgid ""
 "including this parameter."
 msgstr ""
 
-msgid "Density"
-msgstr "Mật độ"
-
 msgid "Model Averaged Q-Q Plot"
 msgstr ""
 
@@ -784,6 +781,9 @@ msgstr "Hậu nghiệm R%s"
 
 msgid "Single Model R%s"
 msgstr "Mô hình duy nhất R%s"
+
+msgid "Density"
+msgstr "Mật độ"
 
 msgid "Estimate"
 msgstr "Ước lượng"

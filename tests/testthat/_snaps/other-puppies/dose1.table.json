@@ -1,0 +1,164 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.8869423130433378,
+      "cohenD": -0.7130740328122935,
+      "cohenD_LowerCI": -2.5169208989855756,
+      "cohenD_UpperCI": 1.0907728333609885,
+      "contrast_A": "No puppies",
+      "contrast_B": "15 mins",
+      "df": 12,
+      "estimate": -1.0000000000000009,
+      "lower.CL": -3.3662411585068672,
+      "t.ratio": -1.1274690420042446,
+      "tukey": 0.5162761235084725,
+      "upper.CL": 1.3662411585068654
+    },
+    {
+      ".footnotes": {
+        "tukey": [
+          2
+        ]
+      },
+      ".isNewGroup": false,
+      "SE": 0.8869423130433379,
+      "cohenD": -1.9966072918744202,
+      "cohenD_LowerCI": -4.087875345139106,
+      "cohenD_UpperCI": 0.09466076139026569,
+      "contrast_A": "No puppies",
+      "contrast_B": "30 mins",
+      "df": 12,
+      "estimate": -2.800000000000001,
+      "lower.CL": -5.1662411585068675,
+      "t.ratio": -3.156913317611883,
+      "tukey": 0.020924399492240786,
+      "upper.CL": -0.4337588414931348
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.8869423130433378,
+      "cohenD": -1.2835332590621267,
+      "cohenD_LowerCI": -3.1862933662527846,
+      "cohenD_UpperCI": 0.619226848128531,
+      "contrast_A": "15 mins",
+      "contrast_B": "30 mins",
+      "df": 12,
+      "estimate": -1.8000000000000003,
+      "lower.CL": -4.166241158506867,
+      "t.ratio": -2.0294442756076387,
+      "tukey": 0.1474576229953768,
+      "upper.CL": 0.5662411585068661
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": " ",
+      "text": "* p < .05"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 3 estimates (ci for mean difference corrected using the Tukey method; ci for effect size corrected using the Bonferroni method)."
+    },
+    {
+      "cols": [
+        "tukey"
+      ],
+      "myOrder": 71,
+      "rows": [
+        "2"
+      ],
+      "symbol": "*",
+      "text": ""
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_Dose1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "tukey",
+        "title": "p<sub>Tukey<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Dose"
+}

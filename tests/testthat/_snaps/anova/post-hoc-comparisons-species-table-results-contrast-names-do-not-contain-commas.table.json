@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.28658913680272896,
+      "contrast_A": "First species",
+      "contrast_B": "Second species",
+      "df": 12,
+      "estimate": -1.6,
+      "t.ratio": -5.582905262390827,
+      "tukey": 0.0003248120909239427
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.286589136802729,
+      "contrast_A": "First species",
+      "contrast_B": "Third species",
+      "df": 12,
+      "estimate": -1.5400000000000005,
+      "t.ratio": -5.373546315051171,
+      "tukey": 0.0004534409932149819
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.28658913680272896,
+      "contrast_A": "Second species",
+      "contrast_B": "Third species",
+      "df": 12,
+      "estimate": 0.05999999999999961,
+      "t.ratio": 0.20935894733965463,
+      "tukey": 0.9761741583111208
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 3 estimates."
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_Species1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "tukey",
+        "title": "p<sub>Tukey<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Species"
+}

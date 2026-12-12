@@ -1,0 +1,91 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Female",
+      "Mean": 4.904094827586207,
+      "N": 58,
+      "SD": 1.0810250068390523,
+      "SE": 0.14194553748019315,
+      "coefOfVariation": 0.22043313696915853
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Female",
+      "Mean": 4.201219512195122,
+      "N": 41,
+      "SD": 1.5905305838335069,
+      "SE": 0.2483991446761597,
+      "coefOfVariation": 0.3785878312753195
+    },
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Male",
+      "Mean": 4.658203125,
+      "N": 64,
+      "SD": 0.9257510323830772,
+      "SE": 0.11571887904788465,
+      "coefOfVariation": 0.19873565139628324
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Male",
+      "Mean": 5.472916666666666,
+      "N": 60,
+      "SD": 1.195272659365213,
+      "SE": 0.15430903679661734,
+      "coefOfVariation": 0.21839774514476676
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender.",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Condition.",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - AveragePleasantness"
+}

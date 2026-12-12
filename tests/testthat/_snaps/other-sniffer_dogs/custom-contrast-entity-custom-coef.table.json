@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison 1": -0.5,
+      "Comparison 2": 0,
+      "Comparison 3": -1,
+      "Entity": "Mannequin"
+    },
+    {
+      "Comparison 1": -0.5,
+      "Comparison 2": 0,
+      "Comparison 3": 1,
+      "Entity": "Human"
+    },
+    {
+      "Comparison 1": 0.5,
+      "Comparison 2": -1,
+      "Comparison 3": 0,
+      "Entity": "Shapeshifter"
+    },
+    {
+      "Comparison 1": 0.5,
+      "Comparison 2": 1,
+      "Comparison 3": 0,
+      "Entity": "Alien"
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_contrastContainer_customContrast_Entity_customCoefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Entity",
+        "title": "Entity",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Comparison 1",
+        "title": "Comparison 1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Comparison 2",
+        "title": "Comparison 2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Comparison 3",
+        "title": "Comparison 3",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Custom Contrast Coefficients - Entity"
+}

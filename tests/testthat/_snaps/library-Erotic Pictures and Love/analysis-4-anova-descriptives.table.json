@@ -1,0 +1,91 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Female",
+      "Mean": 95.22413793103448,
+      "N": 58,
+      "SD": 15.792562210535177,
+      "SE": 2.073665009580629,
+      "coefOfVariation": 0.16584620825838137
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Female",
+      "Mean": 93.51219512195122,
+      "N": 41,
+      "SD": 17.97793362878436,
+      "SE": 2.807681525790932,
+      "coefOfVariation": 0.19225228971835126
+    },
+    {
+      "Condition.": "Abstract Art",
+      "Gender.": "Male",
+      "Mean": 89.1875,
+      "N": 64,
+      "SD": 16.211768212364394,
+      "SE": 2.0264710265455492,
+      "coefOfVariation": 0.18177175290667855
+    },
+    {
+      "Condition.": "Nudes",
+      "Gender.": "Male",
+      "Mean": 92.48333333333333,
+      "N": 60,
+      "SD": 17.75300563396373,
+      "SE": 2.291903172182266,
+      "coefOfVariation": 0.19195897243428076
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender.",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Condition.",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - LoveForPartner"
+}

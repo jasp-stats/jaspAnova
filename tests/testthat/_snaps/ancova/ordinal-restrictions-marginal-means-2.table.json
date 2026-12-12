@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "SE": 0.04114105713360176,
+      "contBinom": "0",
+      "lower.CL": -0.005205417472385409,
+      "lsmean": 0.007913024589333448,
+      "upper.CL": 0.17376886405204323
+    },
+    {
+      "SE": 0.13775960161798043,
+      "contBinom": "1",
+      "lower.CL": -0.5553522066062635,
+      "lsmean": -0.26087923890929765,
+      "upper.CL": -0.031421764908161065
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Covariates (contcor1) held fixed at their mean values."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Estimates based on 100 successful bootstrap replicates."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_Model 2_marginalMeansContainer_contBinom",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contBinom",
+        "title": "contBinom",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "contBinom"
+}

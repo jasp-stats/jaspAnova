@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Kuiper, R. M., Hoijtink, H., Silvapulle, M. J. (2011). An Akaike-type information criterion for model selection under equality constarints. Biometrika, 98(2), 495-501.",
+    "Vanbrabant, L., Van Loey, N., & Kuiper, R. M. (2020). Evaluating a theory-based hypothesis against its complement using an AIC-type information criterion with an application to facial burn injury. Psychological Methods, 25(2), 129-142."
+  ],
+  "data": [
+    {
+      "goric": 64.7533269649054,
+      "goric.weights": 1,
+      "loglik": -29.53484200703366,
+      "modelNames": "Model 1",
+      "penalty": 2.8418214754190387
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Weights ratios indicate the relative weight for each model against the \"Model 1\" model. GORIC = Generalized Order-Restricted Information Criterion (Kuiper, Hoijtink, & Silvapulle, 2011)."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_modelComparison_comparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "modelNames",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "loglik",
+        "title": "Log-likelihood",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "penalty",
+        "title": "Penalty",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "goric",
+        "title": "GORIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "goric.weights",
+        "title": "Weight",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison Table"
+}

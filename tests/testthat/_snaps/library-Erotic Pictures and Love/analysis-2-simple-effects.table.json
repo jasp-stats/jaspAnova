@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 8.490500194405167,
+      "Mean Sq": 11.86678949463618,
+      "Pr(>F)": 0.003940325999177018,
+      "Sum Sq": 11.86678949463618,
+      "modOne": "Female"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 14.706842683959138,
+      "Mean Sq": 20.555091250840036,
+      "Pr(>F)": 0.00016421391796780146,
+      "Sum Sq": 20.555091250840036,
+      "modOne": "Male"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_simpleEffectsContainer_simpleEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "modOne",
+        "title": "Level of Gender",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Main Effects - Condition"
+}

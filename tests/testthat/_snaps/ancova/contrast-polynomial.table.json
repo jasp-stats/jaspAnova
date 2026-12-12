@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "linear",
+      "SE": 0.2405881151847837,
+      "df": 94,
+      "estimate": 0.20834456769965834,
+      "lower.CL": -0.26934877483423236,
+      "p.value": 0.38870589470963834,
+      "t.ratio": 0.8659802980693343,
+      "upper.CL": 0.686037910233549
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "quadratic",
+      "SE": 0.2383981382509119,
+      "df": 94,
+      "estimate": -0.05725827205048278,
+      "lower.CL": -0.5306033640450238,
+      "p.value": 0.8107143516798772,
+      "t.ratio": -0.24017919129141418,
+      "upper.CL": 0.41608681994405833
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "cubic",
+      "SE": 0.2435210871085059,
+      "df": 94,
+      "estimate": 0.074356694022501,
+      "lower.CL": -0.4091601330202767,
+      "p.value": 0.7607824330520027,
+      "t.ratio": 0.30533985744474695,
+      "upper.CL": 0.5578735210652788
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "quartic",
+      "SE": 0.23798245718685462,
+      "df": 94,
+      "estimate": 0.4124025512999197,
+      "lower.CL": -0.06011719619759559,
+      "p.value": 0.0863908131438486,
+      "t.ratio": 1.7329115606875054,
+      "upper.CL": 0.884922298797435
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_polynomialContrast_facFive_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Polynomial Contrast - facFive"
+}

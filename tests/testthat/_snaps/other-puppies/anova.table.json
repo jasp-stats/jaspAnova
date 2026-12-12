@@ -1,0 +1,178 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 5.118644067796615,
+      "Mean Sq": 10.066666666666674,
+      "Pr(>F)": 0.024694289538222527,
+      "Sum Sq": 20.133333333333347,
+      "cases": "Dose",
+      "eta": 0.4603658536585368,
+      "etaHigh": 0.706565601103752,
+      "etaLow": 0.0007454022247710723,
+      "omega": 0.35448577680525184,
+      "omegaHigh": 0.6377809967343879,
+      "omegaLow": 0,
+      "partialEta": 0.4603658536585368,
+      "partialEtaHigh": 0.706565601103752,
+      "partialEtaLow": 0.0007454022247710723,
+      "partialOmega": 0.35448577680525184,
+      "partialOmegaHigh": 0.6377809967343879,
+      "partialOmegaLow": 0
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 12,
+      "F value": "",
+      "Mean Sq": 1.9666666666666661,
+      "Pr(>F)": "",
+      "Sum Sq": 23.599999999999994,
+      "cases": "Residuals",
+      "eta": "",
+      "etaHigh": "",
+      "etaLow": "",
+      "omega": "",
+      "omegaHigh": "",
+      "omegaLow": "",
+      "partialEta": "",
+      "partialEtaHigh": "",
+      "partialEtaLow": "",
+      "partialOmega": "",
+      "partialOmegaHigh": "",
+      "partialOmegaLow": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "etaLow",
+        "overTitle": "95% CI for η²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "etaHigh",
+        "overTitle": "95% CI for η²",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEtaLow",
+        "overTitle": "95% CI for η²ₚ",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEtaHigh",
+        "overTitle": "95% CI for η²ₚ",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omegaLow",
+        "overTitle": "95% CI for ω²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omegaHigh",
+        "overTitle": "95% CI for ω²",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmega",
+        "title": "ω²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaLow",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaHigh",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - Happiness"
+}

@@ -1,0 +1,246 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.35011368416092326,
+      "Scent": "None",
+      "cohenD": -3.175216262699759,
+      "cohenD_LowerCI": -4.374708015827603,
+      "cohenD_UpperCI": -1.975724509571915,
+      "contrast_A": "Human",
+      "contrast_B": "Shapeshifter",
+      "df": 49,
+      "estimate": -7.44,
+      "holm": 4.466473873057277e-26,
+      "lower.CL": -8.307915379008085,
+      "t.ratio": -21.250240526389543,
+      "upper.CL": -6.572084620991917
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.3820887812206659,
+      "Scent": "None",
+      "cohenD": -3.8751295249077713,
+      "cohenD_LowerCI": -5.312633860324943,
+      "cohenD_UpperCI": -2.4376251894906,
+      "contrast_A": "Human",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -9.080000000000002,
+      "holm": 4.501815137472514e-28,
+      "lower.CL": -10.02718014282312,
+      "t.ratio": -23.764110453575636,
+      "upper.CL": -8.132819857176884
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.43308103591991814,
+      "Scent": "None",
+      "cohenD": -0.6999132622080122,
+      "cohenD_LowerCI": -1.3707425059603793,
+      "cohenD_UpperCI": -0.029084018455645233,
+      "contrast_A": "Shapeshifter",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -1.6400000000000023,
+      "holm": 0.00041727597444955007,
+      "lower.CL": -2.7135875472347575,
+      "t.ratio": -3.786820165229442,
+      "upper.CL": -0.5664124527652472
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.3544354522277905,
+      "Scent": "Human",
+      "cohenD": -1.9717068728054947,
+      "cohenD_LowerCI": -2.8195280596454566,
+      "cohenD_UpperCI": -1.1238856859655328,
+      "contrast_A": "Human",
+      "contrast_B": "Shapeshifter",
+      "df": 49,
+      "estimate": -4.619999999999999,
+      "holm": 3.032011303929707e-17,
+      "lower.CL": -5.498628839062436,
+      "t.ratio": -13.034813450407304,
+      "upper.CL": -3.7413711609375633
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.37654714857775884,
+      "Scent": "Human",
+      "cohenD": -2.4838385280796507,
+      "cohenD_LowerCI": -3.493887212480618,
+      "cohenD_UpperCI": -1.4737898436786836,
+      "contrast_A": "Human",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -5.82,
+      "holm": 5.359141655567286e-20,
+      "lower.CL": -6.753442695778969,
+      "t.ratio": -15.45623176800698,
+      "upper.CL": -4.886557304221031
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.342857142857143,
+      "Scent": "Human",
+      "cohenD": -0.5121316552741559,
+      "cohenD_LowerCI": -1.0382435216327563,
+      "cohenD_UpperCI": 0.013980211084444472,
+      "contrast_A": "Shapeshifter",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -1.200000000000001,
+      "holm": 0.001001327383944233,
+      "lower.CL": -2.0499267539389106,
+      "t.ratio": -3.5000000000000013,
+      "upper.CL": -0.3500732460610917
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.3782235598485238,
+      "Scent": "Fox",
+      "cohenD": -0.6487000966805958,
+      "cohenD_LowerCI": -1.2392592019896198,
+      "cohenD_UpperCI": -0.058140991371571804,
+      "contrast_A": "Human",
+      "contrast_B": "Shapeshifter",
+      "df": 49,
+      "estimate": -1.5200000000000005,
+      "holm": 0.00040217634035415097,
+      "lower.CL": -2.4575984405820512,
+      "t.ratio": -4.018787197203556,
+      "upper.CL": -0.5824015594179498
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.3181707922817942,
+      "Scent": "Fox",
+      "cohenD": -0.7938040656749412,
+      "cohenD_LowerCI": -1.3283809123585826,
+      "cohenD_UpperCI": -0.25922721899129997,
+      "contrast_A": "Human",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -1.8600000000000039,
+      "holm": 1.2117807925800615e-06,
+      "lower.CL": -2.6487304503231925,
+      "t.ratio": -5.845916863269645,
+      "upper.CL": -1.071269549676815
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.39446165846632036,
+      "Scent": "Fox",
+      "cohenD": -0.1451039689943454,
+      "cohenD_LowerCI": -0.7179440522019988,
+      "cohenD_UpperCI": 0.4277361142133079,
+      "contrast_A": "Shapeshifter",
+      "contrast_B": "Alien",
+      "df": 49,
+      "estimate": -0.3400000000000034,
+      "holm": 0.39292242541416966,
+      "lower.CL": -1.3178519243897817,
+      "t.ratio": -0.8619342151577782,
+      "upper.CL": 0.6378519243897748
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 3 estimates (confidence intervals corrected using the Bonferroni method)."
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Entity:Scent2",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Scent",
+        "title": "Scent",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Entity ✻ Scent - Conditional on Scent"
+}

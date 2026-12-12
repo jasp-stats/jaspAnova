@@ -1,0 +1,139 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 1.8242479209139715,
+      "Mean Sq": 45.28799678778483,
+      "Pr(>F)": 0.13104016693096818,
+      "Sum Sq": 181.1519871511393,
+      "cases": "facFive",
+      "eta": 0.07338181701257218,
+      "omega": 0.032825913150814644,
+      "partialEta": 0.07499709453896351,
+      "vovkSellke": 1.3814133611928965
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.9868868971438189,
+      "Mean Sq": 24.50003100749808,
+      "Pr(>F)": 0.32316785608461496,
+      "Sum Sq": 24.50003100749808,
+      "cases": "contBinom",
+      "eta": 0.009924576707483618,
+      "omega": 0,
+      "partialEta": 0.010846473934858832,
+      "vovkSellke": 1.0077644978309666
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 0.288702616682484,
+      "Mean Sq": 7.167207388341595,
+      "Pr(>F)": 0.8846182413889745,
+      "Sum Sq": 28.66882955336638,
+      "cases": "facFive ✻ contBinom",
+      "eta": 0.011613291343553015,
+      "omega": 0,
+      "partialEta": 0.01266867278662626,
+      "vovkSellke": 1
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 90,
+      "F value": "",
+      "Mean Sq": 24.82557127711839,
+      "Pr(>F)": "",
+      "Sum Sq": 2234.301414940655,
+      "cases": "Residuals",
+      "eta": "",
+      "omega": "",
+      "partialEta": "",
+      "vovkSellke": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type I Sum of Squares"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "vovkSellke",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - contNormal"
+}

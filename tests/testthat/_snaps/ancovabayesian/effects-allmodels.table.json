@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BFInclusion": 0.19376828858098852,
+      "Effects": "contGamma",
+      "P(excl)": 0.3999999999999999,
+      "P(excl|data)": 0.7748019331394816,
+      "P(incl)": 0.6000000000000001,
+      "P(incl|data)": 0.22519806686051835
+    },
+    {
+      "BFInclusion": 0.21451011109524817,
+      "Effects": "contBinom",
+      "P(excl)": 0.3999999999999999,
+      "P(excl|data)": 0.7565640442317617,
+      "P(incl)": 0.6000000000000001,
+      "P(incl|data)": 0.2434359557682383
+    },
+    {
+      "BFInclusion": 0.1370112174915719,
+      "Effects": "contGamma ✻ contBinom",
+      "P(excl)": 0.8,
+      "P(excl|data)": 0.9668815939119819,
+      "P(incl)": 0.2,
+      "P(incl|data)": 0.03311840608801807
+    }
+  ],
+  "footnotes": [],
+  "name": "tableEffects",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Effects",
+        "title": "Effects",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl)",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl)",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl|data)",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl|data)",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFInclusion",
+        "title": "BF<sub>incl<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Analysis of Effects - contNormal"
+}

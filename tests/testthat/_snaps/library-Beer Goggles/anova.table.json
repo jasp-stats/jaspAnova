@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 15.582608695652196,
+      "Mean Sq": 21.333333333333357,
+      "Pr(>F)": 0.0002952235922900321,
+      "Sum Sq": 21.333333333333357,
+      "cases": "FaceType"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 2,
+      "F value": 6.041304347826075,
+      "Mean Sq": 8.270833333333314,
+      "Pr(>F)": 0.004943389496983043,
+      "Sum Sq": 16.54166666666663,
+      "cases": "Alcohol"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 8.50652173913046,
+      "Mean Sq": 11.645833333333364,
+      "Pr(>F)": 0.000791273868880279,
+      "Sum Sq": 23.29166666666673,
+      "cases": "FaceType ✻ Alcohol"
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 42,
+      "F value": "",
+      "Mean Sq": 1.3690476190476186,
+      "Pr(>F)": "",
+      "Sum Sq": 57.499999999999986,
+      "cases": "Residuals"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - Attractiveness"
+}

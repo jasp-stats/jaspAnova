@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BFInclusion": 0.24403450003178798,
+      "Effects": "contGamma",
+      "P(excl)": 0.4,
+      "P(excl|data)": 0.7751317995689965,
+      "P(incl)": 0.4,
+      "P(incl|data)": 0.18915890116656014
+    },
+    {
+      "BFInclusion": 0.27402345229820096,
+      "Effects": "contBinom",
+      "P(excl)": 0.4,
+      "P(excl|data)": 0.7568861460093848,
+      "P(incl)": 0.4,
+      "P(incl|data)": 0.2074045547261718
+    },
+    {
+      "BFInclusion": 0.8931744320877835,
+      "Effects": "contGamma ✻ contBinom",
+      "P(excl)": 0.2,
+      "P(excl|data)": 0.0399802076521306,
+      "P(incl)": 0.2,
+      "P(incl|data)": 0.035709299264443405
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Compares models that contain the effect to equivalent models stripped of the effect. Higher-order interactions are excluded. Analysis suggested by Sebastiaan Mathôt."
+    }
+  ],
+  "name": "tableEffects",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Effects",
+        "title": "Effects",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl)",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl)",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(incl|data)",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(excl|data)",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFInclusion",
+        "title": "BF<sub>incl<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Analysis of Effects - contNormal"
+}

@@ -1,0 +1,66 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "2 - 1",
+      "SE": 0.8493553069967518,
+      "df": 26,
+      "estimate": 1.7856801148142254,
+      "p.value": 0.04535355808571019,
+      "t.ratio": 2.1023947223315043
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "3 - 1",
+      "SE": 0.8028109054703982,
+      "df": 26,
+      "estimate": 2.2248813218355568,
+      "p.value": 0.010175013850847828,
+      "t.ratio": 2.77136409916095
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_simpleContrast_Dose_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Contrast - Dose"
+}

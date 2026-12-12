@@ -1,0 +1,100 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 1137.7094021171022,
+      "Models": "Drink + Imagery",
+      "P(M)": 0.25,
+      "P(M|data)": 0.9973700576199055,
+      "error %": ""
+    },
+    {
+      "BF10": 0.002636877215239677,
+      "BFM": 0.007910631645719132,
+      "Models": "Imagery",
+      "P(M)": 0.25,
+      "P(M|data)": 0.0026299423801002314,
+      "error %": 7.472969491833522
+    },
+    {
+      "BF10": 9.164541929412954e-29,
+      "BFM": 2.7421319136595653e-28,
+      "Models": "Drink",
+      "P(M)": 0.25,
+      "P(M|data)": 9.140439712198638e-29,
+      "error %": 6.886008007879204
+    },
+    {
+      "BF10": 2.926810652581687e-29,
+      "BFM": 8.757339927623831e-29,
+      "Models": "Null model (incl. subject)",
+      "P(M)": 0.25,
+      "P(M|data)": 2.9191133092079504e-29,
+      "error %": 4.295870189606216
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All models include subject."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<b><em>Warning.<\/em><\/b>",
+      "text": "Random slopes for repeated measures factors are excluded."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

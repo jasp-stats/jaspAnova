@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Mean": -0.12013561482758621,
+      "N": 58,
+      "SD": 1.1057598284695227,
+      "SE": 0.1451933786759117,
+      "coefOfVariation": -9.204263282428483,
+      "contBinom.": "0"
+    },
+    {
+      "Mean": -0.28349983557142855,
+      "N": 42,
+      "SD": 0.9946124072170456,
+      "SE": 0.15347202634745044,
+      "coefOfVariation": -3.5083350408732437,
+      "contBinom.": "1"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contBinom.",
+        "title": "contBinom",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - contNormal"
+}

@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 15.571979452497255,
+      "Mean Sq": 205.35000000000025,
+      "Pr(>F)": 0.00023118280977342366,
+      "Sum Sq": 205.35000000000025,
+      "cases": "supp",
+      "eta": 0.059483646607756964
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 2,
+      "F value": 91.99996489286703,
+      "Mean Sq": 1213.2171666666663,
+      "Pr(>F)": 4.046291195992278e-18,
+      "Sum Sq": 2426.4343333333327,
+      "cases": "dose",
+      "eta": 0.7028641947939038
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 4.10699109402252,
+      "Mean Sq": 54.15950000000004,
+      "Pr(>F)": 0.021860268964790996,
+      "Sum Sq": 108.31900000000007,
+      "cases": "supp ✻ dose",
+      "eta": 0.03137671836817932
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 54,
+      "F value": "",
+      "Mean Sq": 13.187148148148152,
+      "Pr(>F)": "",
+      "Sum Sq": 712.1060000000002,
+      "cases": "Residuals",
+      "eta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - len"
+}

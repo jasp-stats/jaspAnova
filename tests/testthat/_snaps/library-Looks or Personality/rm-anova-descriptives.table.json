@@ -1,0 +1,241 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Charisma.": "High",
+      "Looks.": "Attractive",
+      "Mean": 88.3,
+      "N": 10,
+      "SD": 5.696977756280567,
+      "SE": 1.8015425489162213,
+      "coefOfVariation": 0.06451843438596339,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "High",
+      "Looks.": "Attractive",
+      "Mean": 89.6,
+      "N": 10,
+      "SD": 6.6365988611972355,
+      "SE": 2.0986768318262925,
+      "coefOfVariation": 0.07406918371871915,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Attractive",
+      "Mean": 88.5,
+      "N": 10,
+      "SD": 5.7397251192408545,
+      "SE": 1.815060452008264,
+      "coefOfVariation": 0.06485565106486842,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Attractive",
+      "Mean": 87.1,
+      "N": 10,
+      "SD": 6.806043066438988,
+      "SE": 2.1522597943143906,
+      "coefOfVariation": 0.07814056333454637,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Attractive",
+      "Mean": 87.3,
+      "N": 10,
+      "SD": 5.437523946307424,
+      "SE": 1.7194960502038572,
+      "coefOfVariation": 0.06228549766675171,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Attractive",
+      "Mean": 51.8,
+      "N": 10,
+      "SD": 3.457680661303984,
+      "SE": 1.0934146311237816,
+      "coefOfVariation": 0.06675059191706532,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "High",
+      "Looks.": "Average",
+      "Mean": 82.8,
+      "N": 10,
+      "SD": 7.004760286167305,
+      "SE": 2.2150996967781533,
+      "coefOfVariation": 0.08459855418076456,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "High",
+      "Looks.": "Average",
+      "Mean": 88.4,
+      "N": 10,
+      "SD": 8.329332372872257,
+      "SE": 2.6339661686851215,
+      "coefOfVariation": 0.09422321688769521,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Average",
+      "Mean": 71.8,
+      "N": 10,
+      "SD": 4.417138339593985,
+      "SE": 1.3968217893171306,
+      "coefOfVariation": 0.06152003258487445,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Average",
+      "Mean": 68.9,
+      "N": 10,
+      "SD": 5.952590472502987,
+      "SE": 1.8823743871327332,
+      "coefOfVariation": 0.0863946367562117,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Average",
+      "Mean": 47.8,
+      "N": 10,
+      "SD": 4.184627953726724,
+      "SE": 1.3232955494186138,
+      "coefOfVariation": 0.08754451786039172,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Average",
+      "Mean": 47,
+      "N": 10,
+      "SD": 3.7416573867739413,
+      "SE": 1.1832159566199232,
+      "coefOfVariation": 0.07960973163348811,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "High",
+      "Looks.": "Ugly",
+      "Mean": 56.8,
+      "N": 10,
+      "SD": 5.731007280089988,
+      "SE": 1.8123036292090913,
+      "coefOfVariation": 0.10089801549454204,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "High",
+      "Looks.": "Ugly",
+      "Mean": 86.7,
+      "N": 10,
+      "SD": 5.437523946307424,
+      "SE": 1.7194960502038572,
+      "coefOfVariation": 0.06271653917309601,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Ugly",
+      "Mean": 48.3,
+      "N": 10,
+      "SD": 5.375872022286245,
+      "SE": 1.7,
+      "coefOfVariation": 0.11130169818398024,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "Some",
+      "Looks.": "Ugly",
+      "Mean": 51.2,
+      "N": 10,
+      "SD": 5.4528280124476085,
+      "SE": 1.7243356208503418,
+      "coefOfVariation": 0.10650054711811735,
+      "gender.": "Female"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Ugly",
+      "Mean": 45.8,
+      "N": 10,
+      "SD": 3.5839146815241634,
+      "SE": 1.1333333333333333,
+      "coefOfVariation": 0.07825141226035291,
+      "gender.": "Male"
+    },
+    {
+      "Charisma.": "None",
+      "Looks.": "Ugly",
+      "Mean": 46.1,
+      "N": 10,
+      "SD": 3.0713731999438516,
+      "SE": 0.971253485622231,
+      "coefOfVariation": 0.06662414750420502,
+      "gender.": "Female"
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Looks.",
+        "title": "Looks",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Charisma.",
+        "title": "Charisma",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "gender.",
+        "title": "gender",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

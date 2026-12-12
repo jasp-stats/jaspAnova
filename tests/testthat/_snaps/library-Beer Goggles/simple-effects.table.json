@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 14.33478260869566,
+      "Mean Sq": 19.625000000000004,
+      "Pr(>F)": 1.796198341169108e-05,
+      "Sum Sq": 39.25000000000001,
+      "modOne": "0"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 2,
+      "F value": 0.2130434782608692,
+      "Mean Sq": 0.2916666666666661,
+      "Pr(>F)": 0.8089889049404534,
+      "Sum Sq": 0.5833333333333321,
+      "modOne": "1"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_simpleEffectsContainer_simpleEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "modOne",
+        "title": "Level of FaceType",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Main Effects - Alcohol"
+}

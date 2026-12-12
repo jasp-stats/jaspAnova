@@ -1,0 +1,182 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 0.7514341824161661,
+      "Mean Sq": 0.8496764984363026,
+      "Pr(>F)": 0.5600102114013041,
+      "Sum Sq": 3.39870599374521,
+      "cases": "facFive",
+      "eta": 0.03192870413448073,
+      "omega": 0,
+      "partialEta": 0.03665276173998901
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.07182255895342135,
+      "Mean Sq": 0.08121262224730685,
+      "Pr(>F)": 0.7893999004672834,
+      "Sum Sq": 0.08121262224730685,
+      "cases": "contBinom",
+      "eta": 0.0007629414819909832,
+      "omega": 0,
+      "partialEta": 0.0009083205196120623
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 4.039213436278369,
+      "Mean Sq": 4.5672991850577205,
+      "Pr(>F)": 0.04786860682407988,
+      "Sum Sq": 4.5672991850577205,
+      "cases": "facGender",
+      "eta": 0.04290690181549582,
+      "omega": 0.03194497508802572,
+      "partialEta": 0.04864224104648983
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 0.801330995992751,
+      "Mean Sq": 0.9060968088706254,
+      "Pr(>F)": 0.5279408971250528,
+      "Sum Sq": 3.6243872354825015,
+      "cases": "facFive ✻ facGender",
+      "eta": 0.034048837387958136,
+      "omega": 0,
+      "partialEta": 0.03899168361158703
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 1.0811365746941175,
+      "Mean Sq": 1.222484098559093,
+      "Pr(>F)": 0.301615301439538,
+      "Sum Sq": 1.222484098559093,
+      "cases": "contBinom ✻ facGender",
+      "eta": 0.011484468843093105,
+      "omega": 0.0008528212682901296,
+      "partialEta": 0.013500514864517546
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 0.702807193128186,
+      "Mean Sq": 0.7946920287987105,
+      "Pr(>F)": 0.5923486415915122,
+      "Sum Sq": 3.178768115194842,
+      "cases": "facFive ✻ contBinom ✻ facGender",
+      "eta": 0.029862526164063877,
+      "omega": 0,
+      "partialEta": 0.0343623829478194
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 0.060802331234777865,
+      "Mean Sq": 0.06875161272836294,
+      "Pr(>F)": 0.8058718972183752,
+      "Sum Sq": 0.06875161272836294,
+      "cases": "contGamma",
+      "eta": 0.0006458781388011001,
+      "omega": 0,
+      "partialEta": 0.0007690578572683738
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 0.21593743564292361,
+      "Mean Sq": 0.24416904166967868,
+      "Pr(>F)": 0.9288447390393091,
+      "Sum Sq": 0.9766761666787147,
+      "cases": "facFive ✻ contBinom",
+      "eta": 0.009175258000684017,
+      "omega": 0,
+      "partialEta": 0.010815291610472295
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 79,
+      "F value": "",
+      "Mean Sq": 1.1307397484956667,
+      "Pr(>F)": "",
+      "Sum Sq": 89.32844013115766,
+      "cases": "Residuals",
+      "eta": "",
+      "omega": "",
+      "partialEta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANCOVA - contNormal"
+}

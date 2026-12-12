@@ -1,0 +1,109 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Alcohol.": "Placebo",
+      "Facetype.": "Unattractive",
+      "Mean": 3.5,
+      "N": 8,
+      "SD": 1.6035674514745464,
+      "SE": 0.5669467095138409,
+      "coefOfVariation": 0.4581621289927275
+    },
+    {
+      "Alcohol.": "Low dose",
+      "Facetype.": "Unattractive",
+      "Mean": 4.875,
+      "N": 8,
+      "SD": 1.246423454758225,
+      "SE": 0.4406772385447523,
+      "coefOfVariation": 0.25567660610425125
+    },
+    {
+      "Alcohol.": "High dose",
+      "Facetype.": "Unattractive",
+      "Mean": 6.625,
+      "N": 8,
+      "SD": 1.0606601717798212,
+      "SE": 0.37499999999999994,
+      "coefOfVariation": 0.16009964857053904
+    },
+    {
+      "Alcohol.": "Placebo",
+      "Facetype.": "Attractive",
+      "Mean": 6.375,
+      "N": 8,
+      "SD": 0.9161253813129043,
+      "SE": 0.3238992347717331,
+      "coefOfVariation": 0.14370594216673008
+    },
+    {
+      "Alcohol.": "Low dose",
+      "Facetype.": "Attractive",
+      "Mean": 6.5,
+      "N": 8,
+      "SD": 0.9258200997725514,
+      "SE": 0.32732683535398854,
+      "coefOfVariation": 0.14243386150346946
+    },
+    {
+      "Alcohol.": "High dose",
+      "Facetype.": "Attractive",
+      "Mean": 6.125,
+      "N": 8,
+      "SD": 1.1259916264596033,
+      "SE": 0.3980981573144277,
+      "coefOfVariation": 0.18383536758524135
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Facetype.",
+        "title": "Facetype",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Alcohol.",
+        "title": "Alcohol",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - Attractiveness"
+}

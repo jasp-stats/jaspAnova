@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 1.1125546178852426,
+      "bonferroni": 8.646277611861847e-10,
+      "contrast_A": "Positive",
+      "contrast_B": "Neutral",
+      "df": 19,
+      "estimate": 13.266666666666667,
+      "t.ratio": 11.924508202468397
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.9146213343116099,
+      "bonferroni": 5.3618035128332214e-11,
+      "contrast_A": "Positive",
+      "contrast_B": "Negative",
+      "df": 19,
+      "estimate": 26.85,
+      "t.ratio": 14.023660720177732
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.9798509897263654,
+      "bonferroni": 4.546559862061583e-06,
+      "contrast_A": "Neutral",
+      "contrast_B": "Negative",
+      "df": 19,
+      "estimate": 13.583333333333332,
+      "t.ratio": 6.860785687316135
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 3 estimates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Drink"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Imagery1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Imagery"
+}

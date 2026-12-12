@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 1.145319497341325,
+      "Models": "Null model (incl. facFive)",
+      "P(M)": 0.25,
+      "P(M|data)": 0.2762922129587107,
+      "error %": ""
+    },
+    {
+      "BF10": 1.8540287287270023,
+      "BFM": 3.150738615847338,
+      "Models": "facGender",
+      "P(M)": 0.25,
+      "P(M|data)": 0.5122537003490085,
+      "error %": 25.51206433502723
+    },
+    {
+      "BF10": 0.5056392311328143,
+      "BFM": 0.4871725953779358,
+      "Models": "facGender + contGamma",
+      "P(M)": 0.25,
+      "P(M|data)": 0.1397041821284262,
+      "error %": 6.466443961724093
+    },
+    {
+      "BF10": 0.259688479076234,
+      "BFM": 0.2318876289373574,
+      "Models": "contGamma",
+      "P(M)": 0.25,
+      "P(M|data)": 0.07174990456385451,
+      "error %": 10.208917551010538
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All models include facFive."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

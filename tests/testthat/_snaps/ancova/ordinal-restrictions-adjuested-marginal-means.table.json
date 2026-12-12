@@ -1,0 +1,60 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Group": "Behavioral",
+      "SE": 0.46759271451026785,
+      "lsmean": 1.951081582200247
+    },
+    {
+      "Group": "Both",
+      "SE": 0.7028200991258681,
+      "lsmean": 4.068634116192827
+    },
+    {
+      "Group": "No",
+      "SE": 0.6974174211257788,
+      "lsmean": -0.17079728059332
+    },
+    {
+      "Group": "Physical",
+      "SE": 0.46759271451026674,
+      "lsmean": 1.951081582200247
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Covariates (Age) held fixed at their mean values."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_Group",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Group",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Group"
+}

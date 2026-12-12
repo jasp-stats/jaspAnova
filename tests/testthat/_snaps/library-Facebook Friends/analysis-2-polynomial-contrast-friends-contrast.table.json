@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "linear",
+      "SE": 0.22475606968075712,
+      "df": 129,
+      "estimate": -0.03937104134478075,
+      "p.value": 0.8612188893702798,
+      "t.ratio": -0.17517231637260458
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "quadratic",
+      "SE": 0.2219793976341416,
+      "df": 129,
+      "estimate": -0.7467935904882415,
+      "p.value": 0.0010110458168693405,
+      "t.ratio": -3.3642473060454
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "cubic",
+      "SE": 0.20316874983547414,
+      "df": 129,
+      "estimate": 0.35355906982324187,
+      "p.value": 0.08420447849546359,
+      "t.ratio": 1.7402236815925365
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "quartic",
+      "SE": 0.20673619106817562,
+      "df": 129,
+      "estimate": -0.23491555627278563,
+      "p.value": 0.2579350921782191,
+      "t.ratio": -1.1363059126658537
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_polynomialContrast_Friends_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Polynomial Contrast - Friends"
+}

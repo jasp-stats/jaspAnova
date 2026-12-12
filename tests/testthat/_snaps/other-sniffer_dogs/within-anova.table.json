@@ -1,0 +1,219 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "F value": [
+          1
+        ],
+        "Mean Sq": [
+          1
+        ],
+        "Pr(F)": [
+          1
+        ],
+        "Sum Sq": [
+          1
+        ],
+        "num Df": [
+          1
+        ],
+        "p": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "F value": 3.7938060309698405,
+      "Mean Sq": 27.70833333333329,
+      "Sum Sq": 83.12499999999987,
+      "case": "Entity",
+      "correction": "None",
+      "eta": 0.3274249138355487,
+      "genEta": 0.3274249138355487,
+      "num Df": 3,
+      "omega": 0.23878517692950654,
+      "p": 0.02557029686303949,
+      "partialEta": 0.3514799154334035,
+      "partialOmega": 0.23878517692950654
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 3.7938060309698405,
+      "Mean Sq": 52.00068422793576,
+      "Sum Sq": 83.12499999999987,
+      "case": "Entity",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.3274249138355487,
+      "genEta": 0.3274249138355487,
+      "num Df": 1.5985366583954206,
+      "omega": 0.23878517692950654,
+      "p": 0.06258412068696338,
+      "partialEta": 0.3514799154334035,
+      "partialOmega": 0.23878517692950654
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 3.7938060309698405,
+      "Mean Sq": 41.618876049421445,
+      "Sum Sq": 83.12499999999987,
+      "case": "Entity",
+      "correction": "Huynh-Feldt",
+      "eta": 0.3274249138355487,
+      "genEta": 0.3274249138355487,
+      "num Df": 1.9972908422921098,
+      "omega": 0.23878517692950654,
+      "p": 0.048330613551943125,
+      "partialEta": 0.3514799154334035,
+      "partialOmega": 0.23878517692950654
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 7.303571428571426,
+      "Sum Sq": 153.37499999999994,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "genEta": "",
+      "num Df": 21,
+      "omega": "",
+      "p": "",
+      "partialEta": "",
+      "partialOmega": null
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 13.70673244848061,
+      "Sum Sq": 153.37499999999994,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "eta": "",
+      "genEta": "",
+      "num Df": 11.189756608767945,
+      "omega": "",
+      "p": "",
+      "partialEta": "",
+      "partialOmega": null
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 10.970217167054816,
+      "Sum Sq": 153.37499999999994,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "eta": "",
+      "genEta": "",
+      "num Df": 13.98103589604477,
+      "omega": "",
+      "p": "",
+      "partialEta": "",
+      "partialOmega": null
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    },
+    {
+      "cols": [
+        "F value",
+        "Mean Sq",
+        "Pr(F)",
+        "Sum Sq",
+        "num Df",
+        "p"
+      ],
+      "myOrder": 50,
+      "rows": [
+        "EntityNone"
+      ],
+      "symbol": 0,
+      "text": "Mauchly's test of sphericity indicates that the assumption of sphericity is violated (p < .05)."
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "correction",
+        "title": "Sphericity Correction",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "num Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "genEta",
+        "title": "η²<sub>G<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmega",
+        "title": "ω²ₚ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

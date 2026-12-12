@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "GG eps": 0.5328455527984735,
+      "HF eps": 0.6657636140973697,
+      "LB": 0.3333333333333333,
+      "Test statistic": 0.1362480293725349,
+      "approxChi": 11.405981434056388,
+      "case": "Animal",
+      "dfSphericity": 5,
+      "p-value": 0.04684581230678974
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_assumptionsContainer_sphericityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Test statistic",
+        "title": "Mauchly's W",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "approxChi",
+        "title": "Approx. Χ²",
+        "type": "number"
+      },
+      {
+        "name": "dfSphericity",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p-value",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "GG eps",
+        "title": "Greenhouse-Geisser ε",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "HF eps",
+        "title": "Huynh-Feldt ε",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LB",
+        "title": "Lower Bound ε",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test of Sphericity"
+}

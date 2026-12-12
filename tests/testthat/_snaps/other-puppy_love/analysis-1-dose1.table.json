@@ -1,0 +1,150 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.8493553069967518,
+      "cohenD": -1.0241116884520194,
+      "cohenD_LowerCI": -2.322512226774327,
+      "cohenD_UpperCI": 0.274288849870288,
+      "contrast_A": "No puppies",
+      "contrast_B": "15 mins",
+      "df": 26,
+      "estimate": -1.7856801148142254,
+      "lower.CL": -3.8962378633015367,
+      "sidak": 0.1299831283490437,
+      "t.ratio": -2.1023947223315043,
+      "tukey": 0.10892645368412956,
+      "upper.CL": 0.32487763367308586
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.8028109054703982,
+      "cohenD": -1.2759995187309467,
+      "cohenD_LowerCI": -2.5382101597310003,
+      "cohenD_UpperCI": -0.013788877730893212,
+      "contrast_A": "No puppies",
+      "contrast_B": "30 mins",
+      "df": 26,
+      "estimate": -2.2248813218355568,
+      "lower.CL": -4.219781174880383,
+      "sidak": 0.030215502260360072,
+      "t.ratio": -2.77136409916095,
+      "tukey": 0.026601419545587812,
+      "upper.CL": -0.22998146879073067
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.8112214029639403,
+      "cohenD": -0.25188783027892736,
+      "cohenD_LowerCI": -1.4457774656735158,
+      "cohenD_UpperCI": 0.9420018051156611,
+      "contrast_A": "15 mins",
+      "contrast_B": "30 mins",
+      "df": 26,
+      "estimate": -0.4392012070213316,
+      "lower.CL": -2.455000253262929,
+      "sidak": 0.9324994707078164,
+      "t.ratio": -0.5414073216222262,
+      "tukey": 0.8517130693000498,
+      "upper.CL": 1.576597839220266
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 3 estimates (ci for mean difference corrected using the Tukey method; ci for effect size corrected using the Bonferroni method)."
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_Dose1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "tukey",
+        "title": "p<sub>Tukey<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "sidak",
+        "title": "p<sub>Sidak<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Dose"
+}

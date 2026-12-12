@@ -1,0 +1,399 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F value": 423.7325159861022,
+      "Mean Sq": 10389.816666666655,
+      "Sum Sq": 20779.63333333331,
+      "case": "Looks",
+      "correction": "None",
+      "eta": 0.32461989016677,
+      "num Df": 2,
+      "p": 9.594811600548804e-26,
+      "partialEta": 0.959251358347896
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 423.7325159861022,
+      "Mean Sq": 10803.275247988795,
+      "Sum Sq": 20779.63333333331,
+      "case": "Looks",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.32461989016677,
+      "num Df": 1.9234568088230257,
+      "p": 7.62411424168041e-25,
+      "partialEta": 0.959251358347896
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 423.7325159861022,
+      "Mean Sq": 10389.816666666655,
+      "Sum Sq": 20779.63333333331,
+      "case": "Looks",
+      "correction": "Huynh-Feldt",
+      "eta": 0.32461989016677,
+      "num Df": 2,
+      "p": 9.594811600548804e-26,
+      "partialEta": 0.959251358347896
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 80.42699259855985,
+      "Mean Sq": 1972.0499999999997,
+      "Sum Sq": 3944.0999999999995,
+      "case": "Looks ✻ gender",
+      "correction": "None",
+      "eta": 0.061614817175475935,
+      "num Df": 2,
+      "p": 5.234186718630532e-14,
+      "partialEta": 0.8171233365483995
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 80.42699259855985,
+      "Mean Sq": 2050.5269377030704,
+      "Sum Sq": 3944.0999999999995,
+      "case": "Looks ✻ gender",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.061614817175475935,
+      "num Df": 1.9234568088230257,
+      "p": 1.4870264358977952e-13,
+      "partialEta": 0.8171233365483995
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 80.42699259855985,
+      "Mean Sq": 1972.0499999999997,
+      "Sum Sq": 3944.0999999999995,
+      "case": "Looks ✻ gender",
+      "correction": "Huynh-Feldt",
+      "eta": 0.061614817175475935,
+      "num Df": 2,
+      "p": 5.234186718630532e-14,
+      "partialEta": 0.8171233365483995
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 24.519753086419794,
+      "Sum Sq": 882.7111111111126,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 36,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 25.495506812470172,
+      "Sum Sq": 882.7111111111126,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "eta": "",
+      "num Df": 34.622222558814464,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 22.82154392367249,
+      "Sum Sq": 882.7111111111126,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "eta": "",
+      "num Df": 38.6788516177246,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 328.24977325054084,
+      "Mean Sq": 11616.8,
+      "Sum Sq": 23233.6,
+      "case": "Charisma",
+      "correction": "None",
+      "eta": 0.36295581154842366,
+      "num Df": 2,
+      "p": 7.689429754921495e-24,
+      "partialEta": 0.948014406389299
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 328.24977325054084,
+      "Mean Sq": 12437.761441236978,
+      "Sum Sq": 23233.6,
+      "case": "Charisma",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.36295581154842366,
+      "num Df": 1.867988874828374,
+      "p": 2.0566205185281067e-22,
+      "partialEta": 0.948014406389299
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 328.24977325054084,
+      "Mean Sq": 11616.8,
+      "Sum Sq": 23233.6,
+      "case": "Charisma",
+      "correction": "Huynh-Feldt",
+      "eta": 0.36295581154842366,
+      "num Df": 2,
+      "p": 7.689429754921495e-24,
+      "partialEta": 0.948014406389299
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 62.44868485313617,
+      "Mean Sq": 2210.0666666666675,
+      "Sum Sq": 4420.133333333335,
+      "case": "Charisma ✻ gender",
+      "correction": "None",
+      "eta": 0.06905142040631843,
+      "num Df": 2,
+      "p": 1.974985963907539e-12,
+      "partialEta": 0.7762548880337813
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 62.44868485313617,
+      "Mean Sq": 2366.2524937357807,
+      "Sum Sq": 4420.133333333335,
+      "case": "Charisma ✻ gender",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.06905142040631843,
+      "num Df": 1.867988874828374,
+      "p": 9.442425658493466e-12,
+      "partialEta": 0.7762548880337813
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 62.44868485313617,
+      "Mean Sq": 2210.0666666666675,
+      "Sum Sq": 4420.133333333335,
+      "case": "Charisma ✻ gender",
+      "correction": "Huynh-Feldt",
+      "eta": 0.06905142040631843,
+      "num Df": 2,
+      "p": 1.974985963907539e-12,
+      "partialEta": 0.7762548880337813
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 35.39012345679011,
+      "Sum Sq": 1274.0444444444438,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 36,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 37.89115013871981,
+      "Sum Sq": 1274.0444444444438,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "eta": "",
+      "num Df": 33.623799746910734,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 34.092766544905416,
+      "Sum Sq": 1274.0444444444438,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "eta": "",
+      "num Df": 37.36993425764763,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 36.63253334522906,
+      "Mean Sq": 1013.8166666666668,
+      "Sum Sq": 4055.2666666666673,
+      "case": "Looks ✻ Charisma",
+      "correction": "None",
+      "eta": 0.0633514652935951,
+      "num Df": 4,
+      "p": 1.1013081325369722e-16,
+      "partialEta": 0.6705259870294501
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 36.63253334522906,
+      "Mean Sq": 1268.2945403060671,
+      "Sum Sq": 4055.2666666666673,
+      "case": "Looks ✻ Charisma",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.0633514652935951,
+      "num Df": 3.1974171123436697,
+      "p": 9.003598424393426e-14,
+      "partialEta": 0.6705259870294501
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 36.63253334522906,
+      "Mean Sq": 1021.7442674720128,
+      "Sum Sq": 4055.2666666666673,
+      "case": "Looks ✻ Charisma",
+      "correction": "Huynh-Feldt",
+      "eta": 0.0633514652935951,
+      "num Df": 3.968964442247529,
+      "p": 1.426883124758657e-16,
+      "partialEta": 0.6705259870294501
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 24.115961100950166,
+      "Mean Sq": 667.4166666666667,
+      "Sum Sq": 2669.666666666667,
+      "case": "Looks ✻ Charisma ✻ gender",
+      "correction": "None",
+      "eta": 0.0417055915382797,
+      "num Df": 4,
+      "p": 1.1078009545646225e-12,
+      "partialEta": 0.5726085899629652
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 24.115961100950166,
+      "Mean Sq": 834.944760994862,
+      "Sum Sq": 2669.666666666667,
+      "case": "Looks ✻ Charisma ✻ gender",
+      "correction": "Greenhouse-Geisser",
+      "eta": 0.0417055915382797,
+      "num Df": 3.1974171123436697,
+      "p": 1.4704218266805373e-10,
+      "partialEta": 0.5726085899629652
+    },
+    {
+      ".isNewGroup": false,
+      "F value": 24.115961100950166,
+      "Mean Sq": 672.6355716996293,
+      "Sum Sq": 2669.666666666667,
+      "case": "Looks ✻ Charisma ✻ gender",
+      "correction": "Huynh-Feldt",
+      "eta": 0.0417055915382797,
+      "num Df": 3.968964442247529,
+      "p": 1.3378764445001812e-12,
+      "partialEta": 0.5726085899629652
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 27.67530864197532,
+      "Sum Sq": 1992.622222222223,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 72,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 34.622081098064356,
+      "Sum Sq": 1992.622222222223,
+      "case": "Residuals",
+      "correction": "Greenhouse-Geisser",
+      "eta": "",
+      "num Df": 57.55350802218605,
+      "p": "",
+      "partialEta": ""
+    },
+    {
+      ".isNewGroup": 0,
+      "F value": "",
+      "Mean Sq": 27.891717393470486,
+      "Sum Sq": 1992.622222222223,
+      "case": "Residuals",
+      "correction": "Huynh-Feldt",
+      "eta": "",
+      "num Df": 71.44135996045551,
+      "p": "",
+      "partialEta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "correction",
+        "title": "Sphericity Correction",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "num Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

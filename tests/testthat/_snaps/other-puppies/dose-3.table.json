@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "SE": 0.8869423130433378,
+      "contrast": "15 mins - No puppies",
+      "lowerCI": -1.2196351139953228,
+      "meanDiff": 1.0000000000000009,
+      "p": 0.4458885797801042,
+      "t": 1.1274690420042446,
+      "upperCI": 3.2196351139953245
+    },
+    {
+      ".footnotes": {
+        "p": [
+          2
+        ]
+      },
+      "SE": 0.8869423130433379,
+      "contrast": "30 mins - No puppies",
+      "lowerCI": 0.5803648860046771,
+      "meanDiff": 2.800000000000001,
+      "p": 0.015237702014806564,
+      "t": 3.156913317611883,
+      "upperCI": 5.019635113995325
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": " ",
+      "text": "* p < .05"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results based on uncorrected means."
+    },
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 34,
+      "rows": [
+        "30 mins - No puppies"
+      ],
+      "symbol": "*",
+      "text": ""
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocDunnettContainer_Dose",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "contrast",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "meanDiff",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p<sub>Dunnett<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Dunnett Post Hoc Comparisons - Dose"
+}

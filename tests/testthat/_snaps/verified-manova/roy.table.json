@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "appF": 745.229671237403,
+      "cases": "(Intercept)",
+      "df": 1,
+      "dfDen": 26,
+      "dfNum": 2,
+      "p": 1.1062505522129845e-23,
+      "testStat": 57.325359325954075
+    },
+    {
+      "appF": 4.5197644093942975,
+      "cases": "Group",
+      "df": 2,
+      "dfDen": 27,
+      "dfNum": 2,
+      "p": 0.020271827738811258,
+      "testStat": 0.33479736365883683
+    },
+    {
+      "appF": "",
+      "cases": "Residuals",
+      "df": 27,
+      "dfDen": "",
+      "dfNum": "",
+      "p": "",
+      "testStat": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "manovaContainer_Roy",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "appF",
+        "title": "Approx. F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "Largest Root",
+        "type": "number"
+      },
+      {
+        "name": "dfNum",
+        "title": "Num df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dfDen",
+        "title": "Den df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MANOVA: Roy Test"
+}

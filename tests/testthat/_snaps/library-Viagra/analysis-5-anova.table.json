@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 4.141928803863772,
+      "Mean Sq": 12.592597104191057,
+      "Pr(>F)": 0.02744654286399578,
+      "Sum Sq": 25.185194208382114,
+      "cases": "dose",
+      "eta": 0.21109382505551602,
+      "partialEta": 0.2416255983358294
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 4.958681133275207,
+      "Mean Sq": 15.075747709916925,
+      "Pr(>F)": 0.03483338064744074,
+      "Sum Sq": 15.075747709916925,
+      "cases": "partnerLibido",
+      "eta": 0.12635984552380924,
+      "partialEta": 0.16017094242252738
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 26,
+      "F value": "",
+      "Mean Sq": 3.040273674536398,
+      "Pr(>F)": "",
+      "Sum Sq": 79.04711553794634,
+      "cases": "Residuals",
+      "eta": "",
+      "partialEta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANCOVA - libido"
+}

@@ -1,0 +1,124 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "SE": 0.824621125123532,
+      "contrast": "No puppies - 15 mins",
+      "df": 7.999999999999998,
+      "lowerCI": -3.3563089273418965,
+      "meanDiff": -1,
+      "pTukey": 0.47896489393065,
+      "t": -1.212678125181665,
+      "upperCI": 1.3563089273418965
+    },
+    {
+      ".footnotes": {
+        "pTukey": [
+          2
+        ]
+      },
+      "SE": 0.916515138991168,
+      "contrast": "No puppies - 30 mins",
+      "df": 7.719912472647703,
+      "lowerCI": -5.438939193993567,
+      "meanDiff": -2.8,
+      "pTukey": 0.03884141079464676,
+      "t": -3.055050463303893,
+      "upperCI": -0.1610608060064318
+    },
+    {
+      "SE": 0.916515138991168,
+      "contrast": "15 mins - 30 mins",
+      "df": 7.719912472647703,
+      "lowerCI": -4.438939193993567,
+      "meanDiff": -1.7999999999999998,
+      "pTukey": 0.18539334448116818,
+      "t": -1.9639610121239313,
+      "upperCI": 0.8389391939935682
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": " ",
+      "text": "* p < .05"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results based on uncorrected means."
+    },
+    {
+      "cols": [
+        "pTukey"
+      ],
+      "myOrder": 39,
+      "rows": [
+        "2"
+      ],
+      "symbol": "*",
+      "text": ""
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocGamesContainer_Dose",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "contrast",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "meanDiff",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pTukey",
+        "title": "p<sub>tukey<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Games-Howell Post Hoc Comparisons - Dose"
+}

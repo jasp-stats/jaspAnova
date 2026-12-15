@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Condition": "Abstract Art",
+      "SE": 0.10716326006176528,
+      "lower.CL": 4.539827897076527,
+      "lsmean": 4.781148976293098,
+      "upper.CL": 5.022470055509669
+    },
+    {
+      ".isNewGroup": false,
+      "Condition": "Nudes",
+      "SE": 0.11977415587235785,
+      "lower.CL": 4.567348518183131,
+      "lsmean": 4.837068089430888,
+      "upper.CL": 5.106787660678645
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Sidak CI adjustment"
+    }
+  ],
+  "name": "anovaContainer_marginalMeansContainer_Condition",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Condition",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Condition"
+}

@@ -51,41 +51,11 @@ test_that("Within subjects table results match", {
 
   results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures", dataset = "AnovaRepeatedMeasures.csv",
                             options = options)
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable$data
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable
+  table <- snapshotTableNode$data
 
-  refTable <- list(1, 1, 1, 1, 1, 1, "TRUE", 5.10598105687077, 1046.17222222222,
-                   2092.34444444444, "Drink", "None", 2, 0.0108629307294978, "FALSE",
-                   5.10598105687077, 1812.76427443316, 2092.34444444444, "Drink",
-                   "Greenhouse-Geisser", 1.15422864073086, 0.0297686804863521,
-                   "FALSE", 5.10598105687077, 1770.93939197604, 2092.34444444444,
-                   "Drink", "Huynh-Feldt", 1.18148845405137, 0.028813909529067,
-                   "TRUE", "", 204.891520467836, 7785.87777777778, "Residuals",
-                   "None", 38, "", 0, "", 355.027614525487, 7785.87777777778, "Residuals",
-                   "Greenhouse-Geisser", 21.9303441738863, "", 0, "", 346.836263638895,
-                   7785.87777777778, "Residuals", "Huynh-Feldt", 22.4482806269761,
-                   "", 1, 1, 1, 1, 1, 1, "TRUE", 122.564824909945, 10814.3388888889,
-                   21628.6777777778, "Imagery", "None", 2, 2.68019659683571e-17,
-                   "FALSE", 122.564824909945, 14468.4903478118, 21628.6777777778,
-                   "Imagery", "Greenhouse-Geisser", 1.49488144635967, 1.75728558571484e-13,
-                   "FALSE", 122.564824909945, 13571.4963320567, 21628.6777777778,
-                   "Imagery", "Huynh-Feldt", 1.59368408969683, 3.14280380271786e-14,
-                   "TRUE", "", 88.2336257309941, 3352.87777777778, "Residuals",
-                   "None", 38, "", 0, "", 118.047656482539, 3352.87777777778, "Residuals",
-                   "Greenhouse-Geisser", 28.4027474808338, "", 0, "", 110.729129193702,
-                   3352.87777777778, "Residuals", "Huynh-Feldt", 30.2799977042398,
-                   "", "TRUE", 17.1549223629789, 656.105555555556, 2624.42222222222,
-                   "Drink <unicode> Imagery", "None", 4, 4.58904028152479e-10,
-                   "FALSE", 17.1549223629789, 821.777615847198, 2624.42222222222,
-                   "Drink <unicode> Imagery", "Greenhouse-Geisser", 3.19359175963514,
-                   1.90024850184092e-08, "FALSE", 17.1549223629789, 670.4615906467,
-                   2624.42222222222, "Drink <unicode> Imagery", "Huynh-Feldt",
-                   3.91435133471376, 6.80963952075043e-10, "TRUE", "", 38.2459064327485,
-                   2906.68888888889, "Residuals", "None", 76, "", 0, "", 47.9033130234755,
-                   2906.68888888889, "Residuals", "Greenhouse-Geisser", 60.6782434330676,
-                   "", 0, "", 39.0827528367944, 2906.68888888889, "Residuals",
-                   "Huynh-Feldt", 74.3726753595615, "")
 
-  jaspTools::expect_equal_tables(table, refTable)
+  jaspTools::expect_snapshot_table(snapshotTableNode, "within-subjects")
 })
 
 test_that("Sphericity Assumptions table match (Field Chapter 8)", {
@@ -97,15 +67,10 @@ test_that("Sphericity Assumptions table match (Field Chapter 8)", {
                             options = options)
 
   # isNewgroup is FALSE now, so changed here
-  refTable <- list("Drink", 0.267241056560857, 23.7528754979348, 2, 6.95230186958065e-06,
-                   0.577114320365429, 0.590744227025686, 0.5, "FALSE", "Imagery",
-                   0.662101262364057, 7.42206186804268, 2, 0.0244523015633462,
-                   0.747440723179836, 0.796842044848417, 0.5, "FALSE", "Drink <unicode> Imagery",
-                   0.595043993796251, 9.04133890303752, 9, 0.435658665786593, 0.798397939908785,
-                   0.97858783367844, 0.25, "FALSE")
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_assumptionsContainer$collection$rmAnovaContainer_assumptionsContainer_sphericityTable$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_assumptionsContainer$collection$rmAnovaContainer_assumptionsContainer_sphericityTable
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "sphericity-assumptions-table-match-field-chapter-8")
 
 })
 
@@ -135,8 +100,9 @@ test_that("Post-hoc tests match (Field Chapter 8)", {
                    0.00112213065327869, 1.88584835284472, 4.31424223366509, 7.74748498048862
   )
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[1]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[1]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-field-chapter-8-1")
 
 
   refTable <- list("TRUE", 1.11255461788524, 8.64627761186185e-10, 1.37299175877066,
@@ -150,8 +116,9 @@ test_that("Post-hoc tests match (Field Chapter 8)", {
                    "Neutral", "Negative", 19, 13.5833333333333, 1.51551995402052e-06,
                    8.38601479290267, 6.86078568731614, 18.780651873764)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[3]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[3]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-field-chapter-8-3")
 
 
   refTable <- list("TRUE", 3.46721486893565, 1, -0.445014916787477, -1.81373548045414,
@@ -269,8 +236,9 @@ test_that("Post-hoc tests match (Field Chapter 8)", {
                    -1.04304119549722, 0.463486885262369, "Wine, Negative", "Water, Negative",
                    19, -2.8, 0.922662837497563, -9.87752111223013, -1.47941105420149,
                    4.27752111223013)
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[2]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[2]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-field-chapter-8-2")
 
 })
 
@@ -300,8 +268,9 @@ test_that("Post-hoc tests match (pooled errors)", {
                    -0.199590871891703, 1.19656227461714, "Wine", "Water", 38, 4.81666666666667,
                    0.146254753280509, -1.72882277967214, 1.84308441634403, 11.3621561130055)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[1]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[1]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-pooled-errors-1")
 
 
   refTable <-list("TRUE", 1.71496963754459, 7.62555340826258e-09, 1.37299175877066,
@@ -315,8 +284,9 @@ test_that("Post-hoc tests match (pooled errors)", {
                   "Neutral", "Negative", 38, 13.5833333333333, 2.89922577241315e-09,
                   9.28799678641767, 7.92045120564427, 17.878669880249)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[3]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[3]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-pooled-errors-3")
 
 
   refTable <- list("TRUE", 3.06258786722021, 1, -0.445014916787476, -1.50992951200853,
@@ -444,8 +414,9 @@ test_that("Post-hoc tests match (pooled errors)", {
                    67.0001287304359, -2.79999999999999, 1, -13.0169752077379, -0.914259482958586,
                    7.4169752077379)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[2]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_postHocStandardContainer$collection[[2]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-tests-match-pooled-errors-2")
 
 })
 
@@ -458,21 +429,10 @@ test_that("Descriptives Match", {
   results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures", dataset = "AnovaRepeatedMeasures.csv",
                             options = options)
 
-  refTable <- list("Beer", "Positive", 21.05, 20, 13.0079934938807, 2.90867577031922,
-                   0.617956935576279, "Beer", "Neutral", 10, 20, 10.295630140987,
-                   2.30217288664427, 1.0295630140987, "Beer", "Negative", 4.45,
-                   20, 17.3037111930543, 3.86922744906933, 3.88847442540545, "Wine",
-                   "Positive", 25.35, 20, 6.73775692801786, 1.50660825069181, 0.265789227929698,
-                   "Wine", "Neutral", 11.65, 20, 6.24310145596511, 1.39599992459659,
-                   0.535888536992713, "Wine", "Negative", -12, 20, 6.18146635643918,
-                   1.3822178973626, -0.515122196369932, "Water", "Positive", 17.4,
-                   20, 7.07404447704126, 1.58180443265212, 0.406554280289727, "Water",
-                   "Neutral", 2.35, 20, 6.83855170878193, 1.52914664884837, 2.91002200373699,
-                   "Water", "Negative", -9.2, 20, 6.8024763292882, 1.52107994876217,
-                   -0.739399601009587)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_descriptivesContainer$collection$rmAnovaContainer_descriptivesContainer_tableDescriptives$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_descriptivesContainer$collection$rmAnovaContainer_descriptivesContainer_tableDescriptives
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "descriptives")
 })
 
 # Error handling
@@ -527,12 +487,10 @@ test_that("Between Subjects table match", {
   results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures",
                             dataset = "AnovaMixedEffects.csv", options = options)
 
-  refTable <- list("gender", 0.200000000000001, 1, 0.200000000000001, 0.00473545746857648,
-                0.945895847556855, TRUE, "Residuals", 760.222222222222, 18, "", "",
-                42.2345679012346, TRUE)
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_betweenTable$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_betweenTable
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "between-subjects")
 })
 
 test_that("Homogeneity tests correct", {
@@ -543,18 +501,10 @@ test_that("Homogeneity tests correct", {
   results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures",
                             dataset = "AnovaMixedEffects.csv", options = options)
 
-  refTable <- list("att_high", 1.13105200239091, 1, 18, 0.301611198987337, "TRUE",
-                "att_some", 0.598562976996908, 1, 18, 0.449169168742317, "FALSE",
-                "att_none", 1.94893878806521, 1, 18, 0.179682774529315, "FALSE",
-                "av_high", 0.101977401129945, 1, 18, 0.753145830077659, "FALSE",
-                "av_some", 1.76314835904338, 1, 18, 0.200826123727507, "FALSE",
-                "av_none", 0.00399511707912524, 1, 18, 0.950298338730636, "FALSE",
-                "ug_high", 0.00491266375545877, 1, 18, 0.944894541517532, "FALSE",
-                "ug_some", 0.123626373626372, 1, 18, 0.729216564281406, "FALSE",
-                "ug_none", 0.0819838056680181, 1, 18, 0.777896246470082, "FALSE")
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_assumptionsContainer$collection$rmAnovaContainer_assumptionsContainer_rmAnovaLevenesTable$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_assumptionsContainer$collection$rmAnovaContainer_assumptionsContainer_rmAnovaLevenesTable
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "homogeneity-tests-correct")
 })
 
 
@@ -574,15 +524,17 @@ test_that("Contrast table match", {
   refTable <- list("Some - High", 1.08612650363252, 36, -12.8, 6.48261408516436e-14,
                    -11.7849992217212, "None - High, Some", 0.940613143869335, 36,
                    -21.4, 5.89263452901201e-23, -22.7511173317952)
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_contrastContainer$collection[[1]]$collection[[1]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_contrastContainer$collection[[1]]$collection[[1]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "contrast-1")
 
   # Repeated contrast
   refTable <- list("Attractive - Average", 14.31667, 0.9040603, 15.83596, 36,
                    8.431449e-18, "Average - Ugly", 11.96667, 0.9040603, 36,
                    13.23658, 2.1268e-15)
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_contrastContainer$collection[[2]]$collection[[1]]$data
-  jaspTools::expect_equal_tables(table, refTable)
+  snapshotTableNode <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_contrastContainer$collection[[2]]$collection[[1]]
+  table <- snapshotTableNode$data
+  jaspTools::expect_snapshot_table(snapshotTableNode, "contrast-1-2")
 })
 
 # https://github.com/jasp-stats/jasp-issues/issues/4488
@@ -754,14 +706,9 @@ test_that("Effect Size Calculation correct", {
                             dataset = "AnovaRepeatedMeasuresOneWay.csv",
                             options = options)
 
-  refTable <- list(1, 1, 1, 1, 1, 1, "TRUE", 3.79380603096984, 27.7083333333333,
-                   83.1249999999999, "Animal", 0.327424913835549, 0.327424913835549,
-                   3, 0.238785176929507, 0.0255702968630395, 0.351479915433404,
-                   0.238785176929507, "TRUE", "", 7.30357142857143, 153.375, "Residuals",
-                   "", "", 21, "", "", "")
 
-  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable$data
-  jaspTools::expect_equal_tables(table, refTable)
+  table <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable
+  jaspTools::expect_snapshot_table(table, "effect-size-calculation-correct")
 })
 
 
@@ -916,36 +863,13 @@ results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", "AnovaRepeatedMeasure
 
 
 test_that("No interaction: Between Subjects Effects table results match", {
-	table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_betweenTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("TRUE", "", 101.058187134503, "", 1920.10555555556, "Residuals",
-			 19))
+	table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_betweenTable"]]
+	jaspTools::expect_snapshot_table(table, "no-interaction-between-subjects-effects")
 })
 
 test_that("No interaction: Within Subjects Effects table results match", {
-	table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_withinAnovaTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(1, 1, 1, 1, 1, 1, "TRUE", 5.10598105687077, 1046.17222222222,
-			 2092.34444444444, "Drink", "None", 2, 0.0108629307294978, "FALSE",
-			 5.10598105687077, 1812.76427443316, 2092.34444444444, "Drink",
-			 "Greenhouse-Geisser", 1.15422864073086, 0.0297686804863521,
-			 "FALSE", 5.10598105687077, 1770.93939197604, 2092.34444444444,
-			 "Drink", "Huynh-Feldt", 1.18148845405137, 0.028813909529067,
-			 "TRUE", "", 204.891520467836, 7785.87777777778, "Residuals",
-			 "None", 38, "", 0, "", 355.027614525487, 7785.87777777778, "Residuals",
-			 "Greenhouse-Geisser", 21.9303441738863, "", 0, "", 346.836263638895,
-			 7785.87777777778, "Residuals", "Huynh-Feldt", 22.4482806269761,
-			 "", 1, 1, 1, 1, 1, 1, "TRUE", 122.564824909945, 10814.3388888889,
-			 21628.6777777778, "Imagery", "None", 2, 2.68019659683571e-17,
-			 "FALSE", 122.564824909945, 14468.4903478118, 21628.6777777778,
-			 "Imagery", "Greenhouse-Geisser", 1.49488144635967, 1.75728558571484e-13,
-			 "FALSE", 122.564824909945, 13571.4963320567, 21628.6777777778,
-			 "Imagery", "Huynh-Feldt", 1.59368408969683, 3.14280380271786e-14,
-			 "TRUE", "", 88.2336257309941, 3352.87777777778, "Residuals",
-			 "None", 38, "", 0, "", 118.047656482539, 3352.87777777778, "Residuals",
-			 "Greenhouse-Geisser", 28.4027474808338, "", 0, "", 110.729129193702,
-			 3352.87777777778, "Residuals", "Huynh-Feldt", 30.2799977042398,
-			 ""))
+	table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_withinAnovaTable"]]
+	jaspTools::expect_snapshot_table(table, "no-interaction-within-subjects-effects")
 })
 
 
@@ -1000,69 +924,28 @@ results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", "test.csv", options)
 
 
 test_that("Ordinal restrictions: Within factor marginal means table results match", {
-  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_fac1_fac2"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.10174607707712, "l1", "a", -0.36559785492336, -0.186216610058077,
-                                      0.0576204452018347, 0.111319686473896, "l2", "a", -0.142829573584743,
-                                      0.0507768280894217, 0.263374992935043, 0.164030137949221, "l1",
-                                      "b", 1.74550178478393, 2.01537014292927, 2.35255416959678, 0.109109648438443,
-                                      "l2", "b", -0.136729357281772, 0.0674808600572698, 0.297562266454338
-                                     ))
+  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_fac1_fac2"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-within-factor-marginal-means")
 })
 
 test_that("Ordinal restrictions: Between factor marginal means table results match", {
-  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_facGender_facExperim"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.116165724563142, "control", "f", 0.198590333524831, 0.397028293312305,
-                                      0.622443814003087, 0.135654881901726, "control", "m", 0.416524645834576,
-                                      0.645689402530846, 0.944765755166742, 0.114490210749433, "experimental",
-                                      "f", 0.191174098870936, 0.448961772167761, 0.653959078818905,
-                                      0.104065822473586, "experimental", "m", 0.308411006916221, 0.515369328566685,
-                                      0.700591199674074))
+  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_facGender_facExperim"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-between-factor-marginal-means")
 })
 
 test_that("Ordinal restrictions: Coefficients table results match", {
-  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("contNormal..Intercept.", -0.473587434992692, -0.773725213850845,
-                                      0.194245412762385, -0.108762649063828, "contNormal:facGenderm",
-                                      0.609592864174222, -0.11632825395532, 0.409690190323354, 1.31958543806758,
-                                      "contNormal:facExperimexperimental", 0.151900115757125, -0.366305789829879,
-                                      0.280402340303191, 0.663618532620171, "contNormal:facGenderm:facExperimexperimental",
-                                      -0.232242091332783, -1.19261935185656, 0.479527376757302, 0.543060118417655,
-                                      "contGamma..Intercept.", 1.62250222923342, 1.1613366187536,
-                                      0.252918623839982, 2.08882703292397, "contGamma:facGenderm",
-                                      0.648553679604649, -0.118061605576428, 0.49485755475919, 1.64026607947158,
-                                      "contGamma:facExperimexperimental", 0.461873634453947, -0.202535643277262,
-                                      0.341954898961813, 1.12267895511994, "contGamma:facGenderm:facExperimexperimental",
-                                      -0.565019988510317, -1.70981962039672, 0.592456017944014, 0.47147529050111,
-                                      "contcor1..Intercept.", 0.178683998301454, -0.179496186465744,
-                                      0.180144570373124, 0.584534000246159, "contcor1:facGenderm",
-                                      -0.0686673273167485, -0.483325734814359, 0.220717952581216,
-                                      0.310465364406461, "contcor1:facExperimexperimental", -0.218978132060034,
-                                      -0.685296507710935, 0.254904469845499, 0.241543306267178, "contcor1:facGenderm:facExperimexperimental",
-                                      0.113280964513862, -0.456600509103671, 0.283028254242093, 0.579675318304643,
-                                      "contcor2..Intercept.", 0.28449908179345, -0.153825728332395,
-                                      0.218250561208284, 0.658988381885371, "contcor2:facGenderm",
-                                      -0.223044699583277, -0.492628733626278, 0.191468157698398, 0.174137550665596,
-                                      "contcor2:facExperimexperimental", -0.238120659291368, -0.639431202378001,
-                                      0.222102825841685, 0.14225274485936, "contcor2:facGenderm:facExperimexperimental",
-                                      0, 0, 0.0462805966811109, 0.106936601344776))
+  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-coefficients")
 })
 
 test_that("Ordinal restrictions: Restriction Matrix table results match", {
-  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(-1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-                                      0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_restrictionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-restriction-matrix")
 })
 
 test_that("Ordinal restrictions: Model Comparison Table results match", {
-  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(11.3366660265192, 0.40026163109109, 9.32382290342565, "Model 1",
-                                      14.9921559166853, 0.667393736737698, 10.5279158319605, 0.59973836890891,
-                                      10.2438861673345, "Complement", 15.5078440833148, 1))
+  table <- results[["results"]][["rmAnovaContainer"]][["collection"]][["rmAnovaContainer_ordinalRestrictions"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_modelComparison"]][["collection"]][["rmAnovaContainer_ordinalRestrictions_modelComparison_comparisonTable"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-restrictions-model-comparison")
 })
 
 test_that("Pooled simple effects use the separate error terms pooled over the moderator levels", {

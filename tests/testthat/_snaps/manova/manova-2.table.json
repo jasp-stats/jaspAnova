@@ -1,0 +1,30 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "W": 0.9201336227187386,
+      "p": 9.262660880280106e-09
+    }
+  ],
+  "footnotes": [],
+  "name": "assumptionsContainer_shapiroTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "W",
+        "title": "Shapiro-Wilk",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Shapiro-Wilk Test for Multivariate Normality"
+}

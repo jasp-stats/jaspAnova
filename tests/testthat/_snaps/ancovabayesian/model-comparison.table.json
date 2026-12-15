@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 1.779924599574829,
+      "Models": "facGender",
+      "P(M)": 0.25,
+      "P(M|data)": 0.3723750369897366,
+      "error %": ""
+    },
+    {
+      "BF10": 0.8122664313323004,
+      "BFM": 1.3008763643096986,
+      "Models": "facGender + contcor1",
+      "P(M)": 0.25,
+      "P(M|data)": 0.3024677424128867,
+      "error %": 8.417785126597757
+    },
+    {
+      "BF10": 0.5237943627593181,
+      "BFM": 0.7269300477447691,
+      "Models": "Null model",
+      "P(M)": 0.25,
+      "P(M|data)": 0.19504794520751664,
+      "error %": 0.009917107572194574
+    },
+    {
+      "BF10": 0.3494038602631845,
+      "BFM": 0.44870903336107415,
+      "Models": "contcor1",
+      "P(M)": 0.25,
+      "P(M|data)": 0.13010927538986009,
+      "error %": 0.010255738837803067
+    }
+  ],
+  "footnotes": [],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison": "Shapeshifter - Human",
+      "SE": 0.22337140501975375,
+      "cohenD": 1.9318744107286165,
+      "cohenD_LowerCI": 1.4954180384637759,
+      "cohenD_UpperCI": 2.3683307829934575,
+      "df": 49,
+      "estimate": 4.526666666666666,
+      "lower.CL": 4.077785022456204,
+      "p.value": 1.8103822861023e-25,
+      "t.ratio": 20.265202102598373,
+      "upper.CL": 4.975548310877129
+    },
+    {
+      "Comparison": "Alien - Human",
+      "SE": 0.23972016944176436,
+      "cohenD": 2.3842573728874537,
+      "cohenD_LowerCI": 1.858402275648857,
+      "cohenD_UpperCI": 2.9101124701260503,
+      "df": 49,
+      "estimate": 5.586666666666669,
+      "lower.CL": 5.104930950316073,
+      "p.value": 3.617187325212651e-28,
+      "t.ratio": 23.30495043315013,
+      "upper.CL": 6.068402383017264
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Cohen's d is based on contrast weights rescaled so that the absolute weights sum to 2; it is therefore not affected by the scale of the specified weights."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Scent"
+    }
+  ],
+  "name": "rmAnovaContainer_contrastContainer_simpleContrast_Entity_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Contrast - Entity"
+}

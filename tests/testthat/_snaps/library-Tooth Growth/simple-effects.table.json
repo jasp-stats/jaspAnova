@@ -1,0 +1,76 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 10.450515793996953,
+      "Mean Sq": 137.81249999999994,
+      "Pr(>F)": 0.0020924698287901862,
+      "Sum Sq": 137.81249999999994,
+      "modOne": "500"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 13.333019241517402,
+      "Mean Sq": 175.8244999999999,
+      "Pr(>F)": 0.0005897006669282963,
+      "Sum Sq": 175.8244999999999,
+      "modOne": "1000"
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.0024266050279018038,
+      "Mean Sq": 0.031999999999982265,
+      "Pr(>F)": 0.9608933840813918,
+      "Sum Sq": 0.031999999999982265,
+      "modOne": "2000"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_simpleEffectsContainer_simpleEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "modOne",
+        "title": "Level of dose",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Main Effects - supp"
+}

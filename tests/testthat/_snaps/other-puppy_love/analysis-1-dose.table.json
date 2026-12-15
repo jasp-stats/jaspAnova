@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Dose": "No puppies",
+      "SE": 0.5962044570569199,
+      "lower.CL": 1.700854250323542,
+      "lsmean": 2.926370063254131,
+      "upper.CL": 4.15188587618472
+    },
+    {
+      ".isNewGroup": false,
+      "Dose": "15 mins",
+      "SE": 0.6207970593481476,
+      "lower.CL": 3.4359835471553133,
+      "lsmean": 4.712050178068357,
+      "upper.CL": 5.988116808981401
+    },
+    {
+      ".isNewGroup": false,
+      "Dose": "30 mins",
+      "SE": 0.5026323061474525,
+      "lower.CL": 4.118075882990643,
+      "lsmean": 5.151251385089688,
+      "upper.CL": 6.184426887188733
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_marginalMeansContainer_Dose",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Dose",
+        "title": "Dose",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Dose"
+}

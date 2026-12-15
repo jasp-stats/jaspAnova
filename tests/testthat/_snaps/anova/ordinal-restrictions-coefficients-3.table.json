@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "GroupActive",
+      "estimate": 10.125000000000002,
+      "p": 1.1907744912748516e-12,
+      "se": 0.6190653915898771,
+      "t": 16.355299678434754
+    },
+    {
+      "coef": "GroupControl",
+      "estimate": 11.708333333333336,
+      "p": 8.774348982264263e-14,
+      "se": 0.6190653915898575,
+      "t": 18.912918558190583
+    },
+    {
+      "coef": "GroupNo",
+      "estimate": 12.35,
+      "p": 1.736328701693153e-13,
+      "se": 0.6781521590890888,
+      "t": 18.211252201259423
+    },
+    {
+      "coef": "GroupPassive",
+      "estimate": 11.375,
+      "p": 1.478339088530455e-13,
+      "se": 0.6190653915898572,
+      "t": 18.3744724782421
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ordinalRestrictions_Model 2_modelSummaryContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

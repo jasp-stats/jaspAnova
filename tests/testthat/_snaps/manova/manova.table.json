@@ -1,0 +1,107 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "appF": 87.66072944863548,
+      "cases": "(Intercept)",
+      "df": 1,
+      "dfDen": 96,
+      "dfNum": 2,
+      "p": 2.1967482693641135e-22,
+      "testStat": 0.6461761617006933,
+      "vovkSellke": 3.35804708608178e+19
+    },
+    {
+      "appF": 0.8112325319352801,
+      "cases": "contBinom",
+      "df": 1,
+      "dfDen": 96,
+      "dfNum": 2,
+      "p": 0.4473322757172891,
+      "testStat": 0.016619791999813206,
+      "vovkSellke": 1
+    },
+    {
+      "appF": 3.3902114507857526,
+      "cases": "facGender",
+      "df": 1,
+      "dfDen": 96,
+      "dfNum": 2,
+      "p": 0.03778504738629485,
+      "testStat": 0.06596998445963616,
+      "vovkSellke": 2.972094562412297
+    },
+    {
+      "appF": "",
+      "cases": "Residuals",
+      "df": 97,
+      "dfDen": "",
+      "dfNum": "",
+      "p": "",
+      "testStat": "",
+      "vovkSellke": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "manovaContainer_Pillai",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "appF",
+        "title": "Approx. F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "Trace<sub>Pillai<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "dfNum",
+        "title": "Num df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dfDen",
+        "title": "Den df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "vovkSellke",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MANOVA: Pillai Test"
+}

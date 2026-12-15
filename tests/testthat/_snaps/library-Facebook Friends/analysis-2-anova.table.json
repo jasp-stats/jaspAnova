@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 4.142010872614291,
+      "Mean Sq": 4.972557427646997,
+      "Pr(>F)": 0.003439561280506341,
+      "Sum Sq": 19.890229710587988,
+      "cases": "Friends",
+      "eta": 0.11381648810539448
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 129,
+      "F value": "",
+      "Mean Sq": 1.2005177148432964,
+      "Pr(>F)": "",
+      "Sum Sq": 154.86678521478524,
+      "cases": "Residuals",
+      "eta": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - Score"
+}

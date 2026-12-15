@@ -1,0 +1,141 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 13.57619930190076,
+      "Models": "facGender",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.4299503930824102,
+      "error %": ""
+    },
+    {
+      "BF10": 0.5237943627593181,
+      "BFM": 5.231969433341978,
+      "Models": "Null model",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.2252055921627194,
+      "error %": 0.009917107572194574
+    },
+    {
+      "BF10": 0.17950767933947764,
+      "BFM": 1.5054162718139081,
+      "Models": "facGender + facExperim",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.07717939729331966,
+      "error %": 5.305691636856551
+    },
+    {
+      "BF10": 0.13096841102233775,
+      "BFM": 1.0740587166005215,
+      "Models": "facGender + facFive",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.05630991980043279,
+      "error %": 4.480752823215685
+    },
+    {
+      "BF10": 0.11640980592935085,
+      "BFM": 0.9483745162717954,
+      "Models": "facExperim",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.05005044181797149,
+      "error %": 0.026911230770691325
+    },
+    {
+      "BF10": 0.07910769203421644,
+      "BFM": 0.6337792416322424,
+      "Models": "facFive",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.03401238328595363,
+      "error %": 0.009940615942094812
+    },
+    {
+      "BF10": 0.0750017373799159,
+      "BFM": 0.5997878511416176,
+      "Models": "facGender + facExperim + facGender ✻ facExperim",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.03224702646835855,
+      "error %": 16.581274889376655
+    },
+    {
+      "BF10": 0.06820470054228771,
+      "BFM": 0.5437899230863127,
+      "Models": "facGender + facFive + facGender ✻ facFive",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.029324637808224665,
+      "error %": 10.578285022119728
+    },
+    {
+      "BF10": 0.037673819531398825,
+      "BFM": 0.29636216007996735,
+      "Models": "facGender + facFive + facExperim",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.01619787351644071,
+      "error %": 25.464824483401244
+    },
+    {
+      "BF10": 0.029100733867451725,
+      "BFM": 0.22806724352582808,
+      "Models": "facGender + facFive + facExperim + facFive ✻ facExperim",
+      "P(M)": 0.05263157894736842,
+      "P(M|data)": 0.01251187196529748,
+      "error %": 13.537170519998327
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Showing the best 10 out of 19 models."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

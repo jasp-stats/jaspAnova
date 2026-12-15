@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Gender": "Female",
+      "SE": 0.7780149452453483,
+      "lower.CL": 130.46529658675635,
+      "lsmean": 131.99249999999975,
+      "upper.CL": 133.51970341324315
+    },
+    {
+      ".isNewGroup": false,
+      "Gender": "Male",
+      "SE": 0.7780149452453483,
+      "lower.CL": 115.46029658675647,
+      "lsmean": 116.98749999999988,
+      "upper.CL": 118.5147034132433
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_marginalMeansContainer_Gender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Gender"
+}

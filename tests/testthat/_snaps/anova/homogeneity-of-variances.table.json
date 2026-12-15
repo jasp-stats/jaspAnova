@@ -1,0 +1,59 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "F": 3.1459013381034957,
+      "df1": 1,
+      "df2": 98,
+      "p": 0.07922412969043977,
+      "vovkSellke": 1.8314236504065233
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "anovaContainer_assumptionsContainer_leveneTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df1",
+        "title": "df1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df2",
+        "title": "df2",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "vovkSellke",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test for Equality of Variances (Levene's)"
+}

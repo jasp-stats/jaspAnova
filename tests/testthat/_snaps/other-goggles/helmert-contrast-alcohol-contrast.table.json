@@ -1,0 +1,118 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "Placebo - Low dose, High dose",
+      "SE": 0.3582571901381941,
+      "cohenD": -0.9347786589906439,
+      "cohenD_LowerCI": -1.5860674781755864,
+      "cohenD_UpperCI": -0.2834898398057015,
+      "df": 42,
+      "estimate": -1.0937499999999982,
+      "lower.CL": -1.8167422803210362,
+      "p.value": 0.003921402019941002,
+      "t.ratio": -3.0529743159602605,
+      "upper.CL": -0.3707577196789602
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "Low dose - High dose",
+      "SE": 0.4136797703308108,
+      "cohenD": -0.5875751570798347,
+      "cohenD_LowerCI": -1.3127100053644294,
+      "cohenD_UpperCI": 0.1375596912047602,
+      "df": 42,
+      "estimate": -0.6875000000000001,
+      "lower.CL": -1.5223395753307458,
+      "p.value": 0.10397731650700044,
+      "t.ratio": -1.6619135121116053,
+      "upper.CL": 0.1473395753307456
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Cohen's d is based on contrast weights rescaled so that the absolute weights sum to 2; it is therefore not affected by the scale of the specified weights."
+    }
+  ],
+  "name": "anovaContainer_contrastContainer_HelmertContrast_Alcohol_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Helmert Contrast - Alcohol"
+}

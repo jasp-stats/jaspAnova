@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison": "Some - High",
+      "SE": 1.0861265036325214,
+      "df": 36,
+      "estimate": -12.799999999999994,
+      "p.value": 6.482614085164638e-14,
+      "t.ratio": -11.784999221721163
+    },
+    {
+      "Comparison": "None - High, Some",
+      "SE": 0.9406131438693348,
+      "df": 36,
+      "estimate": -21.39999999999999,
+      "p.value": 5.892634529012181e-23,
+      "t.ratio": -22.751117331795196
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: gender, Looks"
+    }
+  ],
+  "name": "rmAnovaContainer_contrastContainer_differenceContrast_Charisma_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Difference Contrast - Charisma"
+}

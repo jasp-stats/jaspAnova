@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison 1": -2,
+      "Comparison 2": 0,
+      "Dose": "No puppies"
+    },
+    {
+      "Comparison 1": 1,
+      "Comparison 2": -1,
+      "Dose": "15 mins"
+    },
+    {
+      "Comparison 1": 1,
+      "Comparison 2": 1,
+      "Dose": "30 mins"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_customContrast_Dose_customCoefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Dose",
+        "title": "Dose",
+        "type": "string"
+      },
+      {
+        "name": "Comparison 1",
+        "title": "Comparison 1",
+        "type": "integer"
+      },
+      {
+        "name": "Comparison 2",
+        "title": "Comparison 2",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Custom Contrast Coefficients - Dose"
+}

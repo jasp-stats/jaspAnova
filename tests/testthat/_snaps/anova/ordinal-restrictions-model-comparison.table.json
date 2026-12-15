@@ -1,0 +1,83 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Kuiper, R. M., Hoijtink, H., Silvapulle, M. J. (2011). An Akaike-type information criterion for model selection under equality constarints. Biometrika, 98(2), 495-501.",
+    "Vanbrabant, L., Van Loey, N., & Kuiper, R. M. (2020). Evaluating a theory-based hypothesis against its complement using an AIC-type information criterion with an application to facial burn injury. Psychological Methods, 25(2), 129-142."
+  ],
+  "data": [
+    {
+      "goric": 190.8023380054526,
+      "goric.weights": 6.15956258922807e-06,
+      "loglik": -93.4011690027263,
+      "modelNames": "Model 1",
+      "penalty": 2
+    },
+    {
+      "goric": 174.10787549775893,
+      "goric.weights": 0.02598402020691929,
+      "loglik": -84.16211119684885,
+      "modelNames": "Model 2",
+      "penalty": 2.8918265520306075
+    },
+    {
+      "goric": 167.13446408652905,
+      "goric.weights": 0.8491089005305184,
+      "loglik": -80.4838987099312,
+      "modelNames": "Model 3",
+      "penalty": 3.083333333333334
+    },
+    {
+      "goric": 170.9677974198624,
+      "goric.weights": 0.1249009196999732,
+      "loglik": -80.4838987099312,
+      "modelNames": "Unconstrained",
+      "penalty": 5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Weights ratios indicate the relative weight for each model against the \"Model 2\" model. GORIC = Generalized Order-Restricted Information Criterion (Kuiper, Hoijtink, & Silvapulle, 2011)."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_modelComparison_comparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "modelNames",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "loglik",
+        "title": "Log-likelihood",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "penalty",
+        "title": "Penalty",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "goric",
+        "title": "GORIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "goric.weights",
+        "title": "Weight",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison Table"
+}

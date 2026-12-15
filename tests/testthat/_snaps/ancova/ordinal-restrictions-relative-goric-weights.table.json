@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Model 1": 1,
+      "Model 2": 1.6487212707001282,
+      "Model 3": 2.212312205673137,
+      "Unconstrained": 1.4867942705746162,
+      "model": "Model 1"
+    },
+    {
+      "Model 1": 0.6065306597126334,
+      "Model 2": 1,
+      "Model 3": 1.341835181597239,
+      "Unconstrained": 0.9017863097885855,
+      "model": "Model 2"
+    },
+    {
+      "Model 1": 0.45201576768218005,
+      "Model 2": 0.7452480108694578,
+      "Model 3": 1,
+      "Unconstrained": 0.6720544535992521,
+      "model": "Model 3"
+    },
+    {
+      "Model 1": 0.6725880101848388,
+      "Model 2": 1.1089101588096182,
+      "Model 3": 1.4879746643213272,
+      "Unconstrained": 1,
+      "model": "Unconstrained"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ordinalRestrictions_modelComparison_comparisonMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 1",
+        "overTitle": "vs.",
+        "title": "Model 1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 2",
+        "overTitle": "vs.",
+        "title": "Model 2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Model 3",
+        "overTitle": "vs.",
+        "title": "Model 3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Unconstrained",
+        "overTitle": "vs.",
+        "title": "Unconstrained",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Relative GORIC-Weights"
+}

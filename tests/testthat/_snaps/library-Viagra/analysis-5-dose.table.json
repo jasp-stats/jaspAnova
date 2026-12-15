@@ -1,0 +1,104 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.5962044570569199,
+      "df": 26,
+      "dose": "Placebo",
+      "lower.CL": 1.405155037550613,
+      "lsmean": 2.926370063254131,
+      "p.value": 0.00012840134614655607,
+      "t.ratio": 4.908333087108654,
+      "upper.CL": 4.447585088957649
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.6207970593481476,
+      "df": 26,
+      "dose": "Low Dose",
+      "lower.CL": 3.128087154285055,
+      "lsmean": 4.712050178068357,
+      "p.value": 1.4015666338629273e-07,
+      "t.ratio": 7.590322968050344,
+      "upper.CL": 6.296013201851659
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.5026323061474525,
+      "df": 26,
+      "dose": "High Dose",
+      "lower.CL": 3.868785600969397,
+      "lsmean": 5.151251385089688,
+      "p.value": 3.805212811514025e-10,
+      "t.ratio": 10.248548137648985,
+      "upper.CL": 6.43371716920998
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Sidak CI adjustment"
+    }
+  ],
+  "name": "anovaContainer_marginalMeansContainer_dose",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "dose",
+        "title": "dose",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - dose"
+}

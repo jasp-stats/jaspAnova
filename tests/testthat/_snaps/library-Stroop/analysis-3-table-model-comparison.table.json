@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 2.8769871909925726,
+      "Models": "Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.41834994178276635,
+      "error %": ""
+    },
+    {
+      "BF10": 0.7438369113715393,
+      "BFM": 1.8070671218495398,
+      "Models": "Preceding trial + Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.3111841285681562,
+      "error %": 15.104517755441632
+    },
+    {
+      "BF10": 0.6462697908147135,
+      "BFM": 1.4822076478927364,
+      "Models": "Preceding trial + Congruency + Preceding trial ✻ Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.270366929363296,
+      "error %": 16.523881157808848
+    },
+    {
+      "BF10": 0.0001410534375638093,
+      "BFM": 0.00023605271897182996,
+      "Models": "Null model (incl. subject and random slopes)",
+      "P(M)": 0.2,
+      "P(M|data)": 5.900969739307874e-05,
+      "error %": 3.219267185463263
+    },
+    {
+      "BF10": 9.559123689276997e-05,
+      "BFM": 0.00015996875080060005,
+      "Models": "Preceding trial",
+      "P(M)": 0.2,
+      "P(M|data)": 3.999058838903298e-05,
+      "error %": 10.985650471028968
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All models include subject, and random slopes for all repeated measures factors."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

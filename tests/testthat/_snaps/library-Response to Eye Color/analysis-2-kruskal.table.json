@@ -1,0 +1,42 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 3,
+      "factor": "Group",
+      "p": 0.03412056790493261,
+      "statistic": 8.663211578762088
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_kruskalContainer_kruskalTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "factor",
+        "title": "Factor",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Kruskal-Wallis Test"
+}

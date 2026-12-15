@@ -1,0 +1,44 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "F": 1.9401303086614246,
+      "df1": 5,
+      "df2": 54,
+      "p": 0.10272977489885787
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_assumptionsContainer_leveneTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df1",
+        "title": "df1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df2",
+        "title": "df2",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test for Equality of Variances (Levene's)"
+}

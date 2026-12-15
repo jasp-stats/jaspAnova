@@ -1,0 +1,141 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Entity": "Human",
+      "SE": 0.15250292737237164,
+      "Scent": "None",
+      "lower.CL": 2.5375758023277655,
+      "lsmean": 2.979999999999996,
+      "upper.CL": 3.4224241976722265
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Shapeshifter",
+      "SE": 0.3939232288201366,
+      "Scent": "None",
+      "lower.CL": 9.27719460302781,
+      "lsmean": 10.419999999999996,
+      "upper.CL": 11.562805396972182
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Alien",
+      "SE": 0.42800915496598196,
+      "Scent": "None",
+      "lower.CL": 10.818308379747862,
+      "lsmean": 12.059999999999999,
+      "upper.CL": 13.301691620252136
+    },
+    {
+      ".isNewGroup": true,
+      "Entity": "Human",
+      "SE": 0.20073334937428916,
+      "Scent": "Human",
+      "lower.CL": 3.5776551717847926,
+      "lsmean": 4.159999999999997,
+      "upper.CL": 4.7423448282152005
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Shapeshifter",
+      "SE": 0.349097962977589,
+      "Scent": "Human",
+      "lower.CL": 7.767236580696932,
+      "lsmean": 8.779999999999996,
+      "upper.CL": 9.79276341930306
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Alien",
+      "SE": 0.38912775301084,
+      "Scent": "Human",
+      "lower.CL": 8.851106693595124,
+      "lsmean": 9.979999999999997,
+      "upper.CL": 11.10889330640487
+    },
+    {
+      ".isNewGroup": true,
+      "Entity": "Human",
+      "SE": 0.2805824845072212,
+      "Scent": "Fox",
+      "lower.CL": 6.506005916556074,
+      "lsmean": 7.319999999999994,
+      "upper.CL": 8.133994083443914
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Shapeshifter",
+      "SE": 0.3432854467628706,
+      "Scent": "Fox",
+      "lower.CL": 7.8440991935468105,
+      "lsmean": 8.839999999999995,
+      "upper.CL": 9.835900806453179
+    },
+    {
+      ".isNewGroup": false,
+      "Entity": "Alien",
+      "SE": 0.34129405598847057,
+      "Scent": "Fox",
+      "lower.CL": 8.189876390619657,
+      "lsmean": 9.179999999999998,
+      "upper.CL": 10.170123609380338
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bonferroni CI adjustment"
+    }
+  ],
+  "name": "rmAnovaContainer_marginalMeansContainer_Entity:Scent",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Entity",
+        "title": "Entity",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Scent",
+        "title": "Scent",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Entity ✻ Scent"
+}

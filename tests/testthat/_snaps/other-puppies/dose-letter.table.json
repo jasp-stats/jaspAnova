@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Dose": "No puppies",
+      "Letter": " a "
+    },
+    {
+      "Dose": "15 mins",
+      "Letter": " ab"
+    },
+    {
+      "Dose": "30 mins",
+      "Letter": "  b"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "If two or more means share the same grouping symbol,\n      then we cannot show them to be different, but we also did not show them to be the same. "
+    }
+  ],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_DoseLetterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Dose",
+        "title": "Dose",
+        "type": "string"
+      },
+      {
+        "name": "Letter",
+        "title": "Letter",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Letter-Based Grouping - Dose"
+}

@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F": 0.6998820797983926,
+      "case": "Lo D, Lo F",
+      "df1": 1,
+      "df2": 90,
+      "p": 0.4050391350130699
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.7450827940311724,
+      "case": "Lo D, Hi F",
+      "df1": 1,
+      "df2": 90,
+      "p": 0.39033197690831745
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.45530778500491065,
+      "case": "Hi D, Lo F",
+      "df1": 1,
+      "df2": 90,
+      "p": 0.5015548241459403
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.009344793113816507,
+      "case": "Hi D, Hi F",
+      "df1": 1,
+      "df2": 90,
+      "p": 0.9232046196132775
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_assumptionsContainer_rmAnovaLevenesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test for Equality of Variances (Levene's)"
+}

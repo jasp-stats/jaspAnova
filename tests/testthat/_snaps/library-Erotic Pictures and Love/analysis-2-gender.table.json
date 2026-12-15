@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Gender": "Female",
+      "SE": 0.12060953903216459,
+      "lower.CL": 4.281056398261654,
+      "lsmean": 4.552657169890659,
+      "upper.CL": 4.824257941519663
+    },
+    {
+      ".isNewGroup": false,
+      "Gender": "Male",
+      "SE": 0.10622218137682067,
+      "lower.CL": 4.82635803288311,
+      "lsmean": 5.065559895833327,
+      "upper.CL": 5.304761758783544
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Sidak CI adjustment"
+    }
+  ],
+  "name": "anovaContainer_marginalMeansContainer_Gender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - Gender"
+}

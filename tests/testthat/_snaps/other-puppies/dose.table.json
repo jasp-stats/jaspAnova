@@ -1,0 +1,128 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bonferroni": 1,
+      "contrast": "No puppies - 15 mins",
+      "holm": 0.33366648508297087,
+      "pval": 0.33366648508297087,
+      "rbs": -0.43999999999999995,
+      "wA": 4.8,
+      "wB": 7.5,
+      "z": -0.9667550799532343
+    },
+    {
+      ".footnotes": {
+        "bonferroni": [
+          2
+        ],
+        "holm": [
+          2
+        ],
+        "pval": [
+          2
+        ]
+      },
+      "bonferroni": 0.04046639696288165,
+      "contrast": "No puppies - 30 mins",
+      "holm": 0.04046639696288165,
+      "pval": 0.013488798987627218,
+      "rbs": -0.84,
+      "wA": 4.8,
+      "wB": 11.7,
+      "z": -2.470596315436043
+    },
+    {
+      "bonferroni": 0.39786675262159943,
+      "contrast": "15 mins - 30 mins",
+      "holm": 0.26524450174773295,
+      "pval": 0.13262225087386648,
+      "rbs": -0.64,
+      "wA": 7.5,
+      "wB": 11.7,
+      "z": -1.5038412354828086
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": " ",
+      "text": "* p < .05"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Rank-biserial correlation based on individual Mann-Whitney tests."
+    },
+    {
+      "cols": [
+        "pval"
+      ],
+      "myOrder": 37,
+      "rows": [
+        "2"
+      ],
+      "symbol": "*",
+      "text": ""
+    }
+  ],
+  "name": "anovaContainer_kruskalContainer_dunnContainer_Dose",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "contrast",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "wA",
+        "title": "W<sub>i<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "wB",
+        "title": "W<sub>j<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rbs",
+        "title": "r<sub>rb<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Dunn's Post Hoc Comparisons - Dose"
+}

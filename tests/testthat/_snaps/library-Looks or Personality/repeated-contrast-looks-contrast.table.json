@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Comparison": "Attractive - Average",
+      "SE": 0.9502598734875078,
+      "df": 18,
+      "estimate": 14.316666666666663,
+      "p.value": 1.1976239857835675e-11,
+      "t.ratio": 15.066054103835492
+    },
+    {
+      "Comparison": "Average - Ugly",
+      "SE": 0.9458486293427887,
+      "df": 18,
+      "estimate": 11.966666666666647,
+      "p.value": 2.1438521428168006e-10,
+      "t.ratio": 12.651777774400898
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: gender, Charisma"
+    }
+  ],
+  "name": "rmAnovaContainer_contrastContainer_repeatedContrast_Looks_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Repeated Contrast - Looks"
+}

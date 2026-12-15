@@ -1,0 +1,175 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F value": 10.775693288222504,
+      "Mean Sq": 49.52682921931903,
+      "Sum Sq": 49.52682921931903,
+      "case": "Disgustingness",
+      "correction": "None",
+      "eta": 0.017032644451699438,
+      "num Df": 1,
+      "p": 0.0014650806000687478
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 0.4350707001082459,
+      "Mean Sq": 1.9996553062754294,
+      "Sum Sq": 1.9996553062754294,
+      "case": "Disgustingness ✻ Gender",
+      "correction": "None",
+      "eta": 0.0006876963131824701,
+      "num Df": 1,
+      "p": 0.5111956201720327
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 4.596161740558291,
+      "Sum Sq": 413.65455665024615,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 90,
+      "p": ""
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 29.748498743705234,
+      "Mean Sq": 133.09140110004506,
+      "Sum Sq": 133.09140110004506,
+      "case": "Frighteningness",
+      "correction": "None",
+      "eta": 0.045771121435557865,
+      "num Df": 1,
+      "p": 4.280462415948217e-07
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 0.9023593805158181,
+      "Mean Sq": 4.037053273958278,
+      "Sum Sq": 4.037053273958278,
+      "case": "Frighteningness ✻ Gender",
+      "correction": "None",
+      "eta": 0.0013883726079738311,
+      "num Df": 1,
+      "p": 0.34469380449878817
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 4.473886304202397,
+      "Sum Sq": 402.64976737821576,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 90,
+      "p": ""
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 4.2688498148643506,
+      "Mean Sq": 12.746984022869642,
+      "Sum Sq": 12.746984022869642,
+      "case": "Disgustingness ✻ Frighteningness",
+      "correction": "None",
+      "eta": 0.004383782489518661,
+      "num Df": 1,
+      "p": 0.04169146938856718
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 5.249861943115887,
+      "Mean Sq": 15.676331848956384,
+      "Sum Sq": 15.676331848956384,
+      "case": "Disgustingness ✻ Frighteningness ✻ Gender",
+      "correction": "None",
+      "eta": 0.005391206965980637,
+      "num Df": 1,
+      "p": 0.0242828422421801
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 2.9860464939487916,
+      "Sum Sq": 268.74418445539123,
+      "case": "Residuals",
+      "correction": "None",
+      "eta": "",
+      "num Df": 90,
+      "p": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Sphericity corrections not available for factors with 2 levels."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "correction",
+        "title": "Sphericity Correction",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "num Df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

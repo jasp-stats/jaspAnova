@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Animal.": "Stick Insect",
+      "Mean": 8.125,
+      "N": 8,
+      "SD": 2.2320714274285347,
+      "SE": 0.7891564212137268,
+      "coefOfVariation": 0.27471648337581966
+    },
+    {
+      "Animal.": "Kangaroo Testicle",
+      "Mean": 4.25,
+      "N": 8,
+      "SD": 1.8322507626258087,
+      "SE": 0.6477984695434662,
+      "coefOfVariation": 0.43111782650019026
+    },
+    {
+      "Animal.": "Fish Eye",
+      "Mean": 4.125,
+      "N": 8,
+      "SD": 2.748376143938713,
+      "SE": 0.9716977043151993,
+      "coefOfVariation": 0.6662730045912031
+    },
+    {
+      "Animal.": "Witchetty Grub",
+      "Mean": 5.75,
+      "N": 8,
+      "SD": 2.9154759474226504,
+      "SE": 1.0307764064044151,
+      "coefOfVariation": 0.5070392952039392
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Animal.",
+        "title": "Animal",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

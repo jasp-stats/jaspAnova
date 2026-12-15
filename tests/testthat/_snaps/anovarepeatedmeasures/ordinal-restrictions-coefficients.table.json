@@ -1,0 +1,165 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "contNormal..Intercept.",
+      "estimate": -0.47358743499269007,
+      "lower": -0.7737252138508448,
+      "se": 0.19424541276238427,
+      "upper": -0.10876264906382874
+    },
+    {
+      "coef": "contNormal:facGenderm",
+      "estimate": 0.6095928641742232,
+      "lower": -0.11632825395532041,
+      "se": 0.4096901903233534,
+      "upper": 1.3195854380675773
+    },
+    {
+      "coef": "contNormal:facExperimexperimental",
+      "estimate": 0.15190011575712534,
+      "lower": -0.36630578982987894,
+      "se": 0.28040234030319117,
+      "upper": 0.6636185326201711
+    },
+    {
+      "coef": "contNormal:facGenderm:facExperimexperimental",
+      "estimate": -0.23224209133278184,
+      "lower": -1.1926193518565573,
+      "se": 0.4795273767573019,
+      "upper": 0.5430601184176537
+    },
+    {
+      "coef": "contGamma..Intercept.",
+      "estimate": 1.6225022292334237,
+      "lower": 1.1613366187536083,
+      "se": 0.2529186238399822,
+      "upper": 2.0888270329239673
+    },
+    {
+      "coef": "contGamma:facGenderm",
+      "estimate": 0.6485536796046463,
+      "lower": -0.11806160557642983,
+      "se": 0.4948575547591912,
+      "upper": 1.6402660794715818
+    },
+    {
+      "coef": "contGamma:facExperimexperimental",
+      "estimate": 0.46187363445394675,
+      "lower": -0.2025356432772632,
+      "se": 0.3419548989618129,
+      "upper": 1.122678955119948
+    },
+    {
+      "coef": "contGamma:facGenderm:facExperimexperimental",
+      "estimate": -0.5650199885103184,
+      "lower": -1.7098196203967162,
+      "se": 0.5924560179440144,
+      "upper": 0.47147529050110826
+    },
+    {
+      "coef": "contcor1..Intercept.",
+      "estimate": 0.17868399830145348,
+      "lower": -0.17949618646574342,
+      "se": 0.1801445703731236,
+      "upper": 0.5845340002461605
+    },
+    {
+      "coef": "contcor1:facGenderm",
+      "estimate": -0.0686673273167484,
+      "lower": -0.483325734814359,
+      "se": 0.22071795258121615,
+      "upper": 0.31046536440646155
+    },
+    {
+      "coef": "contcor1:facExperimexperimental",
+      "estimate": -0.21897813206003475,
+      "lower": -0.685296507710936,
+      "se": 0.25490446984549864,
+      "upper": 0.24154330626717768
+    },
+    {
+      "coef": "contcor1:facGenderm:facExperimexperimental",
+      "estimate": 0.11328096451386288,
+      "lower": -0.4566005091036738,
+      "se": 0.283028254242093,
+      "upper": 0.5796753183046468
+    },
+    {
+      "coef": "contcor2..Intercept.",
+      "estimate": 0.2844990817934495,
+      "lower": -0.15382572833239447,
+      "se": 0.21825056120828423,
+      "upper": 0.6589883818853706
+    },
+    {
+      "coef": "contcor2:facGenderm",
+      "estimate": -0.223044699583277,
+      "lower": -0.49262873362627824,
+      "se": 0.19146815769839876,
+      "upper": 0.17413755066559625
+    },
+    {
+      "coef": "contcor2:facExperimexperimental",
+      "estimate": -0.2381206592913703,
+      "lower": -0.6394312023780047,
+      "se": 0.22210282584168556,
+      "upper": 0.14225274485935988
+    },
+    {
+      "coef": "contcor2:facGenderm:facExperimexperimental",
+      "estimate": 0,
+      "lower": 0,
+      "se": 0.04628059668111093,
+      "upper": 0.1069366013447761
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Estimates based on 100 successful bootstrap replicates."
+    }
+  ],
+  "name": "rmAnovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

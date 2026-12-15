@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Df": 1,
+      "F value": 1402.3475409836062,
+      "Mean Sq": 6336.533333333329,
+      "Pr(>F)": 8.225097251905718e-25,
+      "Sum Sq": 6336.533333333329,
+      "cases": "(Intercept)"
+    },
+    {
+      "Df": 2,
+      "F value": 2.1540983606557464,
+      "Mean Sq": 9.733333333333368,
+      "Pr(>F)": 0.13552739390309662,
+      "Sum Sq": 19.466666666666736,
+      "cases": "Group"
+    },
+    {
+      "Df": 27,
+      "F value": "",
+      "Mean Sq": 4.518518518518516,
+      "Pr(>F)": "",
+      "Sum Sq": 121.99999999999994,
+      "cases": "Residuals"
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_ Response Thoughts",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA: Thoughts"
+}

@@ -1,0 +1,122 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.8114691262501258,
+      "bonferroni": 0.012139697255323137,
+      "contrast_A": "Stick Insect",
+      "contrast_B": "Kangaroo Testicle",
+      "df": 7,
+      "estimate": 3.8749999999999973,
+      "t.ratio": 4.775289502271925
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7319250547113992,
+      "bonferroni": 0.005644859835075682,
+      "contrast_A": "Stick Insect",
+      "contrast_B": "Fish Eye",
+      "df": 7,
+      "estimate": 3.9999999999999964,
+      "t.ratio": 5.465040408511785
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.792220290987849,
+      "bonferroni": 1,
+      "contrast_A": "Stick Insect",
+      "contrast_B": "Witchetty Grub",
+      "df": 7,
+      "estimate": 2.3749999999999982,
+      "t.ratio": 1.3251719177283325
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.201747239885088,
+      "bonferroni": 1,
+      "contrast_A": "Kangaroo Testicle",
+      "contrast_B": "Fish Eye",
+      "df": 7,
+      "estimate": 0.12499999999999911,
+      "t.ratio": 0.10401521705342275
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.3363062095621219,
+      "bonferroni": 1,
+      "contrast_A": "Kangaroo Testicle",
+      "contrast_B": "Witchetty Grub",
+      "df": 7,
+      "estimate": -1.4999999999999991,
+      "t.ratio": -1.1224972160321818
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.8218661939262792,
+      "bonferroni": 1,
+      "contrast_A": "Fish Eye",
+      "contrast_B": "Witchetty Grub",
+      "df": 7,
+      "estimate": -1.6249999999999982,
+      "t.ratio": -0.8919425616532148
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 6 estimates."
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Animal1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Animal"
+}

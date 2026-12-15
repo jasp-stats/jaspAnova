@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 0.15104911946684907,
+      "df": 97,
+      "facExperim": "control",
+      "lower.CL": -0.5741914106054904,
+      "lsmean": -0.23029370541576616,
+      "p.value": 0.26121161933681963,
+      "t.ratio": -1.524627923874187,
+      "upper.CL": 0.11360399977395802
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.15104911946684907,
+      "df": 97,
+      "facExperim": "experimental",
+      "lower.CL": -0.4911011748539581,
+      "lsmean": -0.14720346966423392,
+      "p.value": 0.6644247519387261,
+      "t.ratio": -0.9745404023791138,
+      "upper.CL": 0.19669423552549026
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bonferroni CI adjustment"
+    }
+  ],
+  "name": "anovaContainer_marginalMeansContainer_facExperim",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "facExperim",
+        "title": "facExperim",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Marginal Means - facExperim"
+}

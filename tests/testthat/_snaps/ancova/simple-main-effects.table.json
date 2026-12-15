@@ -1,0 +1,164 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 0.3077654116273395,
+      "Mean Sq": 0.3508648979516463,
+      "Pr(>F)": 0.5803864655523545,
+      "Sum Sq": 0.3508648979516463,
+      "modOne": "1",
+      "partialEta": 0.003298390120796827,
+      "partialEtaHigh": 0.0627542235196548,
+      "partialEtaLow": 0,
+      "partialOmega": 0,
+      "partialOmegaHigh": 0,
+      "partialOmegaLow": 0
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 2.38815951789705,
+      "Mean Sq": 2.722597517078384,
+      "Pr(>F)": 0.12565369370387577,
+      "Sum Sq": 2.722597517078384,
+      "modOne": "2",
+      "partialEta": 0.025036225984095807,
+      "partialEtaHigh": 0.11719766826653912,
+      "partialEtaLow": 0,
+      "partialOmega": 0.014401763918308877,
+      "partialOmegaHigh": 0.09527892601300317,
+      "partialOmegaLow": 0
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.2639858040285122,
+      "Mean Sq": 0.3009543915327985,
+      "Pr(>F)": 0.6086135997424337,
+      "Sum Sq": 0.3009543915327985,
+      "modOne": "3",
+      "partialEta": 0.002830522433206038,
+      "partialEtaHigh": 0.06053424879255753,
+      "partialEtaLow": 0,
+      "partialOmega": 0,
+      "partialOmegaHigh": 0,
+      "partialOmegaLow": 0
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 3.0517171775470184,
+      "Mean Sq": 3.4790798303671515,
+      "Pr(>F)": 0.0839531695276169,
+      "Sum Sq": 3.4790798303671515,
+      "modOne": "4",
+      "partialEta": 0.03177160458158249,
+      "partialEtaHigh": 0.12941932644452672,
+      "partialEtaLow": 0,
+      "partialOmega": 0.02114045209312056,
+      "partialOmegaHigh": 0.10963029315412642,
+      "partialOmegaLow": 0
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.2750879842949328,
+      "Mean Sq": 0.31361132177593837,
+      "Pr(>F)": 0.6011868875027078,
+      "Sum Sq": 0.31361132177593837,
+      "modOne": "5",
+      "partialEta": 0.002949211737449665,
+      "partialEtaHigh": 0.06111822785615483,
+      "partialEtaLow": 0,
+      "partialOmega": 0,
+      "partialOmegaHigh": 0,
+      "partialOmegaLow": 0
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_simpleEffectsContainer_simpleEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "modOne",
+        "title": "Level of facFive",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmega",
+        "title": "ω²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaLow",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaHigh",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEtaLow",
+        "overTitle": "95% CI for η²ₚ",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEtaHigh",
+        "overTitle": "95% CI for η²ₚ",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Main Effects - facExperim"
+}

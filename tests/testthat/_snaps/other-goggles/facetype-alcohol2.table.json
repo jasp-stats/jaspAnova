@@ -1,0 +1,151 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Alcohol": "Placebo",
+      "BH": 1.4055838182967284e-05,
+      "SE": 0.5850315416812195,
+      "cohenD": -2.457132475061127,
+      "cohenD_LowerCI": -4.222942646052037,
+      "cohenD_UpperCI": -0.6913223040702163,
+      "contrast_A": "Unattractive",
+      "contrast_B": "Attractive",
+      "df": 42,
+      "estimate": -2.8750000000000036,
+      "lower.CL": -4.0556414498385385,
+      "t.ratio": -4.914264950122254,
+      "tukey": 1.4055838182967284e-05,
+      "upper.CL": -1.6943585501614684
+    },
+    {
+      ".isNewGroup": false,
+      "Alcohol": "Low dose",
+      "BH": 0.008149550067792109,
+      "SE": 0.5850315416812196,
+      "cohenD": -1.3888140076432425,
+      "cohenD_LowerCI": -3.0149297417615166,
+      "cohenD_UpperCI": 0.23730172647503167,
+      "contrast_A": "Unattractive",
+      "contrast_B": "Attractive",
+      "df": 42,
+      "estimate": -1.6249999999999998,
+      "lower.CL": -2.805641449838535,
+      "t.ratio": -2.777628015286487,
+      "tukey": 0.008149550067792109,
+      "upper.CL": -0.4443585501614644
+    },
+    {
+      ".isNewGroup": false,
+      "Alcohol": "High dose",
+      "BH": 0.39759123446483124,
+      "SE": 0.5850315416812197,
+      "cohenD": 0.42732738696715344,
+      "cohenD_LowerCI": -1.1356419919955758,
+      "cohenD_UpperCI": 1.9902967659298827,
+      "contrast_A": "Unattractive",
+      "contrast_B": "Attractive",
+      "df": 42,
+      "estimate": 0.5000000000000022,
+      "lower.CL": -0.6806414498385334,
+      "t.ratio": 0.8546547739343074,
+      "tukey": 0.39759123446483124,
+      "upper.CL": 1.6806414498385378
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_postHocContainer_postHocStandardContainer_Facetype ✻ Alcohol2",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Alcohol",
+        "title": "Alcohol",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "tukey",
+        "title": "p<sub>Tukey<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "BH",
+        "title": "p<sub>BH<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Facetype ✻ Alcohol - Conditional on Alcohol"
+}

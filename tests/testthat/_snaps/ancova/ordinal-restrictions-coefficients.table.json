@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": ".Intercept.",
+      "estimate": 0,
+      "lower": 0,
+      "se": 0,
+      "upper": 0
+    },
+    {
+      "coef": "contBinom1",
+      "estimate": -0.26475486101933177,
+      "lower": -0.5541782422499881,
+      "se": 0.13766268097546144,
+      "upper": -0.04100382330861217
+    },
+    {
+      "coef": "contcor1",
+      "estimate": 0.141676614011649,
+      "lower": -0.09905897119919801,
+      "se": 0.11514571649234011,
+      "upper": 0.35243334258995274
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Estimates based on 100 successful bootstrap replicates."
+    }
+  ],
+  "name": "anovaContainer_ordinalRestrictions_Model 1_modelSummaryContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

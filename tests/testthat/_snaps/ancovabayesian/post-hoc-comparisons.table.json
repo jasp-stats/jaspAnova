@@ -1,0 +1,137 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(I)": "1",
+      "(J)": "2",
+      "BF": 0.3121402733467286,
+      "Posterior Odds": 0.09973128660509342,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.0047278556411309795
+    },
+    {
+      "(I)": "1",
+      "(J)": "3",
+      "BF": 0.8148102839295421,
+      "Posterior Odds": 0.2603383314945969,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.0057924107320701445
+    },
+    {
+      "(I)": "1",
+      "(J)": "4",
+      "BF": 0.3093007268901063,
+      "Posterior Odds": 0.09882402904919545,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.0047188266743636055
+    },
+    {
+      "(I)": "1",
+      "(J)": "5",
+      "BF": 0.4351417374006511,
+      "Posterior Odds": 0.13903122740696947,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.005052492621288747
+    },
+    {
+      "(I)": "2",
+      "(J)": "3",
+      "BF": 0.9404072078749897,
+      "Posterior Odds": 0.3004675422639089,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.006014739573994693
+    },
+    {
+      "(I)": "2",
+      "(J)": "4",
+      "BF": 0.3096771541584379,
+      "Posterior Odds": 0.09894430053925803,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.004720019840971617
+    },
+    {
+      "(I)": "2",
+      "(J)": "5",
+      "BF": 0.47450139078966963,
+      "Posterior Odds": 0.15160694803004005,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.005139724794579425
+    },
+    {
+      "(I)": "3",
+      "(J)": "4",
+      "BF": 0.7431726851389622,
+      "Posterior Odds": 0.23744955197223186,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.005662754139636168
+    },
+    {
+      "(I)": "3",
+      "(J)": "5",
+      "BF": 0.3276989865001109,
+      "Posterior Odds": 0.10470241853904534,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.004775666897158588
+    },
+    {
+      "(I)": "4",
+      "(J)": "5",
+      "BF": 0.43192275861560864,
+      "Posterior Odds": 0.1380027382205383,
+      "Prior Odds": 0.31950791077289437,
+      "error %": 0.005045095394562538
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The posterior odds have been corrected for multiple testing by fixing to 0.5 the prior probability that the null hypothesis holds across all comparisons (Westfall, Johnson, & Utts, 1997). Individual comparisons are based on the default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the Bayes factor denotes that it is uncorrected."
+    }
+  ],
+  "name": "collectionPosthoc_postHoc_facFive",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "(I)",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "(J)",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Prior Odds",
+        "title": "Prior Odds",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Posterior Odds",
+        "title": "Posterior Odds",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF<sub>10, U<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - facFive"
+}

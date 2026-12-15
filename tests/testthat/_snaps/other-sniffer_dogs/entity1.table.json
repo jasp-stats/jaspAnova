@@ -1,0 +1,186 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 1.201747239885088,
+      "bonferroni": 1,
+      "cohenD": -0.05061843019930423,
+      "cohenD_LowerCI": -1.8206475478401782,
+      "cohenD_UpperCI": 1.7194106874415698,
+      "contrast_A": "Mannequin",
+      "contrast_B": "Human",
+      "df": 7,
+      "estimate": -0.12499999999999911,
+      "lower.CL": -4.494321534086856,
+      "t.ratio": -0.10401521705342275,
+      "upper.CL": 4.244321534086858
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.8218661939262792,
+      "bonferroni": 1,
+      "cohenD": -0.6580395925909595,
+      "cohenD_LowerCI": -3.4155535353222612,
+      "cohenD_UpperCI": 2.0994743501403423,
+      "contrast_A": "Mannequin",
+      "contrast_B": "Shapeshifter",
+      "df": 7,
+      "estimate": -1.6249999999999982,
+      "lower.CL": -8.248954629684128,
+      "t.ratio": -0.8919425616532148,
+      "upper.CL": 4.998954629684133
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7319250547113992,
+      "bonferroni": 0.005644859835075682,
+      "cohenD": -1.6197897663777465,
+      "cohenD_LowerCI": -3.5273112794873747,
+      "cohenD_UpperCI": 0.2877317467318814,
+      "contrast_A": "Mannequin",
+      "contrast_B": "Alien",
+      "df": 7,
+      "estimate": -3.9999999999999964,
+      "lower.CL": -6.66113854623374,
+      "t.ratio": -5.465040408511785,
+      "upper.CL": -1.3388614537662522
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.3363062095621219,
+      "bonferroni": 1,
+      "cohenD": -0.6074211623916552,
+      "cohenD_LowerCI": -2.6615078445740403,
+      "cohenD_UpperCI": 1.4466655197907299,
+      "contrast_A": "Human",
+      "contrast_B": "Shapeshifter",
+      "df": 7,
+      "estimate": -1.4999999999999991,
+      "lower.CL": -6.35855203472909,
+      "t.ratio": -1.1224972160321818,
+      "upper.CL": 3.358552034729092
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.8114691262501258,
+      "bonferroni": 0.012139697255323137,
+      "cohenD": -1.5691713361784423,
+      "cohenD_LowerCI": -3.506268589949933,
+      "cohenD_UpperCI": 0.36792591759304827,
+      "contrast_A": "Human",
+      "contrast_B": "Alien",
+      "df": 7,
+      "estimate": -3.8749999999999973,
+      "lower.CL": -6.825345471906679,
+      "t.ratio": -4.775289502271925,
+      "upper.CL": -0.924654528093316
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.792220290987849,
+      "bonferroni": 1,
+      "cohenD": -0.9617501737867871,
+      "cohenD_LowerCI": -3.761060205622262,
+      "cohenD_UpperCI": 1.8375598580486878,
+      "contrast_A": "Shapeshifter",
+      "contrast_B": "Alien",
+      "df": 7,
+      "estimate": -2.3749999999999982,
+      "lower.CL": -8.891167835750059,
+      "t.ratio": -1.3251719177283325,
+      "upper.CL": 4.141167835750062
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value and confidence intervals adjusted for comparing a family of 6 estimates (confidence intervals corrected using the Bonferroni method)."
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Entity1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Entity"
+}

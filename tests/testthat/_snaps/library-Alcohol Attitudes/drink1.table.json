@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "SE": 2.849489540825664,
+      "bonferroni": 0.7030096876114147,
+      "contrast_A": "Beer",
+      "contrast_B": "Wine",
+      "df": 19,
+      "estimate": 3.499999999999998,
+      "t.ratio": 1.2282901726271447
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 3.3351289023546955,
+      "bonferroni": 0.06609886759366891,
+      "contrast_A": "Beer",
+      "contrast_B": "Water",
+      "df": 19,
+      "estimate": 8.316666666666663,
+      "t.ratio": 2.493656740162235
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 1.1164571680934,
+      "bonferroni": 0.0011221306532786858,
+      "contrast_A": "Wine",
+      "contrast_B": "Water",
+      "df": 19,
+      "estimate": 4.816666666666666,
+      "t.ratio": 4.3142422336650865
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-value adjusted for comparing a family of 3 estimates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: Imagery"
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Drink1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Drink"
+}

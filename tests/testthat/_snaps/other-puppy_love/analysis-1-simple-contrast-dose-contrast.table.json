@@ -1,0 +1,118 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "15 mins - No puppies",
+      "SE": 0.8493553069967518,
+      "cohenD": 1.0241116884520194,
+      "cohenD_LowerCI": -0.018858463813232307,
+      "cohenD_UpperCI": 2.067081840717271,
+      "df": 26,
+      "estimate": 1.7856801148142254,
+      "lower.CL": 0.039805277414847406,
+      "p.value": 0.04535355808571019,
+      "t.ratio": 2.1023947223315043,
+      "upper.CL": 3.5315549522136034
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "30 mins - No puppies",
+      "SE": 0.8028109054703982,
+      "cohenD": 1.2759995187309467,
+      "cohenD_LowerCI": 0.26209973543629506,
+      "cohenD_UpperCI": 2.2898993020255984,
+      "df": 26,
+      "estimate": 2.2248813218355568,
+      "lower.CL": 0.5746798719776127,
+      "p.value": 0.010175013850847828,
+      "t.ratio": 2.77136409916095,
+      "upper.CL": 3.875082771693501
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Cohen's d is based on contrast weights rescaled so that the absolute weights sum to 2; it is therefore not affected by the scale of the specified weights."
+    }
+  ],
+  "name": "anovaContainer_contrastContainer_simpleContrast_Dose_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD",
+        "title": "Cohen's d",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_LowerCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cohenD_UpperCI",
+        "overTitle": "95% CI for Cohen's d",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Simple Contrast - Dose"
+}

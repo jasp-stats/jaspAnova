@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F value": 315.9467813859626,
+      "Mean Sq": 1320.6288888888896,
+      "Sum Sq": 2641.257777777779,
+      "case": "Entity",
+      "num Df": 2,
+      "p": 1.8636337635858627e-43,
+      "partialOmega": 0.623565690643518
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 4.179909297052155,
+      "Sum Sq": 409.6311111111111,
+      "case": "Residuals",
+      "num Df": 98,
+      "p": "",
+      "partialOmega": null
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 12.913357400722003,
+      "Mean Sq": 34.22888888888885,
+      "Sum Sq": 68.4577777777777,
+      "case": "Scent",
+      "num Df": 2,
+      "p": 1.0523846648297298e-05,
+      "partialOmega": 0.04211385801769101
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 2.650657596371883,
+      "Sum Sq": 259.7644444444445,
+      "case": "Residuals",
+      "num Df": 98,
+      "p": "",
+      "partialOmega": null
+    },
+    {
+      ".isNewGroup": true,
+      "F value": 60.261167499613556,
+      "Mean Sq": 185.65222222222218,
+      "Sum Sq": 742.6088888888887,
+      "case": "Entity ✻ Scent",
+      "num Df": 4,
+      "p": 4.076835635055401e-33,
+      "partialOmega": 0.29003967989509943
+    },
+    {
+      ".isNewGroup": true,
+      "F value": "",
+      "Mean Sq": 3.0807936507936513,
+      "Sum Sq": 603.8355555555556,
+      "case": "Residuals",
+      "num Df": 196,
+      "p": "",
+      "partialOmega": null
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "rmAnovaContainer_withinAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "num Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmega",
+        "title": "ω²ₚ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Within Subjects Effects"
+}

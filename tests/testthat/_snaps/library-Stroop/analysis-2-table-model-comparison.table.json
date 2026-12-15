@@ -1,0 +1,108 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D. & Rouder, J. N. (2015). BayesFactor (Version 0.9.10-2)[Computer software].",
+    "Rouder, J. N., Morey, R. D., Speckman, P. L., Province, J. M., (2012) Default Bayes Factors for ANOVA Designs. Journal of Mathematical Psychology. 56. p. 356-374."
+  ],
+  "data": [
+    {
+      "BF10": 1,
+      "BFM": 3.2007398035279406,
+      "Models": "Preceding trial",
+      "P(M)": 0.2,
+      "P(M|data)": 0.4445015221852296,
+      "error %": ""
+    },
+    {
+      "BF10": 0.9615695013397819,
+      "BFM": 2.9859124695355836,
+      "Models": "Preceding trial + Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.42741910703242525,
+      "error %": 2.150612798666283
+    },
+    {
+      "BF10": 0.16802870463010414,
+      "BFM": 0.32287097500389,
+      "Models": "Preceding trial + Congruency + Preceding trial ✻ Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.07468901497889362,
+      "error %": 3.3202890508833987
+    },
+    {
+      "BF10": 0.06814413469674409,
+      "BFM": 0.12494530101111995,
+      "Models": "Null model (incl. subject)",
+      "P(M)": 0.2,
+      "P(M|data)": 0.030290171600698065,
+      "error %": 1.6862227401949912
+    },
+    {
+      "BF10": 0.05196874037503809,
+      "BFM": 0.09458568352334636,
+      "Models": "Congruency",
+      "P(M)": 0.2,
+      "P(M|data)": 0.02310018420275343,
+      "error %": 1.7619991263780777
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All models include subject."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<b><em>Warning.<\/em><\/b>",
+      "text": "Random slopes for repeated measures factors are excluded."
+    }
+  ],
+  "name": "tableModelComparison",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF10",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error %",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

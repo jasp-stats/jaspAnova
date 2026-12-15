@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Entity": "Human",
+      "Letter": " a      ",
+      "Scent": "None"
+    },
+    {
+      "Entity": "Shapeshifter",
+      "Letter": "      f ",
+      "Scent": "None"
+    },
+    {
+      "Entity": "Alien",
+      "Letter": "       g",
+      "Scent": "None"
+    },
+    {
+      "Entity": "Human",
+      "Letter": "  b     ",
+      "Scent": "Human"
+    },
+    {
+      "Entity": "Shapeshifter",
+      "Letter": "    d   ",
+      "Scent": "Human"
+    },
+    {
+      "Entity": "Alien",
+      "Letter": "     ef ",
+      "Scent": "Human"
+    },
+    {
+      "Entity": "Human",
+      "Letter": "   c    ",
+      "Scent": "Fox"
+    },
+    {
+      "Entity": "Shapeshifter",
+      "Letter": "    de  ",
+      "Scent": "Fox"
+    },
+    {
+      "Entity": "Alien",
+      "Letter": "    def ",
+      "Scent": "Fox"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "If two or more means share the same grouping symbol,\n        then we cannot show them to be different, but we also did not show them to be the same. "
+    }
+  ],
+  "name": "rmAnovaContainer_postHocStandardContainer_Entity:ScentLetterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Entity",
+        "title": "Entity",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Scent",
+        "title": "Scent",
+        "type": "string"
+      },
+      {
+        "name": "Letter",
+        "title": "Letter",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Letter-Based Grouping - Entity:Scent"
+}

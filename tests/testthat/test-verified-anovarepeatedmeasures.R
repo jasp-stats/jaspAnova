@@ -43,24 +43,17 @@ results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures",
 # https://jasp-stats.github.io/jasp-verification-project/anova.html#one-way-repeated-measures-anova
 test_that("Main results match R, SPSS, SAS, MiniTab", {
   # Main table
-  resultTable <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable$data
+  resultTable <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("TRUE", 22.5, 20, 20, "RMFactor1", 1, 0.00105387125701656, "TRUE",
-               "", 0.88888888888889, 8.00000000000001, "Residuals", 9, "")
-  )
+  jaspTools::expect_snapshot_table(resultTable, "main-results-match-r-spss-sas-mini-tab")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/anova.html#one-way-repeated-measures-anova
 test_that("Between effects results match R, SPSS, SAS, MiniTab", {
   # Between effects table
-  resultTable <- results$results$rmAnovaContainer$collection$rmAnovaContainer_betweenTable$data
+  resultTable <- results$results$rmAnovaContainer$collection$rmAnovaContainer_betweenTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("TRUE", "", 20.2222222222222, "", 182, "Residuals", 9)
-  )
+  jaspTools::expect_snapshot_table(resultTable, "between-effects-results-match-r-spss-sas-mini-tab")
 })
 
 
@@ -89,37 +82,24 @@ results <- jaspTools::runAnalysis(name = "AnovaRepeatedMeasures",
 # https://jasp-stats.github.io/jasp-verification-project/anova.html#friedman-test
 test_that("Main results match R, SPSS, SAS, MiniTab 2", {
   # Main table
-  resultTable <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable$data
+  resultTable <- results[["results"]]$rmAnovaContainer$collection$rmAnovaContainer_withinAnovaTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("TRUE", 3.38639427564036, 49.4772727272727, 148.431818181818,
-               "RMFactor1", 3, 0.0307909821225901, "TRUE", "", 14.6106060606061,
-               438.318181818182, "Residuals", 30, "")
-  )
+  jaspTools::expect_snapshot_table(resultTable, "main-results-match-r-spss-sas-mini-tab-2")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/anova.html#friedman-test
 test_that("Between effects results match R, SPSS, SAS, MiniTab 2", {
   # Between effects table
-  resultTable <- results$results$rmAnovaContainer$collection$rmAnovaContainer_betweenTable$data
+  resultTable <- results$results$rmAnovaContainer$collection$rmAnovaContainer_betweenTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("TRUE", "", 24.2045454545455, "", 242.045454545455, "Residuals",
-               10)
-  )
+  jaspTools::expect_snapshot_table(resultTable, "between-effects-results-match-r-spss-sas-mini-tab-2")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/anova.html#friedman-test
 test_that("Friedman results match R, SPSS, SAS, MiniTab 2", {
   # Nonparametric Friedman
   resultContainer <- results$results$rmAnovaContainer$collection$rmAnovaContainer_nonparametricContainer$collection
-  resultTable <- resultContainer$rmAnovaContainer_nonparametricContainer_friedmanTable$data
+  resultTable <- resultContainer$rmAnovaContainer_nonparametricContainer_friedmanTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("RMFactor1", 11.9454545454546, 3, 0.36198347107438, 0.00757236506542182
-    )
-  )
+  jaspTools::expect_snapshot_table(resultTable, "friedman-results-match-r-spss-sas-mini-tab-2")
 })

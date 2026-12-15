@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Dose.": "No puppies",
+      "Mean": 2.2,
+      "N": 5,
+      "SD": 1.3038404810405297,
+      "SE": 0.58309518948453,
+      "coefOfVariation": 0.5926547641093316
+    },
+    {
+      "Dose.": "15 mins",
+      "Mean": 3.2,
+      "N": 5,
+      "SD": 1.3038404810405297,
+      "SE": 0.58309518948453,
+      "coefOfVariation": 0.4074501503251655
+    },
+    {
+      "Dose.": "30 mins",
+      "Mean": 5,
+      "N": 5,
+      "SD": 1.5811388300841898,
+      "SE": 0.7071067811865476,
+      "coefOfVariation": 0.31622776601683794
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Dose.",
+        "title": "Dose",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - Happiness"
+}

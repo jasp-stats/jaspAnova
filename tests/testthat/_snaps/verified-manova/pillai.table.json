@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "appF": 745.2296712377168,
+      "cases": "(Intercept)",
+      "df": 1,
+      "dfDen": 26,
+      "dfNum": 2,
+      "p": 1.1062505522070342e-23,
+      "testStat": 0.9828547991550118
+    },
+    {
+      "appF": 2.5566581569628637,
+      "cases": "Group",
+      "df": 2,
+      "dfDen": 54,
+      "dfNum": 4,
+      "p": 0.049037409925196965,
+      "testStat": 0.3184545790251112
+    },
+    {
+      "appF": "",
+      "cases": "Residuals",
+      "df": 27,
+      "dfDen": "",
+      "dfNum": "",
+      "p": "",
+      "testStat": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "manovaContainer_Pillai",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "appF",
+        "title": "Approx. F",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "Trace<sub>Pillai<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "dfNum",
+        "title": "Num df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dfDen",
+        "title": "Den df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MANOVA: Pillai Test"
+}

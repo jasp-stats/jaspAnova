@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "SE": 0.1161657245631424,
+      "facExperim": "control",
+      "facGender": "f",
+      "lower.CL": 0.1985903335248307,
+      "lsmean": 0.3970282933123047,
+      "upper.CL": 0.6224438140030897
+    },
+    {
+      "SE": 0.1356548819017259,
+      "facExperim": "control",
+      "facGender": "m",
+      "lower.CL": 0.41652464583457577,
+      "lsmean": 0.6456894025308467,
+      "upper.CL": 0.9447657551667431
+    },
+    {
+      "SE": 0.11449021074943293,
+      "facExperim": "experimental",
+      "facGender": "f",
+      "lower.CL": 0.19117409887093534,
+      "lsmean": 0.4489617721677612,
+      "upper.CL": 0.6539590788189054
+    },
+    {
+      "SE": 0.10406582247358544,
+      "facExperim": "experimental",
+      "facGender": "m",
+      "lower.CL": 0.30841100691622164,
+      "lsmean": 0.5153693285666853,
+      "upper.CL": 0.7005911996740747
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Estimates based on 100 successful bootstrap replicates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Results are averaged over the levels of: fac2, fac1."
+    }
+  ],
+  "name": "rmAnovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_facGender_facExperim",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "facGender",
+        "title": "facGender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "facExperim",
+        "title": "facExperim",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lsmean",
+        "title": "Marginal Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "facGender ✻ facExperim"
+}

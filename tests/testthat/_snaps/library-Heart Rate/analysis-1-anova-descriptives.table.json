@@ -1,0 +1,91 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Gender.": "Female",
+      "Group.": "Control",
+      "Mean": 148,
+      "N": 200,
+      "SD": 16.270947071174586,
+      "SE": 1.1505297010354945,
+      "coefOfVariation": 0.10993883156199044
+    },
+    {
+      "Gender.": "Female",
+      "Group.": "Runners",
+      "Mean": 115.985,
+      "N": 200,
+      "SD": 15.97154426255186,
+      "SE": 1.1293587254071518,
+      "coefOfVariation": 0.13770353289263146
+    },
+    {
+      "Gender.": "Male",
+      "Group.": "Control",
+      "Mean": 130,
+      "N": 200,
+      "SD": 17.10035410606353,
+      "SE": 1.2091776349088743,
+      "coefOfVariation": 0.13154118543125792
+    },
+    {
+      "Gender.": "Male",
+      "Group.": "Runners",
+      "Mean": 103.975,
+      "N": 200,
+      "SD": 12.499422097193898,
+      "SE": 0.8838426125838782,
+      "coefOfVariation": 0.12021564892708728
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_descriptivesContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Gender.",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Group.",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefOfVariation",
+        "title": "Coefficient of variation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives - Heart Rate"
+}

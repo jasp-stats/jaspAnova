@@ -1,0 +1,162 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Level": "",
+      "Lower": 0.7191508154083047,
+      "Mean": 0.9212010618465356,
+      "SD": 0.100569168582941,
+      "Upper": 1.120215693232167,
+      "Variable": "Intercept"
+    },
+    {
+      "Level": "Level 1",
+      "Lower": -1.272235654640355,
+      "Mean": -1.09850630296919,
+      "SD": 0.08629760304990078,
+      "Upper": -0.9287917572609165,
+      "Variable": "RM_Factor_1"
+    },
+    {
+      "Level": "Level 2",
+      "Lower": 0.9258052885880518,
+      "Mean": 1.09850630296919,
+      "SD": 0.08629760304990078,
+      "Upper": 1.2692491859674904,
+      "Variable": ""
+    },
+    {
+      "Level": "f",
+      "Lower": -0.4003569994272573,
+      "Mean": -0.2046054808816704,
+      "SD": 0.09697363469909681,
+      "Upper": -0.0135349887214955,
+      "Variable": "facGender"
+    },
+    {
+      "Level": "m",
+      "Lower": 0.011421207242229114,
+      "Mean": 0.2046054808816704,
+      "SD": 0.09697363469909681,
+      "Upper": 0.39824321794799084,
+      "Variable": ""
+    },
+    {
+      "Level": "",
+      "Lower": -0.21122990337627107,
+      "Mean": -0.023520853932051573,
+      "SD": 0.09386791017025435,
+      "Upper": 0.1640292830094554,
+      "Variable": "contcor1"
+    },
+    {
+      "Level": "f &amp; contcor1",
+      "Lower": -0.19765424721755886,
+      "Mean": -0.01039957207102636,
+      "SD": 0.09271070921777878,
+      "Upper": 0.17376412330497804,
+      "Variable": "facGender ✻ contcor1"
+    },
+    {
+      "Level": "m &amp; contcor1",
+      "Lower": -0.1758625321779867,
+      "Mean": 0.01039957207102636,
+      "SD": 0.09271070921777878,
+      "Upper": 0.19555583834455026,
+      "Variable": ""
+    },
+    {
+      "Level": "Level 1 &amp; f",
+      "Lower": -0.17542115312442752,
+      "Mean": -0.014020971454501539,
+      "SD": 0.0801391332324821,
+      "Upper": 0.1445480366375944,
+      "Variable": "RM_Factor_1 ✻ facGender"
+    },
+    {
+      "Level": "Level 1 &amp; m",
+      "Lower": -0.14643020834207693,
+      "Mean": 0.014020971454501539,
+      "SD": 0.0801391332324821,
+      "Upper": 0.17353898141994506,
+      "Variable": ""
+    },
+    {
+      "Level": "Level 2 &amp; f",
+      "Lower": -0.14790447171973553,
+      "Mean": 0.014020971454501539,
+      "SD": 0.0801391332324821,
+      "Upper": 0.17418064935540867,
+      "Variable": ""
+    },
+    {
+      "Level": "Level 2 &amp; m",
+      "Lower": -0.1761445830205009,
+      "Mean": -0.014020971454501539,
+      "SD": 0.0801391332324821,
+      "Upper": 0.14594053805464324,
+      "Variable": ""
+    },
+    {
+      "Level": "Level 1 &amp; contcor1",
+      "Lower": 0.01945178291239502,
+      "Mean": 0.1848388514511143,
+      "SD": 0.08248401167246491,
+      "Upper": 0.3496196395498479,
+      "Variable": "RM_Factor_1 ✻ contcor1"
+    },
+    {
+      "Level": "Level 2 &amp; contcor1",
+      "Lower": -0.35102460915256045,
+      "Mean": -0.1848388514511143,
+      "SD": 0.08248401167246491,
+      "Upper": -0.020856752515107546,
+      "Variable": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "tablePosteriorEstimates",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "Level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Lower",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Upper",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Averaged Posterior Summary"
+}

@@ -1,0 +1,113 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F": 1.1310520023909068,
+      "case": "att_high",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.3016111989873368
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.5985629769969082,
+      "case": "att_some",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.4491691687423167
+    },
+    {
+      ".isNewGroup": false,
+      "F": 1.9489387880652136,
+      "case": "att_none",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.17968277452931486
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.10197740112994476,
+      "case": "av_high",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.7531458300776587
+    },
+    {
+      ".isNewGroup": false,
+      "F": 1.7631483590433799,
+      "case": "av_some",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.20082612372750713
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.003995117079125202,
+      "case": "av_none",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.9502983387306365
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.004912663755458803,
+      "case": "ug_high",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.9448945415175323
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.1236263736263716,
+      "case": "ug_some",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.7292165642814057
+    },
+    {
+      ".isNewGroup": false,
+      "F": 0.08198380566801815,
+      "case": "ug_none",
+      "df1": 1,
+      "df2": 18,
+      "p": 0.7778962464700823
+    }
+  ],
+  "footnotes": [],
+  "name": "rmAnovaContainer_assumptionsContainer_rmAnovaLevenesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Test for Equality of Variances (Levene's)"
+}

@@ -1,0 +1,126 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 4,
+      "F value": 1.9059626359791946,
+      "Mean Sq": 46.299116129044705,
+      "Pr(>F)": 0.11585741414763785,
+      "Sum Sq": 185.19646451617882,
+      "cases": "facFive",
+      "eta": 0.07489746253263926,
+      "omega": 0.03525472065191885,
+      "partialEta": 0.07502028808308271,
+      "vovkSellke": 1.4731765915075166
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 1,
+      "F value": 0.166654582934623,
+      "Mean Sq": 4.048326941500363,
+      "Pr(>F)": 0.6840306838899839,
+      "Sum Sq": 4.048326941500363,
+      "cases": "contGamma",
+      "eta": 0.001637231122165451,
+      "omega": 0,
+      "partialEta": 0.0017697834087102107,
+      "vovkSellke": 1
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 94,
+      "F value": "",
+      "Mean Sq": 24.291722857021476,
+      "Pr(>F)": "",
+      "Sum Sq": 2283.421948560019,
+      "cases": "Residuals",
+      "eta": "",
+      "omega": "",
+      "partialEta": "",
+      "vovkSellke": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "vovkSellke",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eta",
+        "title": "η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialEta",
+        "title": "η²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "omega",
+        "title": "ω²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANCOVA - contNormal"
+}

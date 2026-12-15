@@ -100,14 +100,9 @@ test_that("Post-hoc Comparisons table results match", {
   options <- addCommonQMLoptions(options)
 
   results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", "test.csv", options)
-  table <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_RM_FACTOR_1"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Level 1", "Level 2", 142887114837413104, 83932041568197648, 0.587401051968199,
-         2.78226779130567e-20, "Level 1", "Level 3", 0.521697047188026,
-         0.30644539432695, 0.587401051968199, 0.0395333999732249, "Level 2",
-         "Level 3", 82922847973592.7, 48708968131887.4, 0.587401051968199,
-         1.07201998003854e-19)
-  )
+  snapshotTableNode <- results[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_RM_FACTOR_1"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "post-hoc-comparisons")
 })
 
 test_that("Analysis handles errors", {
@@ -233,28 +228,18 @@ set.seed(1)
 results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", testExamplePath("Bush Tucker Food.csv"), options)
 
 test_that("Single Model Posterior Summary table results match", {
-  table <- results[["results"]][["containerSingleModel"]][["collection"]][["containerSingleModel_SMItablePosteriorEstimates"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("", 4.65188637563055, 6.16705595222654, 0.740132582204339, 7.6558851483433,
-                           "Intercept", "Level 1", 0.732042615149815, 1.73150566705231,
-                           0.454479238285032, 2.5434859267573, "RM.Factor.1", "Level 2",
-                           -2.5434859267573, -1.73150566705231, 0.454479238285032, -0.732042615149815,
-                           ""))
+  table <- results[["results"]][["containerSingleModel"]][["collection"]][["containerSingleModel_SMItablePosteriorEstimates"]]
+  jaspTools::expect_snapshot_table(table, "single-model-posterior-summary")
 })
 
 test_that("Single Model R² table results match", {
-  table <- results[["results"]][["containerSingleModel"]][["collection"]][["containerSingleModel_tableSMICRI"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.308711456209889, 0.638172359225456, 0.815825511804337, "R<unicode>"
-                      ))
+  table <- results[["results"]][["containerSingleModel"]][["collection"]][["containerSingleModel_tableSMICRI"]]
+  jaspTools::expect_snapshot_table(table, "single-model-r2")
 })
 
 test_that("Model Comparison table results match", {
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(1, 67.6190442016055, "RM.Factor.1", 0.5, 0.985426786227713, "",
-                           0.0147887331417832, 0.0147887331417832, "Null model (incl. subject)",
-                           0.5, 0.0145732137722867, 14.706456405613))
+  table <- results[["results"]][["tableModelComparison"]]
+  jaspTools::expect_snapshot_table(table, "model-comparison")
 })
 
 # test whether sampling parameters with interactions effects works
@@ -280,52 +265,13 @@ set.seed(1)
 results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", "test.csv", options)
 
 test_that("Model Comparison table results with interactions match", {
-	table <- results[["results"]][["tableModelComparison"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(1, 5.66439542951694, "RM_Factor_1<unicode><unicode><unicode>contcor1",
-		     0.125, 0.447269311910059, "", 0.378743051532363, 1.42764412954338,
-		     "Null model (incl. RM_Factor_1, facGender, contcor1, subject)",
-		     0.125, 0.169400144049596, 14.7865314367803, 0.352662286891772,
-		     1.31092370320153, "facGender<unicode><unicode><unicode>contcor1 + RM_Factor_1<unicode><unicode><unicode>contcor1",
-		     0.125, 0.157735018394711, 21.4838209370178, 0.230132594804382,
-		     0.8031923184662, "RM_Factor_1<unicode><unicode><unicode>facGender + RM_Factor_1<unicode><unicode><unicode>contcor1",
-		     0.125, 0.102931247326232, 21.6963106578729, 0.109981772407929,
-		     0.36215525146447, "facGender<unicode><unicode><unicode>contcor1",
-		     0.125, 0.0491914716675433, 22.7130581491231, 0.0712860124139316,
-		     0.230538830665796, "RM_Factor_1<unicode><unicode><unicode>facGender",
-		     0.125, 0.0318840457211911, 22.0029904355868, 0.0687557582233999,
-		     0.222096367859111, "facGender<unicode><unicode><unicode>contcor1 + RM_Factor_1<unicode><unicode><unicode>facGender + RM_Factor_1<unicode><unicode><unicode>contcor1",
-		     0.125, 0.0307523406704345, 20.7882237952499, 0.0242279538785166,
-		     0.076685942927241, "facGender<unicode><unicode><unicode>contcor1 + RM_Factor_1<unicode><unicode><unicode>facGender",
-		     0.125, 0.0108364202602328, 24.5741000826397))
+	table <- results[["results"]][["tableModelComparison"]]
+	jaspTools::expect_snapshot_table(table, "model-comparison-table-results-with-interactions")
 })
 
 test_that("Model Averaged Posterior Summary table results with interactions match", {
-	table <- results[["results"]][["tablePosteriorEstimates"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("", 0.719150815408306, 0.921201061846532, 0.100569168582941, 1.12021569323217,
-		     "Intercept", "Level 1", -1.27223565464035, -1.09850630296919,
-		     0.0862976030498998, -0.928791757260916, "RM_Factor_1", "Level 2",
-		     0.925805288588052, 1.09850630296919, 0.0862976030498998, 1.26924918596749,
-		     "", "f", -0.400356999427258, -0.204605480881675, 0.0969736346990942,
-		     -0.0135349887214958, "facGender", "m", 0.0114212072422293, 0.204605480881675,
-		     0.0969736346990942, 0.398243217947991, "", "", -0.211229903376271,
-		     -0.0235208539320508, 0.0938679101702486, 0.164029283009455,
-		     "contcor1", "f &amp; contcor1", -0.197654247217559, -0.0103995720710264,
-		     0.0927107092177786, 0.173764123304978, "facGender<unicode><unicode><unicode>contcor1",
-		     "m &amp; contcor1", -0.175862532177987, 0.0103995720710264,
-		     0.0927107092177786, 0.19555583834455, "", "Level 1 &amp; f",
-		     -0.175421153124427, -0.0140209714545526, 0.0801391332324641,
-		     0.144548036637595, "RM_Factor_1<unicode><unicode><unicode>facGender",
-		     "Level 1 &amp; m", -0.146430208342077, 0.0140209714545526, 0.0801391332324641,
-		     0.173538981419945, "", "Level 2 &amp; f", -0.147904471719736,
-		     0.0140209714545526, 0.0801391332324641, 0.174180649355409, "",
-		     "Level 2 &amp; m", -0.176144583020501, -0.0140209714545526,
-		     0.0801391332324641, 0.145940538054643, "", "Level 1 &amp; contcor1",
-		     0.019451782912395, 0.184838851451114, 0.082484011672465, 0.349619639549848,
-		     "RM_Factor_1<unicode><unicode><unicode>contcor1", "Level 2 &amp; contcor1",
-		     -0.35102460915256, -0.184838851451114, 0.082484011672465, -0.0208567525151077,
-		     ""))
+	table <- results[["results"]][["tablePosteriorEstimates"]]
+	jaspTools::expect_snapshot_table(table, "model-averaged-posterior-summary-table-results-with-interactions")
 })
 
 
@@ -350,15 +296,8 @@ test_that("Descriptives plot matches for beer data", {
 })
 
 test_that("Model Comparison table results matches for beer data", {
-  table <- results[["results"]][["tableModelComparison"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(1, 1137.7094021171, "Drink + Imagery", 0.25, 0.997370057619905,
-         "", 0.00263687721523971, 0.00791063164571925, "Imagery", 0.25,
-         0.00262994238010027, 7.47296949183367, 9.16454192941308e-29,
-         2.7421319136596e-28, "Drink", 0.25, 9.14043971219877e-29, 6.88600800787927,
-         2.92681065258173e-29, 8.75733992762396e-29, "Null model (incl. subject)",
-         0.25, 2.91911330920799e-29, 4.29587018960634))
+  table <- results[["results"]][["tableModelComparison"]]
+  jaspTools::expect_snapshot_table(table, "model-comparison-table-results-matches-for-beer-data")
 })
 
 options <- initOpts("AnovaRepeatedMeasuresBayesian")

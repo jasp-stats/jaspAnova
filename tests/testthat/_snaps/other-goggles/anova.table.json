@@ -1,0 +1,124 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Df": 1,
+      "F value": 15.582608695652196,
+      "Mean Sq": 21.333333333333357,
+      "Pr(>F)": 0.0002952235922900321,
+      "Sum Sq": 21.333333333333357,
+      "cases": "Facetype",
+      "partialOmega": 0.23301375573155508,
+      "partialOmegaHigh": 0.4323831417142491,
+      "partialOmegaLow": 0.047723705120824744
+    },
+    {
+      ".isNewGroup": false,
+      "Df": 2,
+      "F value": 6.041304347826075,
+      "Mean Sq": 8.270833333333314,
+      "Pr(>F)": 0.004943389496983043,
+      "Sum Sq": 16.54166666666663,
+      "cases": "Alcohol",
+      "partialOmega": 0.17359083763754737,
+      "partialOmegaHigh": 0.3623780579956598,
+      "partialOmegaLow": 0.0046137581746791955
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 2,
+      "F value": 8.50652173913046,
+      "Mean Sq": 11.645833333333364,
+      "Pr(>F)": 0.000791273868880279,
+      "Sum Sq": 23.29166666666673,
+      "cases": "Facetype ✻ Alcohol",
+      "partialOmega": 0.23825294969985572,
+      "partialOmegaHigh": 0.42790713956588006,
+      "partialOmegaLow": 0.035994070104449466
+    },
+    {
+      ".isNewGroup": true,
+      "Df": 42,
+      "F value": "",
+      "Mean Sq": 1.3690476190476186,
+      "Pr(>F)": "",
+      "Sum Sq": 57.499999999999986,
+      "cases": "Residuals",
+      "partialOmega": "",
+      "partialOmegaHigh": "",
+      "partialOmegaLow": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Type III Sum of Squares"
+    }
+  ],
+  "name": "anovaContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sum Sq",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "Df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean Sq",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F value",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Pr(>F)",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmega",
+        "title": "ω²ₚ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaLow",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "partialOmegaHigh",
+        "overTitle": "95% CI for ω²ₚ",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA - Attractiveness"
+}

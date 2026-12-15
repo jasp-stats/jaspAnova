@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "Comparison": "1 - 2",
+      "SE": 0.3344392237385403,
+      "df": 95,
+      "estimate": 0.04535041160000025,
+      "lower.CL": -0.6185953929385366,
+      "p.value": 0.8924233505990122,
+      "t.ratio": 0.1356013540907347,
+      "upper.CL": 0.709296216138537
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "2 - 3",
+      "SE": 0.3344392237385405,
+      "df": 95,
+      "estimate": -0.5266376932499994,
+      "lower.CL": -1.1905834977885368,
+      "p.value": 0.11865281917173945,
+      "t.ratio": -1.574688780110663,
+      "upper.CL": 0.13730811128853782
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "3 - 4",
+      "SE": 0.3344392237385406,
+      "df": 95,
+      "estimate": 0.5006129861000002,
+      "lower.CL": -0.1633328184385373,
+      "p.value": 0.13774146312816876,
+      "t.ratio": 1.4968728264103721,
+      "upper.CL": 1.1645587906385377
+    },
+    {
+      ".isNewGroup": false,
+      "Comparison": "4 - 5",
+      "SE": 0.3344392237385407,
+      "df": 95,
+      "estimate": -0.35165815390000027,
+      "lower.CL": -1.015603958438538,
+      "p.value": 0.2957027694696077,
+      "t.ratio": -1.0514859769406746,
+      "upper.CL": 0.3122876506385373
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_contrastContainer_repeatedContrast_facFive_contrastTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Comparison",
+        "title": "Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper.CL",
+        "overTitle": "95% CI for Mean Difference",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t.ratio",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Repeated Contrast - facFive"
+}

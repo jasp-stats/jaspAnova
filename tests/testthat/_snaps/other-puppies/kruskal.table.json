@@ -1,0 +1,88 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 2,
+      "epsiSqr": 0.442857142857143,
+      "etaSqr": 0.35000000000000014,
+      "factor": "Dose",
+      "lowerEpsiCI": 0.18725822678571802,
+      "lowerEtaCI": 0.05180126458333769,
+      "p": 0.04504920239355776,
+      "statistic": 6.200000000000002,
+      "upperEpsiCI": 0.8180478821362797,
+      "upperEtaCI": 0.787722529158993
+    }
+  ],
+  "footnotes": [],
+  "name": "anovaContainer_kruskalContainer_kruskalTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "factor",
+        "title": "Factor",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "epsiSqr",
+        "title": "Rank ε²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerEpsiCI",
+        "overTitle": "95% CI for Rank ε²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperEpsiCI",
+        "overTitle": "95% CI for Rank ε²",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "etaSqr",
+        "title": "Rank η²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerEtaCI",
+        "overTitle": "95% CI for Rank η²",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperEtaCI",
+        "overTitle": "95% CI for Rank η²",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Kruskal-Wallis Test"
+}

@@ -225,7 +225,7 @@ options$singleModelCriTable <- TRUE
 options$singleModelEstimates <- TRUE
 options$singleModelTerms <- list(list(components = "RM.Factor.1"))
 set.seed(1)
-results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", testExamplePath("Bush Tucker Food.csv"), options)
+results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", jaspTools::examplePath("Bush Tucker Food.csv", source = "library"), options)
 
 test_that("Single Model Posterior Summary table results match", {
   table <- results[["results"]][["containerSingleModel"]][["collection"]][["containerSingleModel_SMItablePosteriorEstimates"]]
@@ -287,7 +287,7 @@ options$modelTerms <- list(list(components = "Drink", isNuisance = FALSE), list(
 options$applyMoreyCorrectionErrorBars <- TRUE
 
 set.seed(1)
-results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", testExamplePath("Alcohol Attitudes.csv"), options)
+results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", jaspTools::examplePath("Alcohol Attitudes.csv", source = "library"), options)
 
 test_that("Descriptives plot matches for beer data", {
   plotName <- results[["results"]][["descriptivesContainer"]][["collection"]][["descriptivesContainer_containerDescriptivesPlots"]][["collection"]][["descriptivesContainer_containerDescriptivesPlots_"]][["data"]]

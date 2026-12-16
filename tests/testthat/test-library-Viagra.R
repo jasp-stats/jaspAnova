@@ -6,7 +6,7 @@ context("Library: Viagra")
 test_that("Anova (analysis 3) results match", {
 
   # Run the R syntax of analysis 3 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Viagra.jasp")
+  jaspFile <- jaspTools::examplePath("Viagra.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,
@@ -38,7 +38,7 @@ test_that("Anova (analysis 3) results match", {
 test_that("Anova (analysis 4) results match", {
 
   # Run the R syntax of analysis 4 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Viagra.jasp")
+  jaspFile <- jaspTools::examplePath("Viagra.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,
@@ -60,7 +60,7 @@ test_that("Anova (analysis 4) results match", {
 test_that("Ancova (analysis 5) results match", {
 
   # Run the R syntax of analysis 5 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Viagra.jasp")
+  jaspFile <- jaspTools::examplePath("Viagra.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Ancova(
           data = NULL,

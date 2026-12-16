@@ -6,7 +6,7 @@ context("Library: Bugs")
 test_that("AnovaRepeatedMeasures results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Bugs.jasp")
+  jaspFile <- jaspTools::examplePath("Bugs.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaRepeatedMeasures(
           data = NULL,

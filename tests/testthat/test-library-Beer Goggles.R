@@ -6,7 +6,7 @@ context("Library: Beer Goggles")
 test_that("Anova results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Beer Goggles.jasp")
+  jaspFile <- jaspTools::examplePath("Beer Goggles.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,

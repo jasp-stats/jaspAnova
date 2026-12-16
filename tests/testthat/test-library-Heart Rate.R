@@ -6,7 +6,7 @@ context("Library: Heart Rate")
 test_that("Anova (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testExamplePath("Heart Rate.jasp")
+  jaspFile <- jaspTools::examplePath("Heart Rate.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Anova(
           data = NULL,

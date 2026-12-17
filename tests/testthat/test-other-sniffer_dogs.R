@@ -6,7 +6,7 @@ context("Other: sniffer_dogs")
 test_that("AnovaRepeatedMeasures results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "sniffer_dogs.jasp")
+  jaspFile <- jaspTools::examplePath("sniffer_dogs.jasp", source = "other")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::AnovaRepeatedMeasures(
           data = NULL,

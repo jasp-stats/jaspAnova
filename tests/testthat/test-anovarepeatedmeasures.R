@@ -448,7 +448,7 @@ test_that("Analysis handles errors", {
     name = "Animal"
   ))
 
-  results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", testExamplePath("Bush Tucker Food.csv"), options)
+  results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", jaspTools::examplePath("Bush Tucker Food.csv", source = "library"), options)
   expect_identical(results$status, "validationError", label = "Duplicate variables in subject and betweenSubjectFactors")
 
 })
@@ -836,7 +836,7 @@ options$sphericityCorrectionHuynhFeldt <- TRUE
 options$sphericityTests <- TRUE
 options$withinModelTerms <- list(list(components = "Drink"))
 set.seed(1)
-results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", testExamplePath("Alcohol Attitudes.csv"), options)
+results <- jaspTools::runAnalysis("AnovaRepeatedMeasures", jaspTools::examplePath("Alcohol Attitudes.csv", source = "library"), options)
 
 
 test_that("Test of Sphericity table results match", {

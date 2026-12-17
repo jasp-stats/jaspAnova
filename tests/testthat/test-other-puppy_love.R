@@ -6,7 +6,7 @@ context("Other: puppy_love")
 test_that("Ancova (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "puppy_love.jasp")
+  jaspFile <- jaspTools::examplePath("puppy_love.jasp", source = "other")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Ancova(
           data = NULL,
@@ -64,7 +64,7 @@ test_that("Ancova (analysis 1) results match", {
 test_that("Ancova (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "puppy_love.jasp")
+  jaspFile <- jaspTools::examplePath("puppy_love.jasp", source = "other")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspAnova::Ancova(
           data = NULL,

@@ -320,3 +320,86 @@ test_that("Missing cells in interactions with between-subject factors returns an
   expect_true(results[["results"]][["error"]], label = "Missing interaction cells check")
 })
 
+test_that("Between-subject and multi-way within-subject post-hoc tests average per subject", {
+  df <- jaspTools:::loadCorrectDataset("test.csv")
+  cols <- c("contNormal", "contGamma", "contcor1", "facGender")
+  dfc <- stats::na.omit(df[, cols])
+  dfc$facGender <- droplevels(factor(dfc$facGender))
+  subjMean <- rowMeans(dfc[, c("contNormal", "contGamma", "contcor1")])
+  grp <- split(subjMean, dfc$facGender)
+  expectedBF <- exp(BayesFactor::ttestBF(x = grp[[1]], y = grp[[2]], rscale = 1 / sqrt(2), paired = FALSE)@bayesFactor$bf)
+
+  options <- initOpts("AnovaRepeatedMeasuresBayesian")
+  options$repeatedMeasuresCells <- c("contNormal", "contGamma", "contcor1")
+  options$repeatedMeasuresFactors <- list(list(levels = c("Level 1", "Level 2", "Level 3"), name = "RM_FACTOR_1"))
+  options$betweenSubjectFactors <- "facGender"
+  options$betweenSubjectFactors.types <- "nominal"
+  options$modelTerms <- list(
+    list(components = "RM_FACTOR_1", isNuisance = FALSE),
+    list(components = "facGender", isNuisance = FALSE)
+  )
+  options$postHocNullControl <- TRUE
+  options$postHocTerms <- "facGender"
+  options$legacyResults <- FALSE
+  options$hideNuisanceParameters <- TRUE
+
+  set.seed(1)
+  res <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", "test.csv", options)
+  ph <- res[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_facGender"]][["data"]]
+  expect_length(ph, 1L)
+  expect_equal(ph[[1L]][["BF"]], expectedBF, tolerance = 1e-6)
+
+  # Multi-way RM within-subject post-hoc averages across the other RM factor per subject
+  set.seed(2)
+  nSubj <- 12L
+  d2 <- data.frame(
+    a1b1 = rnorm(nSubj, 0),
+    a1b2 = rnorm(nSubj, 0.2),
+    a2b1 = rnorm(nSubj, 1.0),
+    a2b2 = rnorm(nSubj, 1.2)
+  )
+  a1Mean <- rowMeans(d2[, c("a1b1", "a1b2")])
+  a2Mean <- rowMeans(d2[, c("a2b1", "a2b2")])
+  expectedPairedBF <- exp(BayesFactor::ttestBF(x = a1Mean, y = a2Mean, rscale = 1 / sqrt(2), paired = TRUE)@bayesFactor$bf)
+
+  opts2 <- initOpts("AnovaRepeatedMeasuresBayesian")
+  opts2$repeatedMeasuresCells <- c("a1b1", "a1b2", "a2b1", "a2b2")
+  opts2$repeatedMeasuresFactors <- list(
+    list(levels = c("A1", "A2"), name = "A"),
+    list(levels = c("B1", "B2"), name = "B")
+  )
+  opts2$modelTerms <- list(
+    list(components = "A", isNuisance = FALSE),
+    list(components = "B", isNuisance = FALSE)
+  )
+  opts2$postHocNullControl <- TRUE
+  opts2$postHocTerms <- "A"
+  opts2$legacyResults <- FALSE
+  opts2$hideNuisanceParameters <- TRUE
+
+  set.seed(1)
+  res2 <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", d2, opts2)
+  ph2 <- res2[["results"]][["collectionPosthoc"]][["collection"]][["collectionPosthoc_postHoc_A"]][["data"]]
+  expect_length(ph2, 1L)
+  expect_equal(ph2[[1L]][["BF"]], expectedPairedBF, tolerance = 1e-6)
+})
+
+test_that("One-way RM Bayesian null model label omits random slopes when none exist", {
+  options <- initOpts("AnovaRepeatedMeasuresBayesian")
+  options$repeatedMeasuresCells <- c("contNormal", "contGamma", "contcor1")
+  options$repeatedMeasuresFactors <- list(list(levels = c("Level 1", "Level 2", "Level 3"), name = "RM_FACTOR_1"))
+  options$modelTerms <- list(list(components = "RM_FACTOR_1", isNuisance = FALSE))
+  options$legacyResults <- FALSE
+  options$hideNuisanceParameters <- TRUE
+
+  set.seed(1)
+  res <- jaspTools::runAnalysis("AnovaRepeatedMeasuresBayesian", "test.csv", options)
+  mc <- res[["results"]][["tableModelComparison"]]
+  nullIdx <- which(vapply(mc[["data"]], function(r) grepl("^Null model", r[["Models"]]), logical(1)))
+  expect_identical(mc[["data"]][[nullIdx]][["Models"]], "Null model (incl. subject)")
+
+  footnoteTexts <- vapply(mc[["footnotes"]], `[[`, character(1), "text")
+  expect_true("All models include subject." %in% footnoteTexts)
+  expect_false(any(grepl("random slopes", footnoteTexts, ignore.case = TRUE)))
+})
+

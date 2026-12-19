@@ -1308,12 +1308,16 @@ AncovaInternal <- function(jaspResults, dataset, options) {
 
   assumptionsContainer <- createJaspContainer(title = gettext("Assumption Checks"),
                                               dependencies = c("homogeneityTests", "qqPlot",
-                                                               "qqPlotCi", "qqPlotCiLevel"))
+                                                               "qqPlotCi", "qqPlotCiLevel",
+                                                               "factorCovariateIndependenceCheck"))
 
   anovaContainer[["assumptionsContainer"]] <- assumptionsContainer
 
   if (options$homogeneityTests == TRUE)
     .anovaLevenesTable(anovaContainer, dataset, options, ready)
+
+  if (isTRUE(options$factorCovariateIndependenceCheck))
+    .anovaFactorCovariateIndependenceTable(anovaContainer, dataset, options, ready)
 
   if (options$qqPlot == TRUE)
     .qqPlotFreqAnova(anovaContainer, dataset, options, ready)
@@ -1361,6 +1365,89 @@ AncovaInternal <- function(jaspResults, dataset, options) {
                                  df2 = leveneResult$Df[2],
                                  p = leveneResult$`Pr(>F)`[1],
                                  vovkSellke = VovkSellkeMPR(leveneResult$`Pr(>F)`[1])))
+
+  return()
+}
+
+.anovaFactorCovariateIndependenceTable <- function(anovaContainer, dataset, options, ready) {
+
+  indepTable <- createJaspTable(title = gettext("Test for Factor-Covariate Independence"))
+  indepTable$dependOn(c("factorCovariateIndependenceCheck", "fixedFactors", "vovkSellke"))
+
+  indepTable$addColumnInfo(name = "covariate", title = gettext("Covariate"), type = "string")
+  indepTable$addColumnInfo(name = "F",         title = gettext("F"),         type = "number")
+  indepTable$addColumnInfo(name = "df1",       title = gettext("df1"),       type = "number")
+  indepTable$addColumnInfo(name = "df2",       title = gettext("df2"),       type = "number")
+  indepTable$addColumnInfo(name = "p",         title = gettext("p"),         type = "pvalue")
+
+  if (isTRUE(options$vovkSellke)) {
+    indepTable$addColumnInfo(title = gettextf("VS-MPR%s", "\u002A"), name = "vovkSellke", type = "number")
+    indepTable$addFootnote(message = .messages("footnote", "VovkSellkeMPR"), symbol = "\u002A")
+  }
+
+  indepTable$showSpecifiedColumnsOnly <- TRUE
+
+  anovaContainer[["assumptionsContainer"]][["factorCovariateIndependenceTable"]] <- indepTable
+
+  if (!ready || anovaContainer$getError())
+    return()
+
+  covariates <- unlist(options$covariates, use.names = FALSE)
+  covariates <- covariates[nzchar(covariates)]
+  if (length(covariates) == 0L) {
+    indepTable$setError(gettext("Cannot perform factor-covariate independence check because there are no covariates specified."))
+    return()
+  }
+
+  fixedFactors <- unlist(options$fixedFactors, use.names = FALSE)
+  fixedFactors <- fixedFactors[nzchar(fixedFactors)]
+  if (length(fixedFactors) == 0L) {
+    indepTable$setError(gettext("Cannot perform factor-covariate independence check because there are no fixed factors specified."))
+    return()
+  }
+
+  rhs <- paste(.v(fixedFactors), collapse = ":")
+  if (length(fixedFactors) > 1L)
+    indepTable$addFootnote(gettext("Tests whether each covariate differs across all combinations of fixed factors."))
+
+  for (i in seq_along(covariates)) {
+    cov <- covariates[i]
+    indepFormula <- stats::as.formula(paste(.v(cov), "~", rhs))
+    fit <- tryCatch(
+      summary(stats::aov(indepFormula, data = dataset))[[1L]],
+      warning = function(w) w,
+      error = function(e) e
+    )
+    if (inherits(fit, "error")) {
+      indepTable$setError(fit$message)
+      return()
+    }
+    if (inherits(fit, "warning")) {
+      if (grepl("essentially perfect fit", fit$message, fixed = TRUE)) {
+        row <- list(covariate = cov, F = NaN, df1 = NA_real_, df2 = NA_real_, p = NaN)
+        if (isTRUE(options$vovkSellke))
+          row$vovkSellke <- NaN
+        indepTable$addRows(row, rowNames = as.character(i))
+        indepTable$addFootnote(
+          message = gettextf("ANOVA F-test for '%s' on an essentially perfect fit is unreliable.", cov),
+          rowNames = as.character(i)
+        )
+        next
+      }
+      fit <- suppressWarnings(summary(stats::aov(indepFormula, data = dataset))[[1L]])
+    }
+    pVal <- fit[["Pr(>F)"]][1L]
+    row <- list(
+      covariate = cov,
+      F         = fit[["F value"]][1L],
+      df1       = fit[["Df"]][1L],
+      df2       = fit[["Df"]][2L],
+      p         = pVal
+    )
+    if (isTRUE(options$vovkSellke))
+      row$vovkSellke <- VovkSellkeMPR(pVal)
+    indepTable$addRows(row, rowNames = as.character(i))
+  }
 
   return()
 }

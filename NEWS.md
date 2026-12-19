@@ -30,6 +30,9 @@
 * The confidence intervals for rank ε² and rank η² of the Kruskal-Wallis test in ANOVA and ANCOVA now use the chosen "Confidence" level instead of always 95%. They also stay the same when the analysis reruns: they are bootstrapped from a fixed seed, with 1000 instead of 200 replicates ([PR #596](https://github.com/jasp-stats/jaspAnova/pull/596)).
 * The rank-biserial correlation of Dunn's post hoc tests now has the same sign as z (positive when the first level tends to have the higher values), like in Conover's post hoc tests and the Mann-Whitney test of the T-Tests module ([PR #596](https://github.com/jasp-stats/jaspAnova/pull/596)).
 * Conover's post hoc tests in Repeated Measures ANOVA now give the same error as the Friedman test when the RM factor is crossed with another RM factor, instead of a table with NaN values ([PR #596](https://github.com/jasp-stats/jaspAnova/pull/596)).
+* Post hoc comparisons in Bayesian Repeated Measures ANOVA now average observations per subject before running `BayesFactor::ttestBF`, preventing pseudoreplication for between-subjects factors and multi-factor within-subjects comparisons.
+* One-way Bayesian Repeated Measures ANOVA with `legacyResults = FALSE` no longer labels the null model as including random slopes or states in the footnote that random slopes are included when no random slopes exist.
+* Implemented the `factorCovariateIndependenceCheck` option in ANCOVA, testing whether each covariate differs across the fixed factor levels (or factor combinations) in the Assumption Checks container.
 
 ## Added
 * Partial η² and partial ω² as effect size estimates for the Simple Main Effects table in ANOVA, ANCOVA, and Repeated Measures ANOVA, matching SPSS's simple effects effect size. ANOVA and ANCOVA can add confidence intervals (noncentral F, Steiger, 2004). Repeated Measures ANOVA gives the point estimates only, because that method is only established for between-subjects designs.

@@ -360,7 +360,7 @@
           modelObject[[m]]$title <- gettext("Null model")
           next # all effects are FALSE anyway
         } else {
-          if (analysisType == "RM-ANOVA" && !legacy) {
+          if (analysisType == "RM-ANOVA" && !legacy && length(nuisanceRandomSlopes) > 0L) {
             tempNuisance <- setdiff(nuisance, nuisanceRandomSlopes)
             modelObject[[m]]$title <- sprintf(ngettext(
               length(tempNuisance),
@@ -515,13 +515,13 @@
   }
 
   if (anyNuisance) {
-    if (analysisType == "RM-ANOVA" && !options[["legacyResults"]]) {
+    if (analysisType == "RM-ANOVA" && !options[["legacyResults"]] && length(nuisanceRandomSlopes) > 0L) {
       message <- gettextf("All models include %s, and random slopes for all repeated measures factors.",
                paste0(.BANOVAdecodeNuisance(setdiff(nuisance, nuisanceRandomSlopes)), collapse = ", "))
 
     } else {
 
-      if (analysisType == "RM-ANOVA")
+      if (analysisType == "RM-ANOVA" && options[["legacyResults"]])
         modelTable$addFootnote(message = gettext("Random slopes for repeated measures factors are excluded."), symbol = .BANOVAGetWarningSymbol())
 
       message <- gettextf("All models include %s.", paste0(.BANOVAdecodeNuisance(nuisance), collapse = ", "))
@@ -1309,15 +1309,33 @@ BANOVAcomputMatchedInclusion <- function(effectNames, effects.matrix, interactio
     pairs <- utils::combn(variable.levels, 2)
 
     splitname <- if (model[["analysisType"]] == "RM-ANOVA") .BANOVAdependentName else dependent
-    allSplits <- split(dataset[[splitname]], dataset[[posthoc.var]])
+    if (model[["analysisType"]] == "RM-ANOVA") {
+      aggData <- stats::aggregate(
+        dataset[[splitname]],
+        by = list(subject = dataset[[.BANOVAsubjectName]], group = dataset[[posthoc.var]]),
+        FUN = mean,
+        na.rm = TRUE
+      )
+      allSplits <- split(aggData[["x"]], aggData[["group"]])
+    } else {
+      allSplits <- split(dataset[[splitname]], dataset[[posthoc.var]])
+    }
 
     errMessages <- NULL
     for (i in 1:ncol(pairs)) {
 
       if (!is.null(model$models)) {
 
-        x <- na.omit(allSplits[[pairs[1L, i]]])
-        y <- na.omit(allSplits[[pairs[2L, i]]])
+        if (model[["analysisType"]] == "RM-ANOVA" && paired) {
+          g1 <- aggData[aggData[["group"]] == pairs[1L, i] & !is.na(aggData[["x"]]), c("subject", "x")]
+          g2 <- aggData[aggData[["group"]] == pairs[2L, i] & !is.na(aggData[["x"]]), c("subject", "x")]
+          common <- intersect(g1[["subject"]], g2[["subject"]])
+          x <- g1[["x"]][match(common, g1[["subject"]])]
+          y <- g2[["x"]][match(common, g2[["subject"]])]
+        } else {
+          x <- na.omit(allSplits[[pairs[1L, i]]])
+          y <- na.omit(allSplits[[pairs[2L, i]]])
+        }
 
         ttest <- try(BayesFactor::ttestBF(x = x, y = y, rscale = priorWidth, paired = paired), silent=TRUE)
 

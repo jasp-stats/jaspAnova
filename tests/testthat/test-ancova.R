@@ -353,3 +353,90 @@ test_that("Ordinal restrictions: Adjuested marginal means results match", {
   table <- results[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_ordinalRestrictions"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer"]][["collection"]][["anovaContainer_ordinalRestrictions_Model 1_marginalMeansContainer_Group"]]
   jaspTools::expect_snapshot_table(table, "ordinal-restrictions-adjuested-marginal-means")
 })
+
+test_that("Factor-covariate independence check handles single/multiple covariates, missing covariates, and perfect fits", {
+  df <- jaspTools:::loadCorrectDataset("test.csv")
+  dfc <- stats::na.omit(df[, c("contNormal", "facExperim", "contGamma")])
+  dfc$facExperim <- droplevels(factor(dfc$facExperim))
+  ref1 <- summary(stats::aov(contGamma ~ facExperim, data = dfc))[[1L]]
+
+  options <- initClassicalAnovaOptions("Ancova")
+  options$dependent <- "contNormal"
+  options$fixedFactors <- "facExperim"
+  options$fixedFactors.types <- "nominal"
+  options$covariates <- "contGamma"
+  options$modelTerms <- list(
+    list(components = "facExperim"),
+    list(components = "contGamma")
+  )
+  options$factorCovariateIndependenceCheck <- TRUE
+  options$vovkSellke <- TRUE
+
+  res <- jaspTools::runAnalysis("Ancova", "test.csv", options)
+  tbl <- res[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_factorCovariateIndependenceTable"]]
+  expect_identical(tbl[["title"]], "Test for Factor-Covariate Independence")
+  expect_length(tbl[["data"]], 1L)
+  expect_identical(tbl[["data"]][[1L]][["covariate"]], "contGamma")
+  expect_equal(tbl[["data"]][[1L]][["F"]], ref1[["F value"]][1L], tolerance = 1e-6)
+  expect_equal(tbl[["data"]][[1L]][["df1"]], ref1[["Df"]][1L])
+  expect_equal(tbl[["data"]][[1L]][["df2"]], ref1[["Df"]][2L])
+  expect_equal(tbl[["data"]][[1L]][["p"]], ref1[["Pr(>F)"]][1L], tolerance = 1e-6)
+  expect_equal(tbl[["data"]][[1L]][["vovkSellke"]], jaspBase::VovkSellkeMPR(ref1[["Pr(>F)"]][1L]), tolerance = 1e-6)
+
+  # Multiple fixed factors and multiple covariates
+  dfc2 <- stats::na.omit(df[, c("contNormal", "facExperim", "facGender", "contGamma", "contcor1")])
+  dfc2$facExperim <- droplevels(factor(dfc2$facExperim))
+  dfc2$facGender <- droplevels(factor(dfc2$facGender))
+  ref2a <- summary(stats::aov(contGamma ~ facExperim:facGender, data = dfc2))[[1L]]
+  ref2b <- summary(stats::aov(contcor1 ~ facExperim:facGender, data = dfc2))[[1L]]
+
+  opts2 <- initClassicalAnovaOptions("Ancova")
+  opts2$dependent <- "contNormal"
+  opts2$fixedFactors <- c("facExperim", "facGender")
+  opts2$fixedFactors.types <- c("nominal", "nominal")
+  opts2$covariates <- c("contGamma", "contcor1")
+  opts2$modelTerms <- list(
+    list(components = "facExperim"),
+    list(components = "facGender"),
+    list(components = "contGamma"),
+    list(components = "contcor1")
+  )
+  opts2$factorCovariateIndependenceCheck <- TRUE
+
+  res2 <- jaspTools::runAnalysis("Ancova", "test.csv", opts2)
+  tbl2 <- res2[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_factorCovariateIndependenceTable"]]
+  expect_length(tbl2[["data"]], 2L)
+  expect_equal(tbl2[["data"]][[1L]][["F"]], ref2a[["F value"]][1L], tolerance = 1e-6)
+  expect_equal(tbl2[["data"]][[2L]][["F"]], ref2b[["F value"]][1L], tolerance = 1e-6)
+  expect_true(any(grepl("combinations of fixed factors", vapply(tbl2[["footnotes"]], `[[`, character(1), "text"))))
+
+  # No covariates specified
+  opts3 <- initClassicalAnovaOptions("Ancova")
+  opts3$dependent <- "contNormal"
+  opts3$fixedFactors <- "facExperim"
+  opts3$fixedFactors.types <- "nominal"
+  opts3$modelTerms <- list(list(components = "facExperim"))
+  opts3$factorCovariateIndependenceCheck <- TRUE
+  res3 <- jaspTools::runAnalysis("Ancova", "test.csv", opts3)
+  tbl3 <- res3[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_factorCovariateIndependenceTable"]]
+  expect_true(nzchar(tbl3[["error"]][["errorMessage"]]))
+
+  # Perfect fit covariate (constant within each f1:f2 cell, non-collinear with additive model f1 + f2)
+  set.seed(1)
+  dp <- data.frame(
+    y = rnorm(40),
+    f1 = factor(rep(c("A", "B"), each = 20)),
+    f2 = factor(rep(c("X", "Y", "X", "Y"), each = 10)),
+    cov = rep(c(1, 2, 3, 10), each = 10)
+  )
+  opts4 <- initClassicalAnovaOptions("Ancova")
+  opts4$dependent <- "y"
+  opts4$fixedFactors <- c("f1", "f2")
+  opts4$fixedFactors.types <- c("nominal", "nominal")
+  opts4$covariates <- "cov"
+  opts4$modelTerms <- list(list(components = "f1"), list(components = "f2"), list(components = "cov"))
+  opts4$factorCovariateIndependenceCheck <- TRUE
+  res4 <- jaspTools::runAnalysis("Ancova", dp, opts4)
+  tbl4 <- res4[["results"]][["anovaContainer"]][["collection"]][["anovaContainer_assumptionsContainer"]][["collection"]][["anovaContainer_assumptionsContainer_factorCovariateIndependenceTable"]]
+  expect_true(any(grepl("essentially perfect fit", vapply(tbl4[["footnotes"]], `[[`, character(1), "text"))))
+})

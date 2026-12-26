@@ -115,6 +115,7 @@
 #' @param singleModelTerms, Select the factors that should be included in the model.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 AnovaBayesian <- function(
           data = NULL,
           version = "1",

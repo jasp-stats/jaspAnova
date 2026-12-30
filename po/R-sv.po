@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.6\n"
 "POT-Creation-Date: 2026-12-12 02:43\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-30 20:38+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
+"sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "The WLS weights contain negative and/or zero values.<br><br>(only positive "
@@ -49,7 +52,7 @@ msgid ""
 msgstr ""
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "ANCOVA"
 msgstr ""
@@ -58,34 +61,34 @@ msgid "Homogeneity Correction"
 msgstr ""
 
 msgid "Cases"
-msgstr ""
+msgstr "Observationer"
 
 msgid "Sum of Squares"
 msgstr ""
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "Mean Square"
-msgstr ""
+msgstr "Medelkvadrat"
 
 msgid "F"
-msgstr ""
+msgstr "F"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid "%s%% CI for η²"
 msgstr ""
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "%s%% CI for η²ₚ"
 msgstr ""
@@ -167,7 +170,7 @@ msgid "Comparison"
 msgstr ""
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "Medelvärdesskillnad"
 
 msgid "%.0f%% CI for Mean Difference"
 msgstr ""
@@ -185,7 +188,7 @@ msgid "Dunnett Post Hoc Comparisons - %s"
 msgstr ""
 
 msgid "%s%% CI for Mean Difference"
-msgstr ""
+msgstr "%s %% KI för medelvärdesskillnaden"
 
 msgid "p<sub>Dunnett</sub>"
 msgstr ""
@@ -196,16 +199,16 @@ msgid ""
 msgstr ""
 
 msgid "Assumption Checks"
-msgstr ""
+msgstr "Kontroll av antaganden"
 
 msgid "Test for Equality of Variances (Levene's)"
 msgstr ""
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid ""
 "F-value equal to zero indicating perfect fit.<br><br>(Levene's tests on an "
@@ -242,10 +245,10 @@ msgid "Kruskal-Wallis Test"
 msgstr ""
 
 msgid "Factor"
-msgstr ""
+msgstr "Faktor"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststorhet"
 
 msgid "Rank %s"
 msgstr ""
@@ -297,10 +300,10 @@ msgid ""
 msgstr ""
 
 msgid "Greenhouse-Geisser"
-msgstr ""
+msgstr "Greenhouse–Geisser"
 
 msgid "Huynh-Feldt"
-msgstr ""
+msgstr "Huynh–Feldt"
 
 msgid "None"
 msgstr ""
@@ -420,7 +423,7 @@ msgid "Duplicate variables encountered in repeated measures cells, %s"
 msgstr ""
 
 msgid "Duplicate variables encountered in %s"
-msgstr ""
+msgstr "Dubbletter av variabler påträffades i %s"
 
 msgid "Duplicate participant column added to model terms, %s"
 msgstr ""
@@ -498,7 +501,7 @@ msgid "P(excl)"
 msgstr ""
 
 msgid "P(incl|data)"
-msgstr ""
+msgstr "P(incl|data)"
 
 msgid "P(excl|data)"
 msgstr ""
@@ -516,34 +519,34 @@ msgid ""
 msgstr ""
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "BF<sub>M</sub>"
-msgstr ""
+msgstr "BF<sub>M</sub>"
 
 msgid "BF<sub>10</sub>"
-msgstr ""
+msgstr "BF<sub>10</sub>"
 
 msgid "BF<sub>01</sub>"
-msgstr ""
+msgstr "BF<sub>01</sub>"
 
 msgid "Log(BF<sub>M</sub>)"
 msgstr ""
 
 msgid "Log(BF<sub>10</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>10</sub>)"
 
 msgid "Models"
-msgstr ""
+msgstr "Modeller"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|data)"
 
 msgid "error %%"
-msgstr ""
+msgstr "fel %%"
 
 msgid ""
 "<b><em>Warning.</em></b> Some Bayes factors could not be calculated. Multi "
@@ -558,16 +561,16 @@ msgid "%s%% Credible Interval"
 msgstr ""
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "Intercept"
 msgstr ""
@@ -640,19 +643,19 @@ msgid ""
 msgstr ""
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "Descriptives - %s"
 msgstr ""
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "SE"
-msgstr ""
+msgstr "SE"
 
 msgid "Coefficient of variation"
-msgstr ""
+msgstr "Variationskoefficient"
 
 msgid ""
 "Some combinations of factors are not observed and hence omitted (%1$g out of "
@@ -663,7 +666,7 @@ msgid "Descriptives plots"
 msgstr ""
 
 msgid "Descriptives Plot"
-msgstr ""
+msgstr "Diagram med beskrivande statistik"
 
 msgid "Bar plots"
 msgstr ""
@@ -706,7 +709,7 @@ msgid "Single Model Posterior Distributions"
 msgstr ""
 
 msgid "Q-Q Plot"
-msgstr ""
+msgstr "Q–Q-diagram"
 
 msgid "Posterior R%s"
 msgstr ""
@@ -715,16 +718,16 @@ msgid "Single Model R%s"
 msgstr ""
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "Cohen's d"
-msgstr ""
+msgstr "Cohens d"
 
 msgid "%s%% CI for Cohen's d"
 msgstr ""
@@ -925,7 +928,7 @@ msgid ""
 msgstr ""
 
 msgid "vs."
-msgstr ""
+msgstr "mot"
 
 msgid "Coefficients Comparison"
 msgstr ""
@@ -949,7 +952,7 @@ msgid "Right-hand side (rhs)"
 msgstr ""
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Koefficienter"
 
 msgid "%s%% CI"
 msgstr ""
@@ -967,7 +970,7 @@ msgid "Hypothesis"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Test Statistic"
 msgstr ""

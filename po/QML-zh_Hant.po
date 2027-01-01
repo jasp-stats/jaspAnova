@@ -6,6 +6,12 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Language: zh_Hant\n"
 "X-Qt-Contexts: true\n"
+"PO-Revision-Date: 2027-01-02 02:36+0000\n"
+"Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
+"projects/jasp/jaspanova-qml/zh_Hant/>\n"
+"Language: zh_Hant\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
 msgid "ANOVA"
@@ -551,7 +557,6 @@ msgctxt "PostHocTests|"
 msgid "Correction"
 msgstr "族系校正方法"
 
-#, fuzzy
 msgctxt "PostHocTests|"
 msgid "Null control"
 msgstr "無控制"
@@ -756,7 +761,6 @@ msgctxt "OrderRestrictions|"
 msgid "Syntax settings"
 msgstr "語法設定"
 
-#, fuzzy
 msgctxt "OrderRestrictions|"
 msgid "Include intercept"
 msgstr "包含截距"
@@ -818,7 +822,6 @@ msgctxt "OrderRestrictions|"
 msgid "Unconstrained model"
 msgstr "未受限模型"
 
-#, fuzzy
 msgctxt "OrderRestrictions|"
 msgid "None"
 msgstr "無"
@@ -1128,17 +1131,14 @@ msgctxt "BarPlots|"
 msgid "Bar Plots"
 msgstr "長條圖"
 
-#, fuzzy
 msgctxt "BarPlots|"
 msgid "Factors"
 msgstr "因子"
 
-#, fuzzy
 msgctxt "BarPlots|"
 msgid "Horizontal Axis"
 msgstr "橫軸"
 
-#, fuzzy
 msgctxt "BarPlots|"
 msgid "Separate Plots"
 msgstr "分別畫圖"
@@ -1163,7 +1163,6 @@ msgctxt "BarPlots|"
 msgid "Fix horizontal axis to 0"
 msgstr "將橫軸固定在0"
 
-#, fuzzy
 msgctxt "Nonparametrics|"
 msgid "Estimates of effect size"
 msgstr "效果量估計值"
@@ -1172,7 +1171,6 @@ msgctxt "Nonparametrics|"
 msgid "ε²"
 msgstr "ε² 效果量"
 
-#, fuzzy
 msgctxt "Nonparametrics|"
 msgid "η²"
 msgstr "η² 效果量"
@@ -1185,7 +1183,6 @@ msgctxt "AnovaRepeatedMeasures|"
 msgid "Conditional comparisons for interactions"
 msgstr "交互作用項的條件式比較"
 
-#, fuzzy
 msgctxt "AnovaRepeatedMeasures|"
 msgid "Normalize error bars"
 msgstr "常態化誤差棒"
@@ -1198,7 +1195,6 @@ msgctxt "Display|"
 msgid "partial ω²"
 msgstr "淨 ω² 效果量(ω²ₚ)"
 
-#, fuzzy
 msgctxt "Display|"
 msgid "Confidence intervals"
 msgstr "信賴區間"
@@ -1281,17 +1277,14 @@ msgstr ""
 "共變數分析（ANCOVA）讓使用者得以分析多組平均數間之差異，同時考量會影響依變項"
 "但非屬實驗操弄之變項（即共變量）的效果。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid "Assumptions"
 msgstr "假定"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid "The residuals are normally distributed for every group."
 msgstr "每個群組的殘差皆呈常態分配。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid ""
 "The independent variables are categorical, the dependent variable is "
@@ -1304,12 +1297,10 @@ msgid ""
 "called homogeneity of variances."
 msgstr "依變項之變異數在各組間均相等，此稱為變異數同質性。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid "The groups are independent."
 msgstr "各群組彼此獨立。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid "The covariate and the experiment effect are independent."
 msgstr "共變項與實驗效應彼此獨立。"
@@ -1320,7 +1311,6 @@ msgid ""
 "between groups. This is called homogeneity of the regression slopes."
 msgstr "共變量對依變項之效果在各組間無差異，此稱為迴歸斜率同質性。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid "The variable of interest. This is also called the outcome variable."
 msgstr "感興趣的變項，也稱為結果變項。"
@@ -1331,7 +1321,6 @@ msgid ""
 "also called the independent variables."
 msgstr " 被操弄或用以定義不同組別之變項，亦稱為自變項。"
 
-#, fuzzy
 msgctxt "Ancova|"
 msgid ""
 "In this box the variable that is the covariate can be selected. Covariates "
@@ -1363,17 +1352,14 @@ msgstr ""
 "貝氏共變數分析（ANCOVA）讓使用者得以分析多組平均數間之差異，同時考量會影響依"
 "變項但非屬實驗操弄之變項（即共變量）的效果。"
 
-#, fuzzy
 msgctxt "AncovaBayesian|"
 msgid "Assumptions"
 msgstr "假定"
 
-#, fuzzy
 msgctxt "AncovaBayesian|"
 msgid "The residuals are normally distributed for every group."
 msgstr "每個群組的殘差皆呈常態分配。"
 
-#, fuzzy
 msgctxt "AncovaBayesian|"
 msgid ""
 "The independent variables are categorical, the dependent variable is "
@@ -1388,7 +1374,6 @@ msgstr ""
 "貝氏共變數分析（ANCOVA）讓使用者得以分析多組平均數間之差異，同時考量會影響依"
 "變項但非屬實驗操弄之變項（即共變量）的效果。"
 
-#, fuzzy
 msgctxt "AncovaBayesian|"
 msgid "The groups are independent."
 msgstr "各群組彼此獨立。"
@@ -2172,7 +2157,6 @@ msgid ""
 "displayed."
 msgstr " 將自變項置於此方框中，將顯示該自變項各水準所對應之不同圖形。"
 
-#, fuzzy
 msgctxt "ModelTerms|"
 msgid "All the independent variables that can be included in the model."
 msgstr "所有可納入模型的自變項。"
@@ -2394,7 +2378,6 @@ msgid ""
 "can be changed into the desired percentage."
 msgstr "顯示效果量的信賴區間。預設信賴水準為95%，可調整為所需百分比。"
 
-#, fuzzy
 msgctxt "Display|"
 msgid ""
 "Shows the maximum ratio of the likelihood of the obtained p value under H1 "
@@ -2558,7 +2541,6 @@ msgstr ""
 "選擇此選項時，將顯示效果量（即觀察到的效應大小）。所使用的效果量指標為 "
 "Cohen's d。效果量僅會顯示於事後檢定類型為「標準」時。"
 
-#, fuzzy
 msgctxt "PostHoc|"
 msgid ""
 "Instead of pairwise comparisons for all possible combination of cells in the "
@@ -2603,14 +2585,12 @@ msgstr ""
 "比較所有可能之組平均數配對。當自變項各組具有相同樣本數與變異數時，可使用此校"
 "正方法。此方法為常用選項，並為預設選取。"
 
-#, fuzzy
 msgctxt "PostHoc|"
 msgid ""
 "Adjusting significance levels in a linear regression, to account for "
 "multiple comparisons. This method is considered to be quite conservative."
 msgstr "在線性迴歸中調整顯著性水準，以考量多重比較。此方法被認為相當保守。"
 
-#, fuzzy
 msgctxt "PostHoc|"
 msgid ""
 "This correction is considered conservative. The risk of Type I error is "
@@ -2871,7 +2851,6 @@ msgstr ""
 "顯示標準化殘差的 Q-Q 圖。信賴帶顯示在常態分配假設下殘差的預期範圍；落在信賴帶"
 "外的點表示可能偏離常態分配。"
 
-#, fuzzy
 msgctxt "AnovaRepeatedMeasures|"
 msgid "Confidence interval"
 msgstr "信賴區間"
@@ -2882,12 +2861,10 @@ msgid ""
 "95%. This can be changed into the desired percentage."
 msgstr "於圖形中顯示中央可信區間。預設為 95%，可依需求調整為其他百分比。"
 
-#, fuzzy
 msgctxt "AssumptionChecks|"
 msgid "Q-Q plot residuals"
 msgstr "殘差 Q-Q 圖"
 
-#, fuzzy
 msgctxt "AssumptionChecks|"
 msgid ""
 "Displays Q-Q plot of the standardized residuals. The confidence band shows "
@@ -2897,7 +2874,6 @@ msgstr ""
 "顯示標準化殘差的 Q-Q 圖。信賴帶顯示在常態分配假設下殘差的預期範圍；落在信賴帶"
 "外的點表示可能偏離常態分配。"
 
-#, fuzzy
 msgctxt "AssumptionChecks|"
 msgid "Confidence interval"
 msgstr "信賴區間"
@@ -3011,12 +2987,10 @@ msgstr ""
 "當選取此選項時，將計算平均差異的信賴區間。預設為95%，但可依需求調整為其他百分"
 "比。"
 
-#, fuzzy
 msgctxt "AnovaRepeatedMeasures|"
 msgid "The residuals are normally distributed for every group."
 msgstr "每個群組的殘差皆呈常態分配。"
 
-#, fuzzy
 msgctxt "AnovaRepeatedMeasuresBayesian|"
 msgid "The residuals are normally distributed for every group."
 msgstr "每個群組的殘差皆呈常態分配。"
@@ -3027,15 +3001,14 @@ msgstr "殘差服從多變量常態分布。"
 
 msgctxt "SimpleMainEffects|"
 msgid "Effect size estimates"
-msgstr ""
+msgstr "效果量估計值"
 
 msgctxt "SimpleMainEffects|"
 msgid ""
 "By selecting this option, the specific types of calculations to estimate the "
 "effect size of the simple main effects can be specified."
-msgstr ""
+msgstr "選取此選項後，即可指定估計單純主要效果量的具體計算方式。"
 
-#, fuzzy
 msgctxt "SimpleMainEffects|"
 msgid "partial ω²"
 msgstr "淨 ω² 效果量(ω²ₚ)"
@@ -3046,8 +3019,9 @@ msgid ""
 "variance accounted for by the simple main effect, compared to partial η², "
 "derived from the F statistic. Computed using the effectsize R package."
 msgstr ""
+"相較於淨 η²，淨 ω² (ω²p) 是一種偏誤較小的估計量，可利用 F 統計量計算，用以估"
+"計單純主要效果所解釋的變異量比例。此指標使用 R 套件 effectsize 計算。"
 
-#, fuzzy
 msgctxt "SimpleMainEffects|"
 msgid "partial η²"
 msgstr "淨η² 效果量( η²ₚ)"
@@ -3059,13 +3033,14 @@ msgid ""
 "(SS_effect + SS_error), derived from the F statistic. Computed using the "
 "effectsize R package."
 msgstr ""
+"淨 η² (η²p) 是指排除誤差項變異量後，單純主要效果所解釋的變異量比例，其計算公"
+"式為 SS_effect / (SS_effect + SS_error)，並由 F 統計量推算。此指標使用 R 套"
+"件 effectsize 計算。"
 
-#, fuzzy
 msgctxt "SimpleMainEffects|"
 msgid "Confidence intervals"
 msgstr "信賴區間"
 
-#, fuzzy
 msgctxt "SimpleMainEffects|"
 msgid ""
 "Displays confidence intervals for the effect size. Set at 95% by default but "
@@ -3078,16 +3053,20 @@ msgid ""
 "rescaled so that their absolute values sum to 2, making the effect size "
 "invariant to the scale of the specified weights."
 msgstr ""
+"納入標準化平均數差異 (Cohen's d)。對比權重會重新調整，使其絕對值總和為 2，因"
+"此效果量不受所指定權重尺度的影響。"
 
 msgctxt "AnovaRepeatedMeasures|"
 msgid ""
 "The Friedman test is a non-parametric alternative to the Repeated-Measures "
 "ANOVA when there is a complete block design."
 msgstr ""
+"當研究設計為完整區集設計 (complete block design) 時，Friedman 檢定是重複量數"
+"變異數分析 (Repeated-Measures ANOVA) 的無母數替代方法。"
 
 msgctxt "DataLibrary|"
 msgid "Alcohol Attitudes"
-msgstr ""
+msgstr "酒精態度"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3096,10 +3075,14 @@ msgid ""
 "the 3x3 design. <br><br> The example JASP file demonstrates the use of a "
 "repeated measures ANOVA.<br><br> <i>Fictional data from Andy Field.</i>"
 msgstr ""
+"觀看水、葡萄酒及啤酒各自的正向、中性或負向影像後，參與者對這 3 種飲品的態度。"
+"每位參與者均參與 3 × 3 設計中的每一個實驗條件。<br><br>JASP 範例檔案示範重複"
+"量數變異數分析 (Repeated-Measures ANOVA) 的使用方法。<br><br><i>Andy Field 的"
+"虛構資料。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Beer Goggles"
-msgstr ""
+msgstr "啤酒眼效應"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3108,10 +3091,13 @@ msgid ""
 "demonstrates the use of an ANOVA.<br><br> <i>Fictional data from Andy Field."
 "</i>"
 msgstr ""
+"飲用不同酒精量後，對 50 張具有吸引力或缺乏吸引力的人臉所給予的吸引力評分中位"
+"數。<br><br>JASP 範例檔案示範變異數分析 (ANOVA) 的使用方法。<br><br><i>Andy "
+"Field 的虛構資料。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Bugs"
-msgstr ""
+msgstr "小蟲"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3121,10 +3107,14 @@ msgid ""
 "JASP file demonstrates the use of a mixed design ANOVA.<br><br> <i>Subset of "
 "the data reported in Ryan, Wilde, & Crist (2013).</i>"
 msgstr ""
+"人們想要殺死節肢動物的程度，依節肢動物的恐怖程度（低、高）及令人厭惡的程度（"
+"低、高）而有所不同。每位參與者均對所有節肢動物評定其態度。<br><br>JASP 範例檔"
+"案示範混合設計變異數分析 (mixed design ANOVA) 的使用方法。<br><br><i>取自 "
+"Ryan、Wilde 與 Crist (2013) 研究所報告資料的部分子集。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Bush Tucker Food"
-msgstr ""
+msgstr "澳洲原住民傳統食物 (Bush Tucker)"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3133,10 +3123,13 @@ msgid ""
 "The example JASP file demonstrates the use of a repeated measures ANOVA."
 "<br><br> <i>Fictional data from Andy Field.</i>"
 msgstr ""
+"名人在食用令人作嘔的食物後，直到作嘔所經過的秒數。每位名人均食用 4 種不同種類"
+"的令人作嘔食物。<br><br>JASP 範例檔案示範重複量數變異數分析 (Repeated-"
+"Measures ANOVA) 的使用方法。<br><br><i>Andy Field 的虛構資料。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Erotic Pictures and Love"
-msgstr ""
+msgstr "情色圖片與愛情"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3145,10 +3138,13 @@ msgid ""
 "a factorial 2 x 2 ANOVA.<br><br> <i>Subset of the data reported in Balzarini "
 "et al. (2016).</i>"
 msgstr ""
+"男性與女性在觀看情色圖片或藝術圖片後，對其伴侶所產生的感受。<br><br>JASP 範例"
+"檔案示範因子設計 2 × 2 變異數分析 (factorial 2 × 2 ANOVA) 的使用方法。<br>"
+"<br><i>取自 Balzarini 等人 (2016) 研究所報告資料的部分子集。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Facebook Friends"
-msgstr ""
+msgstr "Facebook 好友"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3157,10 +3153,13 @@ msgid ""
 "for that profile.  <br><br> The example JASP file demonstrates the use of a "
 "one-way ANOVA.<br><br> <i>Data from Moore, McCabe, & Craig.</i>"
 msgstr ""
+"對 Facebook 個人檔案的偏好評分。5 個組別評估相同的個人檔案，唯一操弄的因素是"
+"該個人檔案的好友人數。<br><br>JASP 範例檔案示範單因子變異數分析 (one-way "
+"ANOVA) 的使用方法。<br><br><i>資料來源：Moore、McCabe 與 Craig。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Heart Rate"
-msgstr ""
+msgstr "心率"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3169,10 +3168,13 @@ msgid ""
 "the use of a 2 x 2 between subjects ANOVA.<br><br> <i>Data from Moore, "
 "McCabe, & Craig.</i>"
 msgstr ""
+"男性與女性跑者，以及平時缺乏運動的男性與女性參與者，在進行 6 分鐘運動後的心率"
+"。<br><br>JASP 範例檔案示範 2 × 2 受試者間變異數分析 (between-subjects "
+"ANOVA) 的使用方法。<br><br><i>資料來源：Moore、McCabe 與 Craig。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Looks or Personality"
-msgstr ""
+msgstr "外貌或個性"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3181,10 +3183,14 @@ msgid ""
 "none). <br><br> The example JASP file demonstrates the use of a mixed design "
 "ANOVA.<br><br> <i>Fictional data from Andy Field.</i>"
 msgstr ""
+"10 位男性與 10 位女性對 9 位快速約會對象的偏好評分。這些約會對象在外貌吸引力"
+"（高、普通、低）及魅力（高、某種程度、無）方面有所不同。<br><br> JASP 範例檔"
+"案示範混合設計變異數分析 (mixed design ANOVA) 的使用方法。<br><br> <i>Andy "
+"Field 的虛構資料。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Pain Thresholds"
-msgstr ""
+msgstr "疼痛閾值"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3192,10 +3198,12 @@ msgid ""
 "JASP file demonstrates the use of a one-way ANOVA.<br><br> <i>Data from "
 "McClave & Dietrich (1991).</i>"
 msgstr ""
+"不同髮色者的疼痛閾值。 <br><br>此 JASP 範例檔示範單因子變異數分析（one-way "
+"ANOVA）的用法。<br><br><i>資料來源：McClave & Dietrich（1991）。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Response to Eye Color"
-msgstr ""
+msgstr "對眼睛顏色的反應"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3205,10 +3213,13 @@ msgid ""
 "demonstrates the use of a one-way ANOVA.<br><br> <i>Data from Moore, McCabe, "
 "& Craig.</i>"
 msgstr ""
+"廣告後對品牌態度——由四個不同組別表達；各組所看的廣告相同，唯一操弄的層面是模"
+"特兒的眼睛顏色。<br><br> 此 JASP 範例檔示範單因子變異數分析（one-way ANOVA）"
+"的用法。<br><br> <i>資料來源：Moore, McCabe, & Craig。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Singers"
-msgstr ""
+msgstr "歌手"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3219,10 +3230,15 @@ msgid ""
 "example JASP file demonstrates the use of a Bayesian between subjects ANOVA."
 "<br><br> <i>Data set included in R.</i>"
 msgstr ""
+"1979 年紐約合唱團（New York Choral Society）歌手的身高（英吋）。資料依聲部別"
+"分組。各聲部的音域依下列順序由低至高（音高遞增）：Bass 2、Bass 1、Tenor 2、"
+"Tenor 1、Alto 2、Alto 1、Soprano 2、Soprano 1。<br><br>此 JASP 範例檔示範貝氏"
+"受試者間變異數分析（Bayesian between-subjects ANOVA）的用法。<br><br><i>資料"
+"集內含於 R。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Tooth Growth"
-msgstr ""
+msgstr "牙齒生長"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3233,10 +3249,15 @@ msgid ""
 "example JASP file demonstrates the use of a 2 x 2 ANOVA.<br><br> <i>Data set "
 "included in R.</i>"
 msgstr ""
+"反應變項為 60 隻天竺鼠的齒質母細胞（odontoblasts，負責牙齒生長的細胞）長度。"
+"每隻動物接受三種維生素 C 劑量水準之一（0.5、1 及 2 mg/日），並以兩種給藥方式"
+"之一投予：柳橙汁或抗壞血酸（維生素 C 的一種形式，編碼為 VC）。 <br><br>此 "
+"JASP 範例檔示範 2 x 2 變異數分析（2 x 2 ANOVA）的用法。 <br><br><i>資料集內含"
+"於 R。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Viagra"
-msgstr ""
+msgstr "威而鋼（Viagra）"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3244,10 +3265,12 @@ msgid ""
 "different doses of Viagra. <br><br> The example JASP file demonstrates the "
 "use of an ANCOVA.<br><br> <i>Fictional data from Andy Field.</i>"
 msgstr ""
+"男性（及其伴侶）在服用不同劑量威而鋼後的性慾。<br><br>此 JASP 範例檔示範共變"
+"數分析（ANCOVA）的用法。<br><br><i>虛構資料，來自 Andy Field。</i>"
 
 msgctxt "DataLibrary|"
 msgid "Stroop"
-msgstr ""
+msgstr "史楚普（Stroop）"
 
 msgctxt "DataLibrary|"
 msgid ""
@@ -3255,3 +3278,6 @@ msgid ""
 "JASP file demonstrates the use of a repeated measures ANOVA.<br><br> <i>Data "
 "courtesy of Ronen Hershman.</i>"
 msgstr ""
+"19 位參與者在史楚普作業（Stroop task）上的反應時間。<br><br>此 JASP 範例檔示"
+"範重複測量變異數分析（repeated measures ANOVA）的用法。<br><br><i>資料由 "
+"Ronen Hershman 提供。</i>"

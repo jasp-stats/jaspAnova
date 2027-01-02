@@ -138,23 +138,23 @@ ManovaInternal <- function(jaspResults, dataset, options) {
                            options$testHotellingLawley,
                            options$testRoy)]
 
-  nameStatistic <- c(Pillai = "Trace<sub>Pillai</sub>", Wilks = "Wilks' \u039B",
-                     `Hotelling-Lawley` = "Trace<sub>H-L</sub>", Roy = "Largest Root")
+  nameStatistic <- c(Pillai = gettext("Trace<sub>Pillai</sub>"), Wilks = gettext("Wilks' \u039B"),
+                     `Hotelling-Lawley` = gettext("Trace<sub>H-L</sub>"), Roy = gettext("Largest Root"))
 
   for (thisTest in whichTests) {
 
     # Create table
-    manovaTable <- createJaspTable(title = paste0("MANOVA: ", thisTest, " Test"))
+    manovaTable <- createJaspTable(title = gettextf("MANOVA: %s Test", thisTest))
 
     manovaTable$showSpecifiedColumnsOnly <- TRUE
 
     # Add columns to table
-    manovaTable$addColumnInfo(name = "cases",   title = "Cases",                  type = "string")
+    manovaTable$addColumnInfo(name = "cases",   title = gettext("Cases"),                  type = "string")
     manovaTable$addColumnInfo(name = "df",      title = "df",                     type = "integer")
-    manovaTable$addColumnInfo(name = "appF",    title = "Approx. F",              type = "number")
+    manovaTable$addColumnInfo(name = "appF",    title = gettext("Approx. F"),              type = "number")
     manovaTable$addColumnInfo(name = "testStat",title = nameStatistic[thisTest],  type = "number")
-    manovaTable$addColumnInfo(name = "dfNum",   title = "Num df",                 type = "integer")
-    manovaTable$addColumnInfo(name = "dfDen",   title = "Den df",                 type = "number")
+    manovaTable$addColumnInfo(name = "dfNum",   title = gettext("Num df"),                 type = "integer")
+    manovaTable$addColumnInfo(name = "dfDen",   title = gettext("Den df"),                 type = "number")
     manovaTable$addColumnInfo(name = "p",       title = "p",                      type = "pvalue")
 
     if (options$vovkSellke) {
@@ -171,6 +171,11 @@ ManovaInternal <- function(jaspResults, dataset, options) {
       row <- manovaResults[["manova"]][[thisTest]][[case]]
       if (case == "Residuals")
         row[["vovkSellke"]] <- ""
+      row[["cases"]] <- switch(case,
+        "Residuals" = gettext("Residuals"),
+        "(Intercept)" = gettext("Intercept"),
+        case
+      )
       manovaTable$addRows(row, rowNames = paste0(thisTest, " - ", case))
     }
 
@@ -201,17 +206,17 @@ ManovaInternal <- function(jaspResults, dataset, options) {
     # Create table
     varName <- .unv(gsub(thisVar, pattern = " Response ",replacement =  ""))
 
-    anovaTable <- createJaspTable(title = paste0("ANOVA: ", varName))
+    anovaTable <- createJaspTable(title = gettextf("ANOVA: %s", varName))
     anovaTable$dependOn(c("dependent", "fixedFactors", "includeIntercept",
                           "vovkSellke", "modelTerms"))
 
     anovaTable$showSpecifiedColumnsOnly <- TRUE
 
     # Add columns to table
-    anovaTable$addColumnInfo(name = "cases",    title = "Cases",          type = "string")
-    anovaTable$addColumnInfo(name = "Sum Sq",   title = "Sum of Squares", type = "number")
+    anovaTable$addColumnInfo(name = "cases",    title = gettext("Cases"),          type = "string")
+    anovaTable$addColumnInfo(name = "Sum Sq",   title = gettext("Sum of Squares"), type = "number")
     anovaTable$addColumnInfo(name = "Df",       title = "df",             type = "integer")
-    anovaTable$addColumnInfo(name = "Mean Sq",  title = "Mean Square",    type = "number")
+    anovaTable$addColumnInfo(name = "Mean Sq",  title = gettext("Mean Square"),    type = "number")
     anovaTable$addColumnInfo(name = "F value",  title = "F",              type = "number")
     anovaTable$addColumnInfo(name = "Pr(>F)",   title = "p",              type = "pvalue")
 
@@ -229,6 +234,12 @@ ManovaInternal <- function(jaspResults, dataset, options) {
       # summary() pads the row names to the longest term name and seemingly escapes unicode on windows
       row["cases"] <- trimws(stringi::stri_unescape_unicode(gsub("<U\\+(....)>", "\\\\u\\1", case)))
       row["vovkSellke"] <- if(trimws(case) == "Residuals") "" else VovkSellkeMPR(row[["Pr(>F)"]])
+      displayCase <- row[["cases"]]
+      row[["cases"]] <- switch(displayCase,
+        "Residuals" = gettext("Residuals"),
+        "(Intercept)" = gettext("Intercept"),
+        displayCase
+      )
       anovaTable$addRows(row, rowNames = paste0(thisVar, " - ", case))
     }
 

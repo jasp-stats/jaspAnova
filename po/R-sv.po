@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.6\n"
 "POT-Creation-Date: 2026-12-12 02:43\n"
-"PO-Revision-Date: 2026-12-31 08:41+0000\n"
+"PO-Revision-Date: 2027-01-02 06:18+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -98,7 +98,7 @@ msgid "%s%% CI for η²"
 msgstr "%s %% konfidensintervall för η²"
 
 msgid "Lower"
-msgstr "Nedre"
+msgstr "Undre"
 
 msgid "Upper"
 msgstr "Övre"
@@ -272,7 +272,7 @@ msgid "Factor"
 msgstr "Faktor"
 
 msgid "Statistic"
-msgstr "Statistika"
+msgstr "Teststatistika"
 
 msgid "Rank %s"
 msgstr "Rangbaserat %s"
@@ -552,13 +552,13 @@ msgid "Effects"
 msgstr "Effekter"
 
 msgid "P(incl)"
-msgstr "P(incl)"
+msgstr "P(inkl)"
 
 msgid "P(excl)"
 msgstr "P(excl)"
 
 msgid "P(incl|data)"
-msgstr "P(incl|data)"
+msgstr "P(inkl|data)"
 
 msgid "P(excl|data)"
 msgstr "P(excl|data)"
@@ -796,7 +796,7 @@ msgid "Single Model Posterior Distributions"
 msgstr "Posteriorfördelningar för en enskild modell"
 
 msgid "Q-Q Plot"
-msgstr "Q–Q-diagram"
+msgstr "Q-Q-diagram"
 
 msgid "Posterior R%s"
 msgstr "Posteriorfördelning för R%s"
@@ -1068,7 +1068,7 @@ msgid "Coefficients"
 msgstr "Koefficienter"
 
 msgid "%s%% CI"
-msgstr "%s %% intervall"
+msgstr "%s %% KI"
 
 msgid "Estimates based on %s successful bootstrap replicates."
 msgstr "Skattningarna bygger på %s lyckade bootstrap-replikat."

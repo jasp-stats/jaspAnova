@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.6\n"
 "POT-Creation-Date: 2026-12-12 02:43\n"
-"PO-Revision-Date: 2027-01-02 10:50+0000\n"
+"PO-Revision-Date: 2027-01-02 11:23+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
@@ -98,7 +98,7 @@ msgid "%s%% CI for η²"
 msgstr "%s %% konfidensintervall för η²"
 
 msgid "Lower"
-msgstr "Undre"
+msgstr "Nedre"
 
 msgid "Upper"
 msgstr "Övre"
@@ -552,13 +552,13 @@ msgid "Effects"
 msgstr "Effekter"
 
 msgid "P(incl)"
-msgstr "P(inkl)"
+msgstr "P(inklusion)"
 
 msgid "P(excl)"
 msgstr "P(exkl)"
 
 msgid "P(incl|data)"
-msgstr "P(inkl|data)"
+msgstr "P(inklusion|data)"
 
 msgid "P(excl|data)"
 msgstr "P(exkl|data)"
@@ -624,7 +624,7 @@ msgid "Model Averaged Posterior Summary"
 msgstr "Modellvägd posteriorstatistik"
 
 msgid "%s%% Credible Interval"
-msgstr "%s %% trovärdighetsintervall"
+msgstr "%s %% kredibilitetsintervall"
 
 msgid "Variable"
 msgstr "Variabel"
@@ -732,7 +732,7 @@ msgid "N"
 msgstr "N"
 
 msgid "SE"
-msgstr "SE"
+msgstr "Medelfel"
 
 msgid "Coefficient of variation"
 msgstr "Variationskoefficient"

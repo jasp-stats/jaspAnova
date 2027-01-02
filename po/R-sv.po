@@ -2,451 +2,504 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAnova 0.96.6\n"
 "POT-Creation-Date: 2026-12-12 02:43\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-31 08:41+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
+"sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "The WLS weights contain negative and/or zero values.<br><br>(only positive "
 "WLS weights allowed)."
 msgstr ""
+"WLS-vikterna innehåller negativa värden eller nollor.<br><br>(Bara positiva "
+"WLS-vikter tillåts.)"
 
 msgid ""
 "Singular fit encountered; one or more predictor variables are a linear "
 "combination of other predictor variables"
 msgstr ""
+"En singulär modellanpassning uppstod. En eller flera prediktorvariabler är "
+"linjärkombinationer av andra prediktorvariabler"
 
 msgid ""
 "Residual sum of squares is 0; this might be due to extremely low variance of "
 "your dependent variable"
 msgstr ""
+"Residualernas kvadratsumma är 0. Det kan bero på att den beroende variabeln "
+"har extremt låg varians"
 
 msgid "An error occurred while computing the ANOVA: %s"
-msgstr ""
+msgstr "Ett fel uppstod vid beräkning av ANOVA: %s"
 
 msgid ""
 "Your design contains empty cells. Please try a different type of sum of "
 "squares or remove an interaction effect from the model."
 msgstr ""
+"Designen innehåller tomma celler. Prova en annan typ av kvadratsumma eller "
+"ta bort en interaktionseffekt ur modellen."
 
 msgid ""
 "The Welch correction could not be computed because '%1$s' has zero variance "
 "after grouping on the following level(s) of '%2$s': %3$s"
 msgstr ""
+"Welchs korrektion kunde inte beräknas eftersom ”%1$s” har variansen noll "
+"efter gruppering på följande nivåer av ”%2$s”: %3$s"
 
 msgid ""
 "Due to empty cells in the design, only %1$s of %2$s effects are estimable."
 msgstr ""
+"På grund av tomma celler i designen kan bara %1$s av %2$s effekter skattas."
 
 msgid ""
 "Some higher-order interaction effects cannot be assessed and are therefore "
 "omitted."
 msgstr ""
+"Vissa interaktionseffekter av högre ordning kan inte bedömas och utelämnas "
+"därför."
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "ANCOVA"
-msgstr ""
+msgstr "ANCOVA"
 
 msgid "Homogeneity Correction"
-msgstr ""
+msgstr "Homogenitetskorrektion"
 
 msgid "Cases"
-msgstr ""
+msgstr "Termer"
 
 msgid "Sum of Squares"
-msgstr ""
+msgstr "Kvadratsumma"
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "Mean Square"
-msgstr ""
+msgstr "Medelkvadrat"
 
 msgid "F"
-msgstr ""
+msgstr "F"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid "%s%% CI for η²"
-msgstr ""
+msgstr "%s %% konfidensintervall för η²"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "%s%% CI for η²ₚ"
-msgstr ""
+msgstr "%s %% konfidensintervall för η²ₚ"
 
 msgid "%s%% CI for ω²"
-msgstr ""
+msgstr "%s %% konfidensintervall för ω²"
 
 msgid "%s%% CI for ω²ₚ"
-msgstr ""
+msgstr "%s %% konfidensintervall för ω²ₚ"
 
 msgid ""
 "The Brown-Forsythe and Welch corrections are only available for one-way ANOVA"
 msgstr ""
+"Brown–Forsythes och Welchs korrektioner är bara tillgängliga för envägs-ANOVA"
 
 msgid "Contrast Tables"
-msgstr ""
+msgstr "Kontrasttabeller"
 
 msgid "%1$s Contrast - %2$s"
-msgstr ""
+msgstr "%1$s-kontrast – %2$s"
 
 msgid ""
 "Insufficient data to estimate full model/contrasts. Likely empty cells in "
 "between-subjects design (i.e., bad data structure)"
 msgstr ""
+"Otillräckliga data för att skatta den fullständiga modellen eller "
+"kontrasterna. Troligen finns tomma celler i mellanindividdesignen "
+"(bristfällig datastruktur)"
 
 msgid "Please specify an additional contrast."
-msgstr ""
+msgstr "Ange ytterligare en kontrast."
 
 msgid "Wrong number of custom contrast matrix rows."
-msgstr ""
+msgstr "Fel antal rader i den egna kontrastmatrisen."
 
 msgid "Please specify non-zero contrast weights."
-msgstr ""
+msgstr "Ange kontrastvikter som inte är noll."
 
 msgid "Post Hoc Tests"
-msgstr ""
+msgstr "Post hoc-test"
 
 msgid "Standard (HSD)"
-msgstr ""
+msgstr "Standard (HSD)"
 
 msgid "Standard"
-msgstr ""
+msgstr "Standard"
 
 msgid "Results are averaged over the levels of: %s"
-msgstr ""
+msgstr "Resultaten är medelvärden över nivåerna av: %s"
 
 msgid "Some parameters were not estimable due to missingness."
-msgstr ""
+msgstr "Vissa parametrar kunde inte skattas på grund av saknade värden."
 
 msgid "Mean Difference and Cohen's d estimates"
-msgstr ""
+msgstr "Skattningar av medelvärdesskillnad och Cohens d"
 
 msgid "Mean Difference estimates"
-msgstr ""
+msgstr "Skattningar av medelvärdesskillnad"
 
 msgid ""
 "Bootstrapping based on %1$s replicates. %2$s are based on the median of the "
 "bootstrap distribution."
 msgstr ""
+"Bootstrap med %1$s replikat. %2$s bygger på bootstrap-fördelningens median."
 
 msgid "Bias corrected accelerated."
-msgstr ""
+msgstr "Korrigerat för systematiskt fel och accelererat (BCa)."
 
 msgid "Bootstrapping Post Hoc Test"
-msgstr ""
+msgstr "Post hoc-test med bootstrap"
 
 msgid ""
 "Some confidence intervals could not be computed.\n"
 "Possibly too few bootstrap replicates."
 msgstr ""
+"Vissa konfidensintervall kunde inte beräknas.\n"
+"Antalet bootstrap-replikat kan vara för litet."
 
 msgid "Games-Howell"
-msgstr ""
+msgstr "Games–Howell"
 
 msgid "Games-Howell Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Games–Howells post hoc-jämförelser – %s"
 
 msgid "Comparison"
-msgstr ""
+msgstr "Jämförelse"
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "Medelvärdesskillnad"
 
 msgid "%.0f%% CI for Mean Difference"
-msgstr ""
+msgstr "%.0f %% konfidensintervall för medelvärdesskillnaden"
 
 msgid "p<sub>tukey</sub>"
-msgstr ""
+msgstr "p<sub>tukey</sub>"
 
 msgid "Results based on uncorrected means."
-msgstr ""
+msgstr "Resultaten bygger på ojusterade medelvärden."
 
 msgid "Dunnett"
-msgstr ""
+msgstr "Dunnett"
 
 msgid "Dunnett Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Dunnetts post hoc-jämförelser – %s"
 
 msgid "%s%% CI for Mean Difference"
-msgstr ""
+msgstr "%s %% KI för medelvärdesskillnaden"
 
 msgid "p<sub>Dunnett</sub>"
-msgstr ""
+msgstr "p<sub>Dunnett</sub>"
 
 msgid ""
 "Confidence interval is too narrow, please select a different confidence "
 "level."
-msgstr ""
+msgstr "Konfidensintervallet är för smalt. Välj en annan konfidensnivå."
 
 msgid "Assumption Checks"
-msgstr ""
+msgstr "Kontroll av antaganden"
 
 msgid "Test for Equality of Variances (Levene's)"
-msgstr ""
+msgstr "Test av lika varianser (Levenes test)"
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid ""
 "F-value equal to zero indicating perfect fit.<br><br>(Levene's tests on an "
 "essentially perfect fit are unreliable)"
 msgstr ""
+"F-värdet är noll, vilket tyder på perfekt modellanpassning.<br><br>(Levenes "
+"test är inte tillförlitligt vid en i princip perfekt anpassning.)"
 
 msgid "Marginal Means"
-msgstr ""
+msgstr "Marginalmedelvärden"
 
 msgid "Bootstrapping Marginal Means"
-msgstr ""
+msgstr "Marginalmedelvärden med bootstrap"
 
 msgid ""
 "Some confidence intervals could not be computed. Possibly too few bootstrap "
 "replicates."
 msgstr ""
+"Vissa konfidensintervall kunde inte beräknas. Antalet bootstrap-replikat kan "
+"vara för litet."
 
 msgid "Bootstrapping based on %s replicates."
-msgstr ""
+msgstr "Bootstrap med %s replikat."
 
 msgid "Simple Main Effects"
-msgstr ""
+msgstr "Enkla huvudeffekter"
 
 msgid "Simple Main Effects - %s"
-msgstr ""
+msgstr "Enkla huvudeffekter – %s"
 
 msgid "Level of %s"
-msgstr ""
+msgstr "Nivå av %s"
 
 msgid "Not enough observations in cells %s."
-msgstr ""
+msgstr "För få observationer i cellerna %s."
 
 msgid "Kruskal-Wallis Test"
-msgstr ""
+msgstr "Kruskal–Wallis test"
 
 msgid "Factor"
-msgstr ""
+msgstr "Faktor"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Statistika"
 
 msgid "Rank %s"
-msgstr ""
+msgstr "Rangbaserat %s"
 
 msgid "%1$i%% CI for Rank %2$s"
-msgstr ""
+msgstr "%1$i %% konfidensintervall för rangbaserat %2$s"
 
 msgid ""
 "Tests are conducted separately for each factor, without accounting for the "
 "other factors or covariates."
 msgstr ""
+"Testen utförs separat för varje faktor utan hänsyn till övriga faktorer "
+"eller kovariater."
 
 msgid "Dunn"
-msgstr ""
+msgstr "Dunn"
 
 msgid "Dunn's Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Dunns post hoc-jämförelser – %s"
 
 msgid "W<sub>i</sub>"
-msgstr ""
+msgstr "W<sub>i</sub>"
 
 msgid "W<sub>j</sub>"
-msgstr ""
+msgstr "W<sub>j</sub>"
 
 msgid "r<sub>rb</sub>"
-msgstr ""
+msgstr "r<sub>rb</sub>"
 
 msgid "p<sub>Bonf</sub>"
-msgstr ""
+msgstr "p<sub>Bonf</sub>"
 
 msgid "p<sub>Holm</sub>"
-msgstr ""
+msgstr "p<sub>Holm</sub>"
 
 msgid "Rank-biserial correlation based on individual Mann-Whitney tests."
-msgstr ""
+msgstr "Rangbiserial korrelation baserad på separata Mann–Whitney-test."
 
 msgid ""
 "Error while loading data. Please verify your repeated measures observations."
 msgstr ""
+"Fel vid inläsning av data. Kontrollera observationerna för de upprepade "
+"mätningarna."
 
 msgid ""
 "Data set too big for univariate follow-up test. Try unselecting \"Pool error "
 "term for follow-up tests\" in the Model tab."
 msgstr ""
+"Datamängden är för stor för univariata uppföljande test. Prova att avmarkera "
+"”Använd gemensam felterm för uppföljande test” på fliken Modell."
 
 msgid ""
 "Some parameters are not estimable, most likely due to empty cells of the "
 "design."
 msgstr ""
+"Vissa parametrar kan inte skattas, troligen på grund av tomma celler i "
+"designen."
 
 msgid "Greenhouse-Geisser"
-msgstr ""
+msgstr "Greenhouse–Geisser"
 
 msgid "Huynh-Feldt"
-msgstr ""
+msgstr "Huynh–Feldt"
 
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 msgid "Between Subjects Effects"
-msgstr ""
+msgstr "Mellanindivideffekter"
 
 msgid "%s<sub>G</sub>"
-msgstr ""
+msgstr "%s<sub>G</sub>"
 
 msgid "Within Subjects Effects"
-msgstr ""
+msgstr "Inomindivideffekter"
 
 msgid "Sphericity Correction"
-msgstr ""
+msgstr "Sfäricitetskorrektion"
 
 msgid "Sphericity corrections not available for factors with 2 levels."
-msgstr ""
+msgstr "Sfäricitetskorrektioner är inte tillgängliga för faktorer med 2 nivåer."
 
 msgid ""
 "Mauchly's test of sphericity indicates that the assumption of sphericity is "
 "violated (p < .05)."
 msgstr ""
+"Mauchlys sfäricitetstest visar att sfäricitetsantagandet inte är uppfyllt (p "
+"< 0,05)."
 
 msgid ""
 "Cannot perform homogeneity tests because there are no between subjects "
 "factors specified."
 msgstr ""
+"Homogenitetstest kan inte utföras eftersom inga mellanindividfaktorer har "
+"angetts."
 
 msgid "Test of Sphericity"
-msgstr ""
+msgstr "Sfäricitetstest"
 
 msgid "Mauchly's W"
-msgstr ""
+msgstr "Mauchlys W"
 
 msgid "Approx. %s"
-msgstr ""
+msgstr "Approx. %s"
 
 msgid "p-value"
-msgstr ""
+msgstr "p-värde"
 
 msgid "Greenhouse-Geisser %s"
-msgstr ""
+msgstr "Greenhouse–Geisser %s"
 
 msgid "Huynh-Feldt %s"
-msgstr ""
+msgstr "Huynh–Feldt %s"
 
 msgid "Lower Bound %s"
-msgstr ""
+msgstr "Nedre gräns %s"
 
 msgid ""
 "Cannot perform sphericity tests because there are only two levels of the RM "
 "factor, or because the SSP matrix is singular."
 msgstr ""
+"Sfäricitetstest kan inte utföras eftersom faktorn för upprepade mätningar "
+"bara har två nivåer eller eftersom SSP-matrisen är singulär."
 
 msgid ""
 "%s corrected p-values are not appropriate for repeated measures post-hoc "
 "tests (Maxwell, 1980; Field, 2012)."
 msgstr ""
+"p-värden korrigerade med %s är inte lämpliga för post hoc-test vid upprepade "
+"mätningar (Maxwell, 1980; Field, 2012)."
 
 msgid "Bootstrapping based on %s successful replicates."
-msgstr ""
+msgstr "Bootstrap med %s lyckade replikat."
 
 msgid "Nonparametrics"
-msgstr ""
+msgstr "Icke-parametriska test"
 
 msgid "Friedman Test"
-msgstr ""
+msgstr "Friedmans test"
 
 msgid "Χ²<sub>F</sub>"
-msgstr ""
+msgstr "Χ²<sub>F</sub>"
 
 msgid "Kendall's W"
-msgstr ""
+msgstr "Kendalls W"
 
 msgid "Please specify appropriate terms for the Friedman test."
-msgstr ""
+msgstr "Ange lämpliga termer för Friedmans test."
 
 msgid ""
 "Not an unreplicated complete block design. The Friedman test is only "
 "available as an alternative to one-way RM ANOVA."
 msgstr ""
+"Designen är inte en fullständig blockdesign utan replikat. Friedmans test är "
+"bara tillgängligt som alternativ till envägs-ANOVA med upprepade mätningar."
 
 msgid ""
 "Tests are conducted over all subjects, without accounting for between "
 "subjects factors or covariates."
 msgstr ""
+"Testen utförs över alla deltagare utan hänsyn till mellanindividfaktorer "
+"eller kovariater."
 
 msgid "Conover Test"
-msgstr ""
+msgstr "Conovers test"
 
 msgid "Conover's Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Conovers post hoc-jämförelser – %s"
 
 msgid "T-Stat"
-msgstr ""
+msgstr "t-statistika"
 
 msgid "Grouped by %s."
-msgstr ""
+msgstr "Grupperat efter %s."
 
 msgid "Rank-biserial correlation based on individual signed-rank tests."
-msgstr ""
+msgstr "Rangbiserial korrelation baserad på separata teckenrangtest."
 
 msgid "Moderator factors must also appear in the model terms!"
-msgstr ""
+msgstr "Moderatorfaktorerna måste även ingå bland modelltermerna!"
 
 msgid "Infinity found in repeated measures cells."
-msgstr ""
+msgstr "Oändliga värden hittades i celler för upprepade mätningar."
 
 msgid "Number of observations is < %s in repeated measures cells"
-msgstr ""
+msgstr "Antalet observationer är < %s i cellerna för upprepade mätningar"
 
 msgid "The variance in the repeated measures cells is 0."
-msgstr ""
+msgstr "Variansen i cellerna för upprepade mätningar är 0."
 
 msgid "Duplicate variables encountered in repeated measures cells, %s"
-msgstr ""
+msgstr "Dubbletter av variabler hittades i cellerna för upprepade mätningar: %s"
 
 msgid "Duplicate variables encountered in %s"
-msgstr ""
+msgstr "Dubbletter av variabler påträffades i %s"
 
 msgid "Duplicate participant column added to model terms, %s"
-msgstr ""
+msgstr "En deltagarkolumn har lagts till flera gånger bland modelltermerna: %s"
 
 msgid ""
 "The interaction effect of %1$s has no observations for the combination(s): "
 "%2$s. Please adjust the model and remove any interactions with missing cells"
 msgstr ""
+"Interaktionseffekten av %1$s saknar observationer för kombinationerna %2$s. "
+"Justera modellen och ta bort interaktioner med saknade celler"
 
 msgid ""
 "The interaction effect of %1$s has no observations for the combination(s): "
 "%2$s. Only the first 10 missing combinations are shown. Please adjust the "
 "model and remove any interactions with missing cells"
 msgstr ""
+"Interaktionseffekten av %1$s saknar observationer för kombinationerna %2$s. "
+"Bara de första 10 saknade kombinationerna visas. Justera modellen och ta "
+"bort interaktioner med saknade celler"
 
 msgid "Bayes factor is undefined -- all effects are specified as nuisance."
 msgstr ""
+"Bayesfaktorn är odefinierad – alla effekter har angetts som störparametrar."
 
 msgid "Null model"
-msgstr ""
+msgstr "Nollmodell"
 
 msgid "Null model (incl. %s)"
-msgstr ""
+msgstr "Nollmodell (inkl. %s)"
 
 msgid "Computing Bayes factors"
-msgstr ""
+msgstr "Beräknar bayesfaktorer"
 
 msgid ""
 "The Laplace approximation is faster but also less accurate than the "
@@ -454,141 +507,157 @@ msgid ""
 "estimate. However, we recommend using the automatic integration method to "
 "obtain the final results."
 msgstr ""
+"Laplaceapproximationen är snabbare men mindre noggrann än den automatiska "
+"metoden. Den är användbar för att utforska data och få en grov skattning. "
+"För slutresultaten rekommenderas däremot den automatiska integrationsmetoden."
 
 msgid "The Laplace approximation does not always provide an error estimate."
-msgstr ""
+msgstr "Laplaceapproximationen ger inte alltid en felskattning."
 
 msgid ""
 "Bayes factor could not be computed for model: %1$s.\n"
 "The error message was: %2$s."
 msgstr ""
+"Bayesfaktorn kunde inte beräknas för modellen %1$s.\n"
+"Felmeddelandet var: %2$s."
 
 msgid ""
 "All models include %s, and random slopes for all repeated measures factors."
 msgstr ""
+"Alla modeller innehåller %s samt slumpmässiga lutningar för alla faktorer "
+"med upprepade mätningar."
 
 msgid "Random slopes for repeated measures factors are excluded."
-msgstr ""
+msgstr "Slumpmässiga lutningar för faktorer med upprepade mätningar utesluts."
 
 msgid "All models include %s."
-msgstr ""
+msgstr "Alla modeller innehåller %s."
 
 msgid "Analysis of Effects - %s"
-msgstr ""
+msgstr "Analys av effekter – %s"
 
 msgid "Analysis of Effects"
-msgstr ""
+msgstr "Analys av effekter"
 
 msgid "Log(BF<sub>incl</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>incl</sub>)"
 
 msgid "BF<sub>excl</sub>"
-msgstr ""
+msgstr "BF<sub>excl</sub>"
 
 msgid "BF<sub>incl</sub>"
-msgstr ""
+msgstr "BF<sub>incl</sub>"
 
 msgid "Effects"
-msgstr ""
+msgstr "Effekter"
 
 msgid "P(incl)"
-msgstr ""
+msgstr "P(incl)"
 
 msgid "P(excl)"
-msgstr ""
+msgstr "P(excl)"
 
 msgid "P(incl|data)"
-msgstr ""
+msgstr "P(incl|data)"
 
 msgid "P(excl|data)"
-msgstr ""
+msgstr "P(excl|data)"
 
 msgid ""
 "Compares models that contain the effect to equivalent models stripped of the "
 "effect. Higher-order interactions are excluded. Analysis suggested by "
 "Sebastiaan Math%st."
 msgstr ""
+"Jämför modeller som innehåller effekten med motsvarande modeller utan den. "
+"Interaktioner av högre ordning utesluts. Analysen föreslogs av Sebastiaan "
+"Math%st."
 
 msgid ""
 "Some Bayes factors could not be calculated. Inclusion probabilities and "
 "Bayes factors are calculated while excluding these models. The results may "
 "be uninterpretable!"
 msgstr ""
+"Vissa bayesfaktorer kunde inte beräknas. Inklusionssannolikheter och "
+"bayesfaktorer beräknas utan dessa modeller. Resultaten kan vara omöjliga att "
+"tolka!"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "BF<sub>M</sub>"
-msgstr ""
+msgstr "BF<sub>M</sub>"
 
 msgid "BF<sub>10</sub>"
-msgstr ""
+msgstr "BF<sub>10</sub>"
 
 msgid "BF<sub>01</sub>"
-msgstr ""
+msgstr "BF<sub>01</sub>"
 
 msgid "Log(BF<sub>M</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>M</sub>)"
 
 msgid "Log(BF<sub>10</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>10</sub>)"
 
 msgid "Models"
-msgstr ""
+msgstr "Modeller"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|data)"
 
 msgid "error %%"
-msgstr ""
+msgstr "fel %%"
 
 msgid ""
 "<b><em>Warning.</em></b> Some Bayes factors could not be calculated. Multi "
 "model inference is carried out while excluding these models. The results may "
 "be uninterpretable!"
 msgstr ""
+"<b><em>Varning.</em></b> Vissa bayesfaktorer kunde inte beräknas. Inferensen "
+"över flera modeller görs utan dessa modeller. Resultaten kan vara omöjliga "
+"att tolka!"
 
 msgid "Model Averaged Posterior Summary"
-msgstr ""
+msgstr "Modellvägd posteriorstatistik"
 
 msgid "%s%% Credible Interval"
-msgstr ""
+msgstr "%s %% trovärdighetsintervall"
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "SD"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "Intercept"
-msgstr ""
+msgstr "Intercept"
 
 msgid "Model Averaged R%s"
-msgstr ""
+msgstr "Modellvägt R%s"
 
 msgid "<b><em>Warning: sampling issues encountered!</em></b>"
-msgstr ""
+msgstr "<b><em>Varning: Problem vid slumpdragningen!</em></b>"
 
 msgid "Affected model"
-msgstr ""
+msgstr "Berörd modell"
 
 msgid "%% useful samples"
-msgstr ""
+msgstr "%% användbara dragningar"
 
 msgid "Useful samples"
-msgstr ""
+msgstr "Användbara dragningar"
 
 msgid "Total samples drawn"
-msgstr ""
+msgstr "Totalt antal dragningar"
 
 msgid ""
 "For some affected models, more than 75%% of the posterior samples failed, or "
@@ -596,26 +665,33 @@ msgid ""
 "output may be biased and uninterpretable. Check the model specification and "
 "data for any odd patterns."
 msgstr ""
+"För vissa berörda modeller misslyckades mer än 75 %% av "
+"posteriordragningarna eller återstod färre än 1 000 dragningar för de "
+"efterföljande resultaten. Alla modellvägda resultat kan vara systematiskt "
+"snedvridna och omöjliga att tolka. Kontrollera modellspecifikationen och "
+"leta efter avvikande mönster i data."
 
 msgid "<b><em>Warning.</em></b>"
-msgstr ""
+msgstr "<b><em>Varning.</em></b>"
 
 msgid "Model Averaged Posterior Distributions"
-msgstr ""
+msgstr "Modellvägda posteriorfördelningar"
 
 msgid "Posterior distribution"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid ""
 "Could not plot posterior distribution. Check if an error occurred for models "
 "including this parameter."
 msgstr ""
+"Posteriorfördelningen kunde inte ritas. Kontrollera om ett fel har uppstått "
+"för modeller som innehåller denna parameter."
 
 msgid "Model Averaged Q-Q Plot"
-msgstr ""
+msgstr "Modellvägt Q–Q-diagram"
 
 msgid "Model Averaged Posterior R%s"
-msgstr ""
+msgstr "Modellvägd posteriorfördelning för R%s"
 
 msgid ""
 "The posterior odds have been corrected for multiple testing by fixing to 0.5 "
@@ -624,412 +700,468 @@ msgid ""
 "default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the "
 "Bayes factor denotes that it is uncorrected."
 msgstr ""
+"Posteriora odds har korrigerats för multipla test genom att "
+"priorsannolikheten för att nollhypotesen gäller i samtliga jämförelser sätts "
+"till 0,5 (Westfall, Johnson och Utts, 1997). De enskilda jämförelserna "
+"bygger på standardversionen av t-testet med en Cauchyprior (0, r = 1/sqrt(2))"
+". ”U” i bayesfaktorn anger att den är okorrigerad."
 
 msgid "Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Post hoc-jämförelser – %s"
 
 msgid "Prior Odds"
-msgstr ""
+msgstr "Priora odds"
 
 msgid "Posterior Odds"
-msgstr ""
+msgstr "Posteriora odds"
 
 msgid ""
 "The repeated measures cell %s has labels that are not numbers. Set its type "
 "to Scale in the data, so that its values are used."
 msgstr ""
+"Cellen för upprepade mätningar %s har etiketter som inte är tal. Ange "
+"mätnivån Skala i data så att dess värden används."
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "Descriptives - %s"
-msgstr ""
+msgstr "Beskrivande statistik – %s"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "SE"
-msgstr ""
+msgstr "Medelfel"
 
 msgid "Coefficient of variation"
-msgstr ""
+msgstr "Variationskoefficient"
 
 msgid ""
 "Some combinations of factors are not observed and hence omitted (%1$g out of "
 "%2$g combinations are unobserved)."
 msgstr ""
+"Vissa faktorkombinationer saknar observationer och utelämnas därför (%1$g av "
+"%2$g kombinationer saknar observationer)."
 
 msgid "Descriptives plots"
-msgstr ""
+msgstr "Diagram för beskrivande statistik"
 
 msgid "Descriptives Plot"
-msgstr ""
+msgstr "Diagram med beskrivande statistik"
 
 msgid "Bar plots"
-msgstr ""
+msgstr "Stapeldiagram"
 
 msgid "Bar Plot"
-msgstr ""
+msgstr "Stapeldiagram"
 
 msgid "Raincloud plots"
-msgstr ""
+msgstr "Regnmolnsdiagram"
 
 msgid "Dependent"
-msgstr ""
+msgstr "Beroende"
 
 msgid "Sampling posteriors"
-msgstr ""
+msgstr "Drar värden ur posteriorfördelningar"
 
 msgid ""
 "All predictions had zero variance. Check the predictors/DV for anomalies or "
 "increase the number of posterior samples."
 msgstr ""
+"Alla prediktioner hade variansen noll. Kontrollera att prediktorerna och den "
+"beroende variabeln inte innehåller avvikande värden eller öka antalet "
+"posteriordragningar."
 
 msgid "Showing the best %1$d out of %2$d models."
-msgstr ""
+msgstr "Visar de %1$d bästa av %2$d modeller."
 
 msgid "The following error occured in BayesFactor::enumerateGeneralModels: %s"
-msgstr ""
+msgstr "Följande fel uppstod i BayesFactor::enumerateGeneralModels: %s"
 
 msgid "Single Model Inference"
-msgstr ""
+msgstr "Inferens för en enskild modell"
 
 msgid ""
 "Error in single model inference:\n"
 "%s"
 msgstr ""
+"Fel vid inferens för en enskild modell:\n"
+"%s"
 
 msgid "Single Model Posterior Summary"
-msgstr ""
+msgstr "Posteriorstatistik för en enskild modell"
 
 msgid "Single Model Posterior Distributions"
-msgstr ""
+msgstr "Posteriorfördelningar för en enskild modell"
 
 msgid "Q-Q Plot"
-msgstr ""
+msgstr "Q–Q-diagram"
 
 msgid "Posterior R%s"
-msgstr ""
+msgstr "Posteriorfördelning för R%s"
 
 msgid "Single Model R%s"
-msgstr ""
+msgstr "R%s för en enskild modell"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "Cohen's d"
-msgstr ""
+msgstr "Cohens d"
 
 msgid "%s%% CI for Cohen's d"
-msgstr ""
+msgstr "%s %% konfidensintervall för Cohens d"
 
 msgid ""
 "Cohen's d is based on contrast weights rescaled so that the absolute weights "
 "sum to 2; it is therefore not affected by the scale of the specified weights."
 msgstr ""
+"Cohens d bygger på kontrastvikter som skalats om så att summan av deras "
+"absolutbelopp är 2. Måttet påverkas därför inte av de angivna vikternas "
+"skala."
 
 msgid "%1$s Contrast Coefficients - %2$s"
-msgstr ""
+msgstr "Kontrastkoefficienter för %1$s – %2$s"
 
 msgid "Post Hoc Comparisons -"
-msgstr ""
+msgstr "Post hoc-jämförelser –"
 
 msgid "Bootstrapped Post Hoc Comparisons -"
-msgstr ""
+msgstr "Post hoc-jämförelser med bootstrap –"
 
 msgid "%1$s%% bca%2$s CI"
-msgstr ""
+msgstr "%1$s %% BCa%2$s-konfidensintervall"
 
 msgid "bias"
-msgstr ""
+msgstr "systematiskt fel"
 
 msgid "p<sub>Tukey</sub>"
-msgstr ""
+msgstr "p<sub>Tukey</sub>"
 
 msgid "p<sub>Scheffe</sub>"
-msgstr ""
+msgstr "p<sub>Scheffe</sub>"
 
 msgid "p<sub>Sidak</sub>"
-msgstr ""
+msgstr "p<sub>Sidak</sub>"
 
 msgid "p<sub>BH</sub>"
-msgstr ""
+msgstr "p<sub>BH</sub>"
 
 msgid "P-value adjusted for comparing a family of %s estimates."
-msgstr ""
+msgstr "p-värdet justerat för jämförelse av en familj med %s skattningar."
 
 msgid ""
 "P-value and confidence intervals adjusted for comparing a family of %1$s "
 "estimates (confidence intervals corrected using the %2$s method)."
 msgstr ""
+"p-värdet och konfidensintervallen justerade för jämförelse av en familj med "
+"%1$s skattningar (konfidensintervallen korrigerade med %2$s-metoden)."
 
 msgid ""
 "P-value and confidence intervals adjusted for comparing a family of %1$s "
 "estimates (ci for mean difference corrected using the %2$s method; ci for "
 "effect size corrected using the Bonferroni method)."
 msgstr ""
+"p-värdet och konfidensintervallen justerade för jämförelse av en familj med "
+"%1$s skattningar (intervallet för medelvärdesskillnaden korrigerat med %2$s-"
+"metoden; intervallet för effektstorleken korrigerat med Bonferronis metod)."
 
 msgid "The p-value correction is not affected by the bootstrap."
-msgstr ""
+msgstr "p-värdeskorrektionen påverkas inte av bootstrap."
 
 msgid "Marginal Means -"
-msgstr ""
+msgstr "Marginalmedelvärden –"
 
 msgid "Bootstrapped Marginal Means -"
-msgstr ""
+msgstr "Marginalmedelvärden med bootstrap –"
 
 msgid "Marginal Mean"
-msgstr ""
+msgstr "Marginalmedelvärde"
 
 msgid "95%% bca%s CI"
-msgstr ""
+msgstr "95 %% BCa%s-konfidensintervall"
 
 msgid ""
 "Marginal Means estimate is based on the median of the bootstrap distribution."
 msgstr ""
+"Skattningen av marginalmedelvärden bygger på bootstrap-fördelningens median."
 
 msgid "95%% CI for Mean Difference"
-msgstr ""
+msgstr "95 %% konfidensintervall för medelvärdesskillnaden"
 
 msgid "Bonferroni CI adjustment"
-msgstr ""
+msgstr "Bonferronijustering av konfidensintervall"
 
 msgid "Sidak CI adjustment"
-msgstr ""
+msgstr "Šidákjustering av konfidensintervall"
 
 msgid "Type I Sum of Squares"
-msgstr ""
+msgstr "Kvadratsumma av typ I"
 
 msgid "Type II Sum of Squares"
-msgstr ""
+msgstr "Kvadratsumma av typ II"
 
 msgid "Type III Sum of Squares"
-msgstr ""
+msgstr "Kvadratsumma av typ III"
 
 msgid "Order Restricted Hypotheses"
-msgstr ""
+msgstr "Hypoteser med ordningsrestriktioner"
 
 msgid ""
 "Syntax error found in model %1$s.\n"
 "\n"
 "Some restrictions are duplicate!"
 msgstr ""
+"Syntaxfel i modellen %1$s.\n"
+"\n"
+"Vissa restriktioner är dubbletter!"
 
 msgid ""
 "There are errors in the restriction syntax for %s. The syntax could not be "
 "decoded!"
 msgstr ""
+"Det finns fel i restriktionssyntaxen för %s. Syntaxen kunde inte tolkas!"
 
 msgid "Bootstrapping unrestricted model"
-msgstr ""
+msgstr "Utför bootstrap för modellen utan restriktioner"
 
 msgid "Error in %1$s - Could not encode the model syntax! Error message: %2$s"
-msgstr ""
+msgstr "Fel i %1$s – modellsyntaxen kunde inte kodas! Felmeddelande: %2$s"
 
 msgid "Error in %1$s - Syntax error in the model! Error message: %2$s"
-msgstr ""
+msgstr "Fel i %1$s – syntaxfel i modellen! Felmeddelande: %2$s"
 
 msgid "Error in %1$s - Could not estimate the model! Error message: %2$s"
-msgstr ""
+msgstr "Fel i %1$s – modellen kunde inte skattas! Felmeddelande: %2$s"
 
 msgid "Bootstrapping restricted models"
-msgstr ""
+msgstr "Utför bootstrap för modeller med restriktioner"
 
 msgid ""
 "Could not fit the unrestricted model. As a result, none of the restricted "
 "models could be estimated. Error message: %s."
 msgstr ""
+"Modellen utan restriktioner kunde inte anpassas. Därför kunde ingen av "
+"modellerna med restriktioner skattas. Felmeddelande: %s."
 
 msgid ""
 "Could not obtain bootstrapping for the unrestricted model. As a result, "
 "bootstrapping for the restricted models could not be performed. Error "
 "message: %s."
 msgstr ""
+"Bootstrap för modellen utan restriktioner kunde inte utföras. Därför kunde "
+"bootstrap inte heller utföras för modellerna med restriktioner. "
+"Felmeddelande: %s."
 
 msgid "Could not fit any of the specified restricted models. Reason(s): %s"
 msgstr ""
+"Ingen av de angivna modellerna med restriktioner kunde anpassas. Orsaker: %s"
 
 msgid "Unconstrained"
-msgstr ""
+msgstr "Utan restriktioner"
 
 msgid "Complement"
-msgstr ""
+msgstr "Komplement"
 
 msgid "Syntax information"
-msgstr ""
+msgstr "Syntaxinformation"
 
 msgid "Available coefficients for restriction syntax"
-msgstr ""
+msgstr "Tillgängliga koefficienter för restriktionssyntaxen"
 
 msgid "Could not compute model comparison! Error message: %s"
-msgstr ""
+msgstr "Modelljämförelsen kunde inte beräknas! Felmeddelande: %s"
 
 msgid "Model Comparison Table"
-msgstr ""
+msgstr "Modelljämförelsetabell"
 
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 msgid "Log-likelihood"
-msgstr ""
+msgstr "Logaritmerad likelihood"
 
 msgid "Penalty"
-msgstr ""
+msgstr "Straffterm"
 
 msgid "GORIC"
-msgstr ""
+msgstr "GORIC"
 
 msgid "Weight"
-msgstr ""
+msgstr "Vikt"
 
 msgid "GORICA"
-msgstr ""
+msgstr "GORICA"
 
 msgid "Weights ratio"
-msgstr ""
+msgstr "Viktkvot"
 
 msgid ""
 "GORIC = Generalized Order-Restricted Information Criterion (Kuiper, "
 "Hoijtink, & Silvapulle, 2011)."
 msgstr ""
+"GORIC = generaliserat informationskriterium med ordningsrestriktioner "
+"(Kuiper, Hoijtink och Silvapulle, 2011)."
 
 msgid ""
 "GORICA = Generalized Order-Restricted Information Criterion Approximation."
 msgstr ""
+"GORICA = approximation av generaliserat informationskriterium med "
+"ordningsrestriktioner."
 
 msgid ""
 "Weights ratios indicate the relative weight for each model against the "
 "\"%1$s\" model. %2$s"
 msgstr ""
+"Viktkvoterna anger varje modells relativa vikt gentemot modellen ”%1$s”. %2$s"
 
 msgid "Could not compute weights!"
-msgstr ""
+msgstr "Vikterna kunde inte beräknas!"
 
 msgid "Model '%s' cannot be a reference model as it is empty!"
-msgstr ""
+msgstr "Modellen ”%s” kan inte vara referensmodell eftersom den är tom!"
 
 msgid "The following models were excluded: %s."
-msgstr ""
+msgstr "Följande modeller uteslöts: %s."
 
 msgid "Relative %s-Weights"
-msgstr ""
+msgstr "Relativa %s-vikter"
 
 msgid ""
 "Only one model in the comparison: Cannot compute relative weights matrix"
 msgstr ""
+"Bara en modell ingår i jämförelsen: Matrisen över relativa vikter kan inte "
+"beräknas"
 
 msgid "vs."
-msgstr ""
+msgstr "mot"
 
 msgid "Coefficients Comparison"
-msgstr ""
+msgstr "Koefficientjämförelse"
 
 msgid "Coefficient"
-msgstr ""
+msgstr "Koefficient"
 
 msgid "Coefficients differ from unconstrained model."
-msgstr ""
+msgstr "Koefficienterna skiljer sig från modellen utan restriktioner."
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Restriction Matrix"
-msgstr ""
+msgstr "Restriktionsmatris"
 
 msgid "Left-hand side (lhs)"
-msgstr ""
+msgstr "Vänsterled (lhs)"
 
 msgid "Right-hand side (rhs)"
-msgstr ""
+msgstr "Högerled (rhs)"
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Koefficienter"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% intervall"
 
 msgid "Estimates based on %s successful bootstrap replicates."
-msgstr ""
+msgstr "Skattningarna bygger på %s lyckade bootstrap-replikat."
 
 msgid "Could not compute table of coefficients. Error message: %s"
-msgstr ""
+msgstr "Koefficienttabellen kunde inte beräknas. Felmeddelande: %s"
 
 msgid "Informative Hypothesis Tests"
-msgstr ""
+msgstr "Informerade hypotestest"
 
 msgid "Hypothesis"
-msgstr ""
+msgstr "Hypotes"
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Test Statistic"
-msgstr ""
+msgstr "Teststorhet"
 
 msgid "Type %s"
-msgstr ""
+msgstr "Typ %s"
 
 msgid "Could not compute the informative hypothesis tests. Error message: %s"
-msgstr ""
+msgstr "De informerade hypotestesten kunde inte beräknas. Felmeddelande: %s"
 
 msgid ""
 "H%1$s: All equality restrictions are active (==), H%2$s: At least one "
 "equality restriction is violated."
 msgstr ""
+"H%1$s: Alla likhetsrestriktioner är aktiva (==). H%2$s: Minst en "
+"likhetsrestriktion är inte uppfylld."
 
 msgid ""
 "H%1$s: All parameters are restricted to be equal (==), H%2$s: At least one "
 "inequality restriction is strictly true (>)."
 msgstr ""
+"H%1$s: Alla parametrar är begränsade till att vara lika (==). H%2$s: Minst "
+"en olikhetsrestriktion är strikt uppfylld (>)."
 
 msgid ""
 "H%1$s: All restrictions are equalities (==), H%2$s: At least one inequality "
 "restriction is strictly true (>)."
 msgstr ""
+"H%1$s: Alla restriktioner är likheter (==). H%2$s: Minst en "
+"olikhetsrestriktion är strikt uppfylld (>)."
 
 msgid ""
 "H%1$s: All restrictions hold, H%2$s: At least one restriction is violated."
 msgstr ""
+"H%1$s: Alla restriktioner är uppfyllda. H%2$s: Minst en restriktion är inte "
+"uppfylld."
 
 msgid ""
 "H%1$s: At least one restriction is false or active (==), H%2$s: All "
 "restrictions are strictly true (>)."
 msgstr ""
+"H%1$s: Minst en restriktion är falsk eller aktiv (==). H%2$s: Alla "
+"restriktioner är strikt uppfyllda (>)."
 
 msgid ""
 "No marginal means terms specified. Please, select model terms in the "
 "'Restricted Marginal Means' section."
 msgstr ""
+"Inga termer för marginalmedelvärden har angetts. Välj modelltermer i "
+"avsnittet ”Marginalmedelvärden med restriktioner”."
 
 msgid "Could not compute the marginal means. Error message: %s"
-msgstr ""
+msgstr "Marginalmedelvärdena kunde inte beräknas. Felmeddelande: %s"
 
 msgid "Results are averaged over the levels of: %s."
-msgstr ""
+msgstr "Resultaten är medelvärden över nivåerna av: %s."
 
 msgid "Covariates (%s) held fixed at their mean values."
-msgstr ""
+msgstr "Kovariaterna (%s) hålls konstanta vid sina medelvärden."
 
 msgid "MANOVA"
-msgstr ""
+msgstr "MANOVA"
 
 msgid ""
 "The design matrix is not invertible. This might be due to collinear "
 "dependent variables."
 msgstr ""
+"Designmatrisen kan inte inverteras. Det kan bero på kollinearitet mellan "
+"beroende variabler."
 
 msgid ""
 "Results unavailable due to sample size (must be between 3 and 5000) or "
 "perfect correlations."
 msgstr ""
+"Resultat kan inte beräknas på grund av stickprovsstorleken (måste ligga "
+"mellan 3 och 5 000) eller perfekta korrelationer."
 
 msgid "Null model (incl. %s and random slopes)"
 msgid_plural "Null model (incl. %s, and random slopes)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nollmodell (inkl. %s och slumpmässiga lutningar)"
+msgstr[1] "Nollmodell (inkl. %s och slumpmässiga lutningar)"
